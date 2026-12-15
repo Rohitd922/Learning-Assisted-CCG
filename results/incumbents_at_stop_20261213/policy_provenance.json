@@ -1,0 +1,439 @@
+{
+  "external_raw_native_semantics": "Included numerical excerpts and objective proofs are checked; external raw records are identified by their recorded hashes.",
+  "fallback_cases": [
+    {
+      "case_id": "ks_primary_559a83a4f6f8ec310b55",
+      "instance_id": "(70, :SC, 80, 0.1, 0.1)",
+      "native_online_seconds": 3.9898860999383032,
+      "original_native_eligible": false,
+      "original_native_status": "budget_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        29729.676540987723,
+        29729.676703675348
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 13000,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_559a83a4f6f8ec310b55.json",
+          "sha256": "125b1012d6d5d84182e98c239434d4191b5288616915caac009e69e65e3bcda2"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_006/cases/ks_primary_559a83a4f6f8ec310b55/native/result.json",
+          "sha256": "05adcc6cdd0f5d8ef4e08a83f927554b94d5161c63c24936284d4f7d00fe96f1"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 26.5646396,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 506,
+            "path": "experiments/reporting_incumbents_20261213/decisions/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40.json",
+            "sha256": "3ed0a432e936c64835d7d6b20db202d428b019128696bd83281d4fe878b930ed"
+          },
+          {
+            "bytes": 27827,
+            "path": "experiments/reporting_incumbents_20261213/jobs/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40.json",
+            "sha256": "cc7e4d636c296a216c55b431aa9221de174c2b108676966550ce411ef884c001"
+          },
+          {
+            "bytes": 1080606,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/evaluation.json",
+            "sha256": "c6a610fc973b6696d1053797ca2dbdb26b11bc15b3daa0b9eed8d4a51a2ea770"
+          },
+          {
+            "bytes": 4326,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/canonical_evaluation.json",
+            "sha256": "d99402c51195cd9443149af80d2450a89628cc5b26d7276699b2e5960f78eb36"
+          },
+          {
+            "bytes": 1844,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/process/owned_completion.json",
+            "sha256": "09f023a6d9ab96e628631ebc45139088150c23c420545f7d1c87aef911ad5849"
+          },
+          {
+            "bytes": 1489,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/native_exit_verification.json",
+            "sha256": "ba455fb04fdebf00198d44ea2a0cfaaadbcf532bb4072da78f71865193d8b6ee"
+          },
+          {
+            "bytes": 403,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_559a83a4f6f8ec310b55_independent_bound_review.json",
+            "sha256": "ed5e898051ebd59de9bada0e16a3a18233db48f1ca9dec0aba47054d8dcc48b9"
+          },
+          {
+            "bytes": 3024,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_559a83a4f6f8ec310b55.json",
+            "sha256": "5c06279dcba8ec93af70cf5b58c1ef9db8e62241cc9a02131e2ff4d98f3a7e80"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27839,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/d6bf377d873fda2989fc34a0d343595ea9bdb8f80ac12897f30d754ac67ed88c.json",
+            "sha256": "0a2c9d30a1eebe7318a524e88d57ae91d4ba05869fb1b00b1e737e4ae9e0ed21"
+          }
+        ],
+        "quality_mode": "new_bounded_fixed_decision_evaluation",
+        "reused_posthoc_seconds": null,
+        "reward": [
+          29729.676540987723,
+          29729.676703675348
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "case_id": "ks_primary_5d63e7e64b2eb358451b",
+      "instance_id": "(30, :UN, 80, 0.2, 0.1)",
+      "native_online_seconds": 19.58984499995131,
+      "original_native_eligible": false,
+      "original_native_status": "native_primal_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        13132.799359585131,
+        13132.799422222373
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 7681,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_5d63e7e64b2eb358451b.json",
+          "sha256": "efe73760d00a57c5405521f24519dc3a0ceb63b67bcc700f8d1e71c13c1c350d"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_040/cases/ks_primary_5d63e7e64b2eb358451b/native/result.json",
+          "sha256": "589a734fe77fc98b978ac27ea0842647f41273f34ff173ed842b76d1375e03c0"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 0.0,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 27477,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081.json",
+            "sha256": "827dbb6006e79292809ced242b9bca995472691b2b91fbfb80f240c8c49ca263"
+          },
+          {
+            "bytes": 4166,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/evaluations/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081/canonical_evaluation.json",
+            "sha256": "1309b8c36cc1c58bcc580d66aa01f82343121f7774f7fa8e2875ac2548a14443"
+          },
+          {
+            "bytes": 613086,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/evaluations/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081/evaluation.json",
+            "sha256": "b98197a21df701c375738490a51e78ff150f3dddd7bde951199f0801c00cfaaf"
+          },
+          {
+            "bytes": 403,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_5d63e7e64b2eb358451b_independent_bound_review.json",
+            "sha256": "4891fe56f6330b672670522b2652a9170c1550ffae3f358f54f99459dce3f311"
+          },
+          {
+            "bytes": 2823,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_5d63e7e64b2eb358451b.json",
+            "sha256": "e6e4584f39966736fdd84c5b09a7597c2cd3402356ad1f963e63bd299c0ee4bf"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27479,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/608aee05698c7cf894fd03d24962e762dde10664cf4da021305e899302c9e3a6.json",
+            "sha256": "3cf6dba1c8c84ead49aa5ec0d0bd6fc17c0416ecad788a5716919acf20f708f1"
+          }
+        ],
+        "quality_mode": "reused_exact_cached_proof",
+        "reused_posthoc_seconds": 16.3054841,
+        "reward": [
+          13132.799359585131,
+          13132.799422222373
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "case_id": "ks_primary_2c837ee4ca78fccd6f99",
+      "instance_id": "(50, :SC, 80, 0.15, 0.1)",
+      "native_online_seconds": 3.93566890002694,
+      "original_native_eligible": false,
+      "original_native_status": "budget_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        21959.82025014029,
+        21959.82037324876
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 11114,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_2c837ee4ca78fccd6f99.json",
+          "sha256": "4f009a233b0de18d1e5142e8b7f9b356196b746a6737e9bcd43edf77258286cc"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_059/cases/ks_primary_2c837ee4ca78fccd6f99/native/result.json",
+          "sha256": "13b616a7d82d7a87dcbb6a974061f1a3ba7f94274553bb9cc8525f2468fdd881"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 21.6761073,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 366,
+            "path": "experiments/reporting_incumbents_20261213/decisions/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802.json",
+            "sha256": "65bef88d0456e0e03399678a9b309134f749c34ee2893661a54141fcc03253cb"
+          },
+          {
+            "bytes": 27649,
+            "path": "experiments/reporting_incumbents_20261213/jobs/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802.json",
+            "sha256": "2a2018e61f373403a3b5b1e8a5722c2dc3a664e0852f2a2d7566467bc019029c"
+          },
+          {
+            "bytes": 1323138,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/evaluation.json",
+            "sha256": "9080a92a1788b0f997febb584db0db670feb5f411698b2956d4ba25c921f6210"
+          },
+          {
+            "bytes": 4181,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/canonical_evaluation.json",
+            "sha256": "a311c9d783e6dadce46cd0e3eb8ae2449cfe4c086f290a5df1f5f9a535d49a3a"
+          },
+          {
+            "bytes": 1844,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/process/owned_completion.json",
+            "sha256": "8075c44c4b76615612a0554f8f02290206df08620f811e53763355a2b5eca527"
+          },
+          {
+            "bytes": 1489,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/native_exit_verification.json",
+            "sha256": "930befa4e483b54d45128345067c77b53c975c887b30321c82ee3517cd8b6fff"
+          },
+          {
+            "bytes": 401,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_2c837ee4ca78fccd6f99_independent_bound_review.json",
+            "sha256": "f91faa0b587cb76def43289762af1a10ec92202c38b012ebb22dead1364a570a"
+          },
+          {
+            "bytes": 2955,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_2c837ee4ca78fccd6f99.json",
+            "sha256": "241fa07926aff6bececd779f24cef14d34bd6ed7e8d2a0ded30dec5c8e50b4a0"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27661,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/1db876b616875b5f338a74d1c5e9afc18aa6e4dacb198fb35681986cac596b79.json",
+            "sha256": "4b23931c0659ef420c1fc46fa5e5436d0236c35e13413ec98343b14e6066d672"
+          }
+        ],
+        "quality_mode": "new_bounded_fixed_decision_evaluation",
+        "reused_posthoc_seconds": null,
+        "reward": [
+          21959.82025014029,
+          21959.82037324876
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "immutable_inputs": {
+    "fallback_proofs": {
+      "bytes": 142108,
+      "path": "experiments/reporting_incumbents_20261213/fallback_proofs.json",
+      "sha256": "dd7204cf1a3b27f42756816bf63353c279c10b934d40e1379494933af4847b6d"
+    },
+    "reproduce/data/knapsack_original_observations.csv": {
+      "bytes": 263746,
+      "path": "reproduce/data/knapsack_original_observations.csv",
+      "sha256": "81ec65d152c82195e841d13b83f7a938a145a03efee67e1257d1aaaf904e15ea"
+    },
+    "results/incumbents_at_stop_20261213/baseline_plot_data_501.json": {
+      "bytes": 111967,
+      "path": "results/incumbents_at_stop_20261213/baseline_plot_data_501.json",
+      "sha256": "de64fbeb4475a1a2696ef9bbfd71cf11a42b24bd39f65564b0067d66dca46672"
+    }
+  },
+  "implementation": {
+    "bytes": 29862,
+    "path": "reproduce/incumbents.py",
+    "sha256": "3dda25f6e89c0903c0677c1d287690da0a5d1149a9b8847124e3d545278fc98e"
+  },
+  "new_optimality_claims": false,
+  "objective_scope": "Original full-domain fixed-decision reward intervals.",
+  "original_native_flags_and_statuses_retained": true,
+  "proof_aggregate": {
+    "bytes": 142108,
+    "path": "experiments/reporting_incumbents_20261213/fallback_proofs.json",
+    "sha256": "dd7204cf1a3b27f42756816bf63353c279c10b934d40e1379494933af4847b6d"
+  },
+  "schema_version": 2,
+  "selection_policy": "Preserve all originally eligible decisions; use the saved last_accepted.x for the remaining three primary observations."
+}

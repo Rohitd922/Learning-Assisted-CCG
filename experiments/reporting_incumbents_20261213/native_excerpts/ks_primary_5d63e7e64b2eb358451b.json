@@ -1,0 +1,82 @@
+{
+  "schema_version": "saved_native_incumbent_excerpt_v1",
+  "case_id": "ks_primary_5d63e7e64b2eb358451b",
+  "instance_id": "(30, :UN, 80, 0.2, 0.1)",
+  "kind": "primary",
+  "native": {
+    "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_040/cases/ks_primary_5d63e7e64b2eb358451b/native/result.json",
+    "sha256": "589a734fe77fc98b978ac27ea0842647f41273f34ff173ed842b76d1375e03c0"
+  },
+  "canonical": {
+    "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/records/ks_primary_5d63e7e64b2eb358451b.json",
+    "sha256": "18a3d33eae69f4d3d121b10a2383d28c1c4b5797fef6f65680ceb98474ab3884"
+  },
+  "native_raw_verified_at_creation": true,
+  "selector_keypath": "last_accepted.x",
+  "x": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "input": {
+    "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_5d63e7e64b2eb358451b.json",
+    "sha256": "efe73760d00a57c5405521f24519dc3a0ceb63b67bcc700f8d1e71c13c1c350d"
+  },
+  "original_native_status": "native_primal_unresolved",
+  "original_execution_status": "completed",
+  "original_return_eligibility": {
+    "eligible": false,
+    "status": "native_primal_unresolved",
+    "valid_associated_global_return": false,
+    "complete_audited_current_pool_return": false,
+    "reason": "Associated valid global return or verified exact current-pool accepted return"
+  },
+  "native_online_seconds": 19.58984499995131,
+  "original_master_calls": 7,
+  "native_problem_fingerprint": "6b36eacbace17c56100430ea8dd2f51f1f9b8267327c9a1dca542cd042ed5017",
+  "last_accepted_pool_version": 5,
+  "last_accepted_pool_ids": [
+    "2a1daf9a0290b1bc26d250f1f08907adfaeb2f5dd443a643be74f3e34dde43ff",
+    "4e26c823e95b653dcea6228c4a1103c60d09f6ec00ecfc6ee7295eb174e04e4b",
+    "4e4aa2d9cabecb58f66d650d27445a2d2618f99eb8410c012f4031cce711bd63",
+    "89a120c0a2706368794feb34e17209406390b879f6241d08ff464a59811b4a00",
+    "9bc0db51ff17a45111084ce973e4c10c555c13461d4f397b3580161ca8937faa",
+    "9d016c0a74d6d5bdcd1d2f5592c0eeee0becade4f81ddeba8d1eee027a22b420",
+    "c4f4cddb8c07734988b6334c23544c2263522ddc0d292e48b26e95c4994ca125",
+    "dc452a70537140eec073dd7d4d5ff2e828e8b9c7d0d572b6000528bf505a6c39",
+    "e5dcaddfbea15cad981468beb2b324ab98cb58fd71dce8cb8cdd71ee2aa55c26"
+  ],
+  "last_accepted_eligible": true,
+  "last_accepted_complete": true,
+  "last_accepted_audit_pass": true,
+  "robust_feasibility_provenance": "canonical binary x; unchanged original model admits y=r=0 for all uncertainty; original capacity nonnegative",
+  "canonical_binary_x": true,
+  "original_capacity": 13446
+}

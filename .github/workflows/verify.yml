@@ -1,0 +1,61 @@
+name: Verify Learning Assisted CCG
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Windows / Python 3.11 / solver-free
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUTF8: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - name: Enable retained long paths
+        run: git config --global core.longpaths true
+
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          architecture: x64
+
+      - name: Verify source, inputs, models, and compact evidence
+        run: python -B -m reproduce verify --assets
+
+      - name: Check code-only repository scope
+        run: python -B scripts/check_code_scope.py
+
+      - name: Check repository documentation links
+        run: python -B scripts/check_links.py
+
+      - name: Check incumbent reporting
+        run: python -B -m reproduce report-incumbents --check
+
+      - name: Check tracking policy
+        run: python -B scripts/update_tracking.py --check
+
+      - name: Summarize retained results
+        run: python -B examples/summarize_results.py
+
+      - name: Check final computational comparisons
+        run: python -B analysis/reproduce_claims.py --check
+
+      - name: Run 15 reproduction tests
+        run: python -B -m unittest reproduce.test_incumbents reproduce.test_reproduce -q
+
+      - name: Run 14 public knapsack numerical-contract tests
+        run: python -B -m unittest reproduce.test_knapsack_contracts -q
+
+      - name: Run five fresh native-protocol tests
+        run: python -B -m unittest reproduce.test_native -q

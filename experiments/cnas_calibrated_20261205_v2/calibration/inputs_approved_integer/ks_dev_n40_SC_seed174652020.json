@@ -1,0 +1,1235 @@
+{
+  "approval": {
+    "path": "experiments/cnas_calibrated_20261205_v2/calibration/ks_integer_reconstruction_user_approval.json",
+    "sha256": "e7a9a269239e9ea883999f0a07cff4384cfd27c92414c5846d290bc4ecf9474a"
+  },
+  "data": {
+    "C": 16227,
+    "budget_uncertainity_parameter": 8.0,
+    "delta": 1.0,
+    "f": [
+      926,
+      1150,
+      775,
+      1057,
+      565,
+      239,
+      975,
+      394,
+      402,
+      1181,
+      1333,
+      889,
+      288,
+      205,
+      907,
+      958,
+      1472,
+      848,
+      269,
+      1528,
+      798,
+      301,
+      1284,
+      699,
+      1348,
+      1196,
+      329,
+      1056,
+      792,
+      468,
+      733,
+      1198,
+      1040,
+      521,
+      262,
+      245,
+      1311,
+      152,
+      168,
+      1278
+    ],
+    "h": 80,
+    "p_bar": [
+      821,
+      835,
+      632,
+      926,
+      423,
+      170,
+      764,
+      356,
+      294,
+      1027,
+      1040,
+      618,
+      249,
+      173,
+      626,
+      705,
+      999,
+      673,
+      222,
+      1025,
+      607,
+      213,
+      990,
+      563,
+      983,
+      1028,
+      260,
+      911,
+      530,
+      366,
+      601,
+      994,
+      895,
+      394,
+      215,
+      194,
+      896,
+      137,
+      152,
+      980
+    ],
+    "p_hat": [
+      793,
+      477,
+      515,
+      299,
+      56,
+      30,
+      353,
+      211,
+      261,
+      604,
+      616,
+      432,
+      127,
+      121,
+      254,
+      9,
+      422,
+      349,
+      130,
+      494,
+      381,
+      2,
+      876,
+      345,
+      731,
+      148,
+      250,
+      426,
+      50,
+      300,
+      463,
+      680,
+      825,
+      206,
+      111,
+      182,
+      98,
+      48,
+      67,
+      472
+    ],
+    "t": [
+      468,
+      311,
+      310,
+      231,
+      60,
+      22,
+      242,
+      130,
+      149,
+      394,
+      402,
+      267,
+      77,
+      67,
+      179,
+      64,
+      300,
+      231,
+      77,
+      339,
+      240,
+      12,
+      527,
+      218,
+      453,
+      166,
+      141,
+      294,
+      68,
+      176,
+      281,
+      429,
+      491,
+      132,
+      66,
+      100,
+      128,
+      27,
+      38,
+      324
+    ],
+    "w": [
+      721,
+      735,
+      532,
+      826,
+      323,
+      70,
+      664,
+      256,
+      194,
+      927,
+      940,
+      518,
+      149,
+      73,
+      526,
+      605,
+      899,
+      573,
+      122,
+      925,
+      507,
+      113,
+      890,
+      463,
+      883,
+      928,
+      160,
+      811,
+      430,
+      266,
+      501,
+      894,
+      795,
+      294,
+      115,
+      94,
+      796,
+      37,
+      52,
+      880
+    ]
+  },
+  "data_approved": true,
+  "disjoint_from_primary_and_known_training_items": true,
+  "distribution_status": "user_approved_documented_integer_reconstruction",
+  "epsilon_pool": 65.021,
+  "execution_gates_required": [
+    "G0",
+    "G1",
+    "G2",
+    "root immutable source/config freeze"
+  ],
+  "generating_seed": 174652020,
+  "initial_scenario_source": {
+    "exact_sum_positive_budget_excess_by_point": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.1102904563886919e-16
+    ],
+    "literal_original_selected_coordinates": true,
+    "native_membership_contract": "Original sanitizer/check before exact scenario identity; record actual repaired coordinates consistently.",
+    "original_seed": 1,
+    "pool_size": 2700,
+    "receipt_path": "experiments/cnas_calibrated_20261205_v2/calibration/ks_original_warm5_receipt_v1.json",
+    "receipt_sha256": "54881af04a3dd60486880485101cb846c29a7ae92821b12a0a0bdfe079164034",
+    "selected_indices": [
+      702,
+      758,
+      445,
+      1148,
+      317
+    ],
+    "selected_run": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_knapsack\\data\\training_consistent\\strongly_correlated\\size_40\\SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data"
+  },
+  "initial_scenarios": [
+    [
+      0.21649566089857508,
+      0.05592056223902575,
+      5.0669381104891364e-11,
+      0.37371621943253774,
+      2.5759657082137037e-09,
+      1.2873471530775714e-11,
+      0.038209942290823196,
+      0.09834002448158241,
+      3.374928757629241e-05,
+      0.9950079603339486,
+      0.541483595045034,
+      2.9269422120203223e-05,
+      4.521200719712449e-10,
+      0.005718562941828694,
+      7.619062476210286e-08,
+      0.003640162904484132,
+      1.7388564072978555e-07,
+      0.531435359440058,
+      0.4378239311761617,
+      4.9777745855037374e-05,
+      7.55322019119078e-08,
+      0.19205026534351405,
+      0.20268405534344425,
+      0.4056210845027215,
+      3.9515071869015424e-08,
+      9.247955705961101e-05,
+      8.796491148047312e-11,
+      6.827069461445823e-06,
+      0.000638446924021556,
+      3.696035254175761e-05,
+      0.03155998358908676,
+      6.003223020631525e-10,
+      2.620769893900176e-07,
+      5.551252200999521e-12,
+      0.455518034694656,
+      1.1002977736050758e-09,
+      2.5699733262521147e-09,
+      0.9183240031911547,
+      0.19133820790480843,
+      0.08128758389763821
+    ],
+    [
+      0.8725514026751987,
+      0.7424506394131727,
+      1.893305775521812e-05,
+      0.010492595451539636,
+      0.07085773871766388,
+      0.0014726786537991245,
+      7.287273233731442e-10,
+      0.10669483943454483,
+      1.2454461646329152e-12,
+      3.208688773708521e-05,
+      0.002957461149964424,
+      1.2544444078301157e-12,
+      4.209461005435982e-11,
+      0.7254411742371583,
+      0.00022210961003091897,
+      0.08865332433897967,
+      0.5615166358664277,
+      0.9777694149586201,
+      0.19953481337107118,
+      7.0284552648658795e-06,
+      2.1039528931316855e-08,
+      9.864169405366923e-14,
+      3.5279535783101054e-06,
+      0.1098372117693831,
+      0.0,
+      3.461637160595301e-13,
+      0.0,
+      1.5349832883543086e-07,
+      0.012054480029905945,
+      0.02672235365168487,
+      2.7312789715389425e-07,
+      0.1449753962812459,
+      0.3809370988252695,
+      0.47699804350539143,
+      1.7478290555061109e-09,
+      0.37045551363896934,
+      1.46781721328853e-10,
+      0.33330681478897906,
+      0.6351251029960414,
+      2.206992468626833e-09
+    ],
+    [
+      0.0,
+      2.221251335245029e-08,
+      1.5482259474867382e-05,
+      0.009074843062006982,
+      8.703466407538726e-12,
+      2.332859352144046e-09,
+      0.0,
+      0.0,
+      1.5846921252075275e-07,
+      5.575394767763085e-07,
+      0.0,
+      1.2896495615385085e-09,
+      5.784329009029384e-14,
+      1.4118239005718707e-05,
+      4.1983173732000884e-11,
+      0.9130914477773251,
+      0.0,
+      0.0,
+      1.3808824841760074e-10,
+      0.0,
+      1.1551916696305964e-11,
+      0.6326348911193872,
+      0.0,
+      4.8622455233498846e-08,
+      0.0,
+      0.00019084014015724083,
+      9.96699322271211e-07,
+      1.0172877896600177e-07,
+      5.4458853383014626e-12,
+      7.9599045609695e-09,
+      0.12586351407826984,
+      0.17765340740517474,
+      0.0,
+      7.222831847301069e-11,
+      3.5162444961990653e-07,
+      0.0,
+      1.5631313234601007e-12,
+      0.09241860632003168,
+      0.0,
+      0.0
+    ],
+    [
+      0.09981394734227762,
+      0.9020783037753664,
+      6.99192707088813e-13,
+      0.41465262073752074,
+      1.5506923850816528e-06,
+      8.661836204509556e-10,
+      0.4983315178048764,
+      0.001935104138476996,
+      1.7854885663164742e-07,
+      2.3480962429808972e-07,
+      0.009050668077633259,
+      0.21334468518782207,
+      0.0005056448395988495,
+      0.0014183547834104413,
+      8.987093276926895e-09,
+      0.30189274175895775,
+      7.808977532624079e-11,
+      0.48557943072474097,
+      2.2159343833685458e-10,
+      4.319132698927237e-11,
+      6.2475382063724646e-09,
+      1.652441821593303e-08,
+      0.07768637239358722,
+      0.005173196847813762,
+      0.00023775692870466766,
+      0.8620041427083035,
+      5.372520294112553e-06,
+      1.55814474139722e-12,
+      5.4319335951598313e-05,
+      2.6099429611918897e-08,
+      0.0014637471341032088,
+      2.853292531525184e-12,
+      5.9416893473657164e-06,
+      0.5123178153426186,
+      3.708352848660058e-10,
+      0.45617489454191895,
+      0.8253504363366292,
+      3.977784227183123e-05,
+      3.128614855198785e-12,
+      1.6394027018508194e-10
+    ],
+    [
+      0.5856020022960158,
+      0.9266455186385932,
+      1.0435124522924498e-05,
+      0.07433600743130447,
+      0.2591832319681674,
+      0.5015140614247225,
+      0.13882635501285898,
+      0.5561836676868425,
+      2.0587046334537825e-05,
+      0.9190962078945392,
+      2.0491887309076417e-06,
+      7.84580747575721e-05,
+      0.01550711838377361,
+      0.1476123237345791,
+      0.08817646140823743,
+      0.48809229755579353,
+      1.2214322054217937e-07,
+      9.635746136298145e-08,
+      6.0041320512552205e-05,
+      0.081703156818558,
+      0.983423461497646,
+      1.1405047468203919e-07,
+      6.261150386064055e-08,
+      0.5556678248883833,
+      4.6596046827689997e-07,
+      3.963058008756411e-05,
+      9.928426443279533e-07,
+      0.1825905789674408,
+      5.717570300357349e-08,
+      0.41511773994227974,
+      3.803886928969118e-08,
+      6.295316958342499e-09,
+      0.47155631906423046,
+      0.27904246458880394,
+      2.064308718290114e-07,
+      0.00013874831154178134,
+      3.653304537852517e-08,
+      1.5801116647723148e-07,
+      0.1161737868636934,
+      0.21359710783630292
+    ]
+  ],
+  "instance_id": "ks_dev_n40_SC_seed174652020",
+  "item_sha256": "95ec2cbe6fe6ba220ecb0af87cd1e51635bafdd30a3bb72fbe5a88e31b0cbb35",
+  "reference_scale": 65021.0,
+  "scale_source": "fixed_conservative_absolute_total_objective_coefficient_sum",
+  "schema_version": "calibrated_ks_approved_input_v2",
+  "source_law": "Documented integer range/transform reconstruction, not original RNG reproduction.",
+  "warm_pool_source": {
+    "category": "SC",
+    "expected_count": 2700,
+    "files": [
+      {
+        "bytes": 3011659,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_1-2026-07-01_03-13-04.csv",
+        "sha256": "064b16cbe22186ff36949af8b9400f6ce1f5546c1693e4ab815d9276dc979e9e"
+      },
+      {
+        "bytes": 2990730,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_10-2026-07-01_03-13-24.csv",
+        "sha256": "4423f93b7e8b630f8d0abc9f26597e664c502da393b2ad74e519eb60319833f2"
+      },
+      {
+        "bytes": 3003801,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_100-2026-07-01_03-16-57.csv",
+        "sha256": "1ec37d9c166f6a798fb3113de73047f723827b1277569d235d0d5a3e6a2b6bdb"
+      },
+      {
+        "bytes": 3000507,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_101-2026-07-01_03-17-00.csv",
+        "sha256": "99c4cc777ec2b2bed17d55f8751d2111134e84694051ecbc700e1fb3562025ff"
+      },
+      {
+        "bytes": 3009542,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_102-2026-07-01_03-17-02.csv",
+        "sha256": "3abd389a89ef2c28887bcd19a9cd8911e1089b0dc1e02698a075fe810277ccaa"
+      },
+      {
+        "bytes": 3004059,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_103-2026-07-01_03-17-05.csv",
+        "sha256": "eb656f5a9c4acf4a65d68c553ddc8c103ee481a4c50a8544906175bdf4c22662"
+      },
+      {
+        "bytes": 3014200,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_104-2026-07-01_03-17-07.csv",
+        "sha256": "36489d7a03bd3f3417c87f543d8b0d0fbb6606e9507ca9393780a64718535b11"
+      },
+      {
+        "bytes": 3000170,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_105-2026-07-01_03-17-10.csv",
+        "sha256": "2100c5279181d53426dc77b6f38cbaef020504fae83317c97eb91d4bd9901cc8"
+      },
+      {
+        "bytes": 3010327,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_106-2026-07-01_03-17-12.csv",
+        "sha256": "bf9bcacdae33e64b9613d2252015164c6142086c1f95ca61c89c0094c9c1946a"
+      },
+      {
+        "bytes": 3009513,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_107-2026-07-01_03-17-15.csv",
+        "sha256": "336362ce4d6a4e865206d67b2f99b3e8b0bc0960db5fadc6a97bd1d3bf5c4de4"
+      },
+      {
+        "bytes": 3013669,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_108-2026-07-01_03-17-17.csv",
+        "sha256": "ea2c50edc600e8e2172e8e7a3e3002b4393ebeead894456e47fd4e31c3e58ba0"
+      },
+      {
+        "bytes": 2991937,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_109-2026-07-01_03-17-19.csv",
+        "sha256": "c4dd619a51e9a69ee5b05be9e763ca6dbe68ad36b8f0e0f85c9a00e779bedc3a"
+      },
+      {
+        "bytes": 2986752,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_11-2026-07-01_03-13-27.csv",
+        "sha256": "e688b7026f81023549842f14d6c582c5770498402c941e2a6a2a0819f6be4dc1"
+      },
+      {
+        "bytes": 3006615,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_110-2026-07-01_03-17-22.csv",
+        "sha256": "c66d3f4053b9eb48a592eb46e847b9e92cf9a400a8be6008518f3ef786ffc352"
+      },
+      {
+        "bytes": 3005174,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_111-2026-07-01_03-17-25.csv",
+        "sha256": "9d64a29cd92f4213dde8f124f81bb63f2ee3002a9258d6b99f213139d4595cb3"
+      },
+      {
+        "bytes": 2999569,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_112-2026-07-01_03-17-27.csv",
+        "sha256": "b8448fc4c022a2bea94f8e5bde1db107d830c11b3d8b772f3da52f0489ad621e"
+      },
+      {
+        "bytes": 2996529,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_113-2026-07-01_03-17-29.csv",
+        "sha256": "5c9e1f9d4f28bf5e3332ec31cc306dc41c530d6672389c0c705a9d252d413253"
+      },
+      {
+        "bytes": 3031760,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_114-2026-07-01_03-17-33.csv",
+        "sha256": "47b59eed843dc1aabd6181a6c65d70cac83fb6856f032b2c956c2bc7b59c80ce"
+      },
+      {
+        "bytes": 2980752,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_115-2026-07-01_03-17-35.csv",
+        "sha256": "dc4d566e6cb35fc5873a06685f2f703b9656bbb3ee37144d2b8d5c93398dcafb"
+      },
+      {
+        "bytes": 2976064,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_116-2026-07-01_03-17-37.csv",
+        "sha256": "4e9ce2cc6463882c29d1fec1dc7de7a8e4ebafb97ab0cfd0c18b1c459b5a4369"
+      },
+      {
+        "bytes": 2988865,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_117-2026-07-01_03-17-39.csv",
+        "sha256": "00f927c2e8d7b69f1bc5d2ea3f24d836553d145c10e4523141f6c5f69c92e622"
+      },
+      {
+        "bytes": 3013733,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_118-2026-07-01_03-17-42.csv",
+        "sha256": "dd9729e8bfc7575bb34c9fad96117e9222301a5a840d621dc0db1af02a76a1d6"
+      },
+      {
+        "bytes": 2961656,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_119-2026-07-01_03-17-44.csv",
+        "sha256": "1943c3fb6b6d8013c9c533c03ab3f3fe2b29b0ffe2d78764c64f0dc11cf247a0"
+      },
+      {
+        "bytes": 2992064,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_12-2026-07-01_03-13-29.csv",
+        "sha256": "646090179323fc380b18d05150645e74e2c788ad80e366a50cacfbc0302896b6"
+      },
+      {
+        "bytes": 3011116,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_120-2026-07-01_03-17-47.csv",
+        "sha256": "7c4289c4e979e244a55c2d5a6cddd73d2d6b6ef3f4b1fd39a9352c86df00f029"
+      },
+      {
+        "bytes": 3020475,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_121-2026-07-01_03-17-50.csv",
+        "sha256": "ba942d525630c783a2284e7b4f872df0640426eb6255ddb64b0e8be62cdd74cb"
+      },
+      {
+        "bytes": 3024234,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_122-2026-07-01_03-17-52.csv",
+        "sha256": "59f9f0bd9329e62776387abb802d0200a281d466120ed35328970ce96db74cd0"
+      },
+      {
+        "bytes": 3025044,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_123-2026-07-01_03-17-56.csv",
+        "sha256": "96ca471326dc8a6cf8cad36dee0904aaf0ac62b48e55b0f4de36f21a86160abb"
+      },
+      {
+        "bytes": 2983391,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_124-2026-07-01_03-17-58.csv",
+        "sha256": "e90b06961716722fe801b0158211f04efc6fb63ee20a481a3ee4208a0641f715"
+      },
+      {
+        "bytes": 2988646,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_125-2026-07-01_03-18-00.csv",
+        "sha256": "24785d5fc385befdf2bb7685238cc169e2c86066118c812fa2af00cf96fa8bcd"
+      },
+      {
+        "bytes": 3005201,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_126-2026-07-01_03-18-03.csv",
+        "sha256": "8de3f5299b7b6c86b0c53168fc640bbadecb98850a3e8663b82828401c7457b6"
+      },
+      {
+        "bytes": 2990444,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_127-2026-07-01_03-18-04.csv",
+        "sha256": "f30bd88dc2619a0d87058ddaa2bfafd6d250323b1d63081ee2b657114ce15f25"
+      },
+      {
+        "bytes": 3005150,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_128-2026-07-01_03-18-07.csv",
+        "sha256": "963f9050233574dca943037aa9db76c14ea6759e0380dd0d9d055ad85c2d8c8d"
+      },
+      {
+        "bytes": 3020635,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_129-2026-07-01_03-18-10.csv",
+        "sha256": "91ac102da290a85c2078d31a9a9aaaa1b9f82bb7912b5b91ee397756851708ba"
+      },
+      {
+        "bytes": 2968744,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_13-2026-07-01_03-13-31.csv",
+        "sha256": "996eacfa7f18133549f4d43062139246dcbb08e4b5e20c1dc2ec4170acf4f83a"
+      },
+      {
+        "bytes": 3001211,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_130-2026-07-01_03-18-13.csv",
+        "sha256": "781176770e181e105378b2d650b187db1242db5da11eb0a5547b8ff5fcf9409e"
+      },
+      {
+        "bytes": 3017650,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_131-2026-07-01_03-18-16.csv",
+        "sha256": "c8c2d30e7c163f943b8bd6e42fe95fa205add20d5e62bcca1f2730dae616d519"
+      },
+      {
+        "bytes": 3021944,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_132-2026-07-01_03-18-19.csv",
+        "sha256": "3d0c183443d4983102a295c015dcc2aaafd78f2835035788295184f8eac1f5b5"
+      },
+      {
+        "bytes": 3016233,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_133-2026-07-01_03-18-22.csv",
+        "sha256": "138f743b82d9ffcfdc74313ec28b47725b815b16474d5c4e9804b33e9a8a432a"
+      },
+      {
+        "bytes": 3019456,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_134-2026-07-01_03-18-24.csv",
+        "sha256": "2e503d3214d10e9ad9bb395deff8e28da448dc912029ff6e27efa3fb5f4e0497"
+      },
+      {
+        "bytes": 2988369,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_135-2026-07-01_03-18-27.csv",
+        "sha256": "b9972b13b4c27b3d624a428beafeac45f5e3688cddd736445444e9d2f68c772a"
+      },
+      {
+        "bytes": 3014529,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_136-2026-07-01_03-18-30.csv",
+        "sha256": "e902d15e789238d84701d6e022f8983d3d3e3efb40777da880eab5f066fc6ada"
+      },
+      {
+        "bytes": 3015790,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_137-2026-07-01_03-18-33.csv",
+        "sha256": "a38ce125fd3847b11a687a6c29b56ac4d5e81c5e50d1e9ecf93d50481a0c8727"
+      },
+      {
+        "bytes": 2997286,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_138-2026-07-01_03-18-35.csv",
+        "sha256": "64140c678806b19c80c9abbfb8f1712397c5b20bc4f34fa14afe989a97550440"
+      },
+      {
+        "bytes": 2975184,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_139-2026-07-01_03-18-37.csv",
+        "sha256": "3e3fefad502a0db9977fdb976121e225e81bdade818554372d2875c3bfcd7ff0"
+      },
+      {
+        "bytes": 3004237,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_14-2026-07-01_03-13-33.csv",
+        "sha256": "a3eeb69118f4ed9e0dde4d74e99b8ed6329a390a7d13340989531c2c570cc13d"
+      },
+      {
+        "bytes": 3013874,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_140-2026-07-01_03-18-39.csv",
+        "sha256": "fcc7bee147b22cabe056ec60e7464034fb460245b1d614b8a15d0faabe1c3396"
+      },
+      {
+        "bytes": 2994982,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_141-2026-07-01_03-18-41.csv",
+        "sha256": "a55da0c1fd5692dc780f33a70a9a314d935bd249d14d501944abd53a7e3da252"
+      },
+      {
+        "bytes": 2979851,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_142-2026-07-01_03-18-44.csv",
+        "sha256": "31b9196473b1f7798e90c0e78c938279e095f878277b3160713a16c306c637f8"
+      },
+      {
+        "bytes": 2997742,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_143-2026-07-01_03-18-46.csv",
+        "sha256": "8de75be83c807ff2ac4dc3a32d52a475ca88b2deb349641200e380e1fb7cb35a"
+      },
+      {
+        "bytes": 3001662,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_144-2026-07-01_03-18-49.csv",
+        "sha256": "77cc456e188959f2b42d23b46b0231dcf9c20d4c19cd5a931933bf50463dc908"
+      },
+      {
+        "bytes": 2996417,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_145-2026-07-01_03-18-51.csv",
+        "sha256": "a8ac9d59674c391478c020eea47a2ed6f8ddebaa601943d77249b7f55fb6c736"
+      },
+      {
+        "bytes": 2997890,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_146-2026-07-01_03-18-53.csv",
+        "sha256": "73881a4fd3745e6f63d39380f0f846f69560e1832ce0c497ca46e428aca98504"
+      },
+      {
+        "bytes": 3005599,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_147-2026-07-01_03-18-57.csv",
+        "sha256": "68d1729c18d3d72ae60ea01ada0faf711177fcbbcc86ee8722daf25f47195adc"
+      },
+      {
+        "bytes": 3007020,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_148-2026-07-01_03-18-59.csv",
+        "sha256": "a149d827f5c2a2a5e08ed3724e907d97bb1386fe77ce6b02f8d44584ed34c1f9"
+      },
+      {
+        "bytes": 3001574,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_149-2026-07-01_03-19-01.csv",
+        "sha256": "f9c7e5bc632793d14c7919c1c8963875ddcadeb29e4e30e333f42600fda5df50"
+      },
+      {
+        "bytes": 2971316,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_15-2026-07-01_03-13-36.csv",
+        "sha256": "a16f395ea2d5239e8e0a153a8db1718a36a4b936ecc0e085a85b7114b550b229"
+      },
+      {
+        "bytes": 3008256,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_150-2026-07-01_03-19-04.csv",
+        "sha256": "102576a32bd0f069712a7358cffbbdab45c59350b3a12cda9de539a7f8187c9e"
+      },
+      {
+        "bytes": 2979665,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_16-2026-07-01_03-13-38.csv",
+        "sha256": "998c4e36e5d59b8b83ebc8ac2c4bc184685bd04995f62b8f8e60f4b448131559"
+      },
+      {
+        "bytes": 3011800,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_17-2026-07-01_03-13-41.csv",
+        "sha256": "af9cf617e1cfcebcc9c684c181fafc9af4e0fda47ed16c1b0330ac4e5edc69ea"
+      },
+      {
+        "bytes": 2998844,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_18-2026-07-01_03-13-43.csv",
+        "sha256": "cf738411c84aa51741f5b6b09802080344a9c7a57e4a44e0b049604fa3effa14"
+      },
+      {
+        "bytes": 3020561,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_19-2026-07-01_03-13-46.csv",
+        "sha256": "f5667a6f0232ffe06c8a410975892a55f194b32caeaab3aa5310707ad614dd57"
+      },
+      {
+        "bytes": 2983884,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_2-2026-07-01_03-13-06.csv",
+        "sha256": "6e9c481e156f410d2b592b5306eb700b7715207b4a0e19be647e453fbe65c34b"
+      },
+      {
+        "bytes": 2991603,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_20-2026-07-01_03-13-48.csv",
+        "sha256": "3768f0ae208197cf9d77a94f35bd94a73e415068dc6e6dda980a81e39ce73431"
+      },
+      {
+        "bytes": 3018335,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_21-2026-07-01_03-13-51.csv",
+        "sha256": "ac1b9e1b4c1e7be290357ddb65363cb6d9098b60f781ba75d53654374badd067"
+      },
+      {
+        "bytes": 2982381,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_22-2026-07-01_03-13-53.csv",
+        "sha256": "a6c5a0fa8649a7914e084ba1c5b9b07deaeb93f8de04dedf6970ca95b9ba2812"
+      },
+      {
+        "bytes": 3015305,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_23-2026-07-01_03-13-56.csv",
+        "sha256": "77c295079e685827604c82e7cc755fa7126617b2834db82038d202858484cefb"
+      },
+      {
+        "bytes": 2983555,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_24-2026-07-01_03-13-57.csv",
+        "sha256": "92f8c274899df628da384df570b1176f742c8191858ab3f98777d4da5b89b944"
+      },
+      {
+        "bytes": 3022060,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_25-2026-07-01_03-14-00.csv",
+        "sha256": "f3304892e417bf6f1d0c97c4e1df8e122dea9b6274afe3499911179d321d97e9"
+      },
+      {
+        "bytes": 2980550,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_26-2026-07-01_03-14-02.csv",
+        "sha256": "7eabbfb1083532d32be5954cd2ab30178880392980308533da909670ea3ac3b0"
+      },
+      {
+        "bytes": 3004888,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_27-2026-07-01_03-14-05.csv",
+        "sha256": "2fcbd161fcae06c1473873ccab18493d8e31598e229c2832075533ae8d1152ba"
+      },
+      {
+        "bytes": 2996915,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_28-2026-07-01_03-14-08.csv",
+        "sha256": "a7d6fa610d4707a5c68ed7533eee2f18ff2e313896211fd566f59b7f93d0b2a3"
+      },
+      {
+        "bytes": 2972249,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_29-2026-07-01_03-14-10.csv",
+        "sha256": "e4ec1fed064252a37221418c05f8db33a82bfe5602ebf50017c3f9d924cc3bbd"
+      },
+      {
+        "bytes": 3015540,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_3-2026-07-01_03-13-08.csv",
+        "sha256": "1dd2a96febeafd920a3cc59041458c9655058f7b4f605bc6d2acbad356f553bf"
+      },
+      {
+        "bytes": 2992720,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_30-2026-07-01_03-14-12.csv",
+        "sha256": "6c6a21dbe9e63ee699cd990f642111003eaa7a3dfdccde58904f41958d98551a"
+      },
+      {
+        "bytes": 2986816,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_31-2026-07-01_03-14-14.csv",
+        "sha256": "0dd4d1475d09e504ad52ab3bdc1272d594bfd672cfed85ce8f8316768640c546"
+      },
+      {
+        "bytes": 3002095,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_32-2026-07-01_03-14-16.csv",
+        "sha256": "2b2122f36ffa172b4c5819d53fe14d95fff8cfcfb8911701bbdfc2ceb5f29c73"
+      },
+      {
+        "bytes": 2997371,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_33-2026-07-01_03-14-19.csv",
+        "sha256": "ecc29d29e00741cfcf769c3f21ddf5d925ea63d2ccce805e925bb51190a16f1e"
+      },
+      {
+        "bytes": 3013411,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_34-2026-07-01_03-14-21.csv",
+        "sha256": "c6e214541a62bfbf57105b24e85b2ea8500880091b37c01a9ecf253a47e5c924"
+      },
+      {
+        "bytes": 3012656,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_35-2026-07-01_03-14-24.csv",
+        "sha256": "98cb9e9fb1f4961653adc3e30e9408ea6025553f6e26cf93a42b117f36b93a0c"
+      },
+      {
+        "bytes": 3000239,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_36-2026-07-01_03-14-26.csv",
+        "sha256": "4443d6977d65448d1919247e9f05438bf805c495e515d52a626fdfc7df4b506c"
+      },
+      {
+        "bytes": 3000657,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_37-2026-07-01_03-14-29.csv",
+        "sha256": "6032accf46d0ed41f8ba6f825cde7a54f048d00ff350a7d99d22549d84a7b6cf"
+      },
+      {
+        "bytes": 2978771,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_38-2026-07-01_03-14-31.csv",
+        "sha256": "03d1c23e799ca0e01435a519ba75efdde578d75395d37de8d3ff6ffd1e904dff"
+      },
+      {
+        "bytes": 3011508,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_39-2026-07-01_03-14-34.csv",
+        "sha256": "39fd086b3393b05b790003b6c27406ff42fed828073e5dfdd0d9e2d0948e8242"
+      },
+      {
+        "bytes": 3000357,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_4-2026-07-01_03-13-11.csv",
+        "sha256": "22cc67483adb255c4130e98a18f4600e7dbd67f673cc05f2795e6319cbaa4e33"
+      },
+      {
+        "bytes": 2997926,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_40-2026-07-01_03-14-36.csv",
+        "sha256": "2e182f194a624b3d1a08ea86bb8bc2f2f9b7517112fde24a1c9a64194b36eec0"
+      },
+      {
+        "bytes": 3011043,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_41-2026-07-01_03-14-38.csv",
+        "sha256": "98ebd65f249d169c1001e165befa9e3af9ba9a16c5359c91fc469805085ec021"
+      },
+      {
+        "bytes": 3012923,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_42-2026-07-01_03-14-41.csv",
+        "sha256": "32ce78ad8d2cf47b31d74b039c915c8de1f1315d59f3128b186aa9857b8a7825"
+      },
+      {
+        "bytes": 2996398,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_43-2026-07-01_03-14-44.csv",
+        "sha256": "1c44938b8b590183535c6c3c826d0655dd33eaa70162f5398c05bf6de858bdca"
+      },
+      {
+        "bytes": 2979762,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_44-2026-07-01_03-14-46.csv",
+        "sha256": "e083a9ba9d507807f882c521998dbe801f1ec2e5afdc8b4e9be32b71a2452e5b"
+      },
+      {
+        "bytes": 2980390,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_45-2026-07-01_03-14-48.csv",
+        "sha256": "ac4e236b2ac06b26530cb784600e6155d40cc71b597ec99d7634e09b782675cc"
+      },
+      {
+        "bytes": 3004854,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_46-2026-07-01_03-14-50.csv",
+        "sha256": "3007de89e3df8debe3f57c84358feced9b86f04cfafcdb595b0e4e3ee81e963e"
+      },
+      {
+        "bytes": 2980559,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_47-2026-07-01_03-14-52.csv",
+        "sha256": "1b99d99e052fd2d067112d5542c40cc8188868e764575d17937de317a7a58ef8"
+      },
+      {
+        "bytes": 2983799,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_48-2026-07-01_03-14-54.csv",
+        "sha256": "295a01b44cfb0a94d97cab0307eb2c456d0fadcd8c75e4628bc3601c7679c927"
+      },
+      {
+        "bytes": 2991849,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_49-2026-07-01_03-14-56.csv",
+        "sha256": "66125690abd06630a197937a7bbc0bdb59f530e72366da50ff7f033a5b45fc01"
+      },
+      {
+        "bytes": 2984715,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_5-2026-07-01_03-13-13.csv",
+        "sha256": "934a3068406fb5d192bbd039970ded6f627821d566f4f376603d5b336f57e689"
+      },
+      {
+        "bytes": 3015964,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_50-2026-07-01_03-14-58.csv",
+        "sha256": "6276e0142cd4d915f78bc183ef4ec4ced2a0fc15cc3aebcb730c6cc062b6e3f7"
+      },
+      {
+        "bytes": 2991612,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_51-2026-07-01_03-15-01.csv",
+        "sha256": "1f6afed79249762bed83688af995abdda2bbfdf81c2549044122197e08ad4252"
+      },
+      {
+        "bytes": 3003219,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_52-2026-07-01_03-15-03.csv",
+        "sha256": "acc18d1ec2a8722d78eebab241027b3e93335f90b355d1d956cd606de6992ce9"
+      },
+      {
+        "bytes": 3003310,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_53-2026-07-01_03-15-06.csv",
+        "sha256": "e5fb3646b27f4cd4546ec03a81f3b60b1ccbb825e68aafda4812ac228d011e7f"
+      },
+      {
+        "bytes": 2999266,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_54-2026-07-01_03-15-08.csv",
+        "sha256": "6a607ab6d3d83cfaa274a5da04308a8e026e96043d319eb04ecdab9ef4677b0c"
+      },
+      {
+        "bytes": 3017654,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_55-2026-07-01_03-15-11.csv",
+        "sha256": "71f2329510e2b850a77a600adbef67bd64b5c1a0e560019f34ed393d6710ce6d"
+      },
+      {
+        "bytes": 2988355,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_56-2026-07-01_03-15-13.csv",
+        "sha256": "6cd764715d4f2f7063c2b03c85573342398d02a36af95810dd6bf6d8e8f0b0f3"
+      },
+      {
+        "bytes": 3009773,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_57-2026-07-01_03-15-16.csv",
+        "sha256": "cac50b52c8167e29286d1cea92ef91cdd1c8588ebb081e535d4f489938469105"
+      },
+      {
+        "bytes": 3012977,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_58-2026-07-01_03-15-18.csv",
+        "sha256": "c2f5cdf33944e65722f5b697ed97245a569add6c6d36d1cf0f467d9dfa4a052f"
+      },
+      {
+        "bytes": 2995171,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_59-2026-07-01_03-15-20.csv",
+        "sha256": "e46539412d6c8c0410eb8629f67c94f90bf55d2600dbc73695fb934b2dea7d48"
+      },
+      {
+        "bytes": 3006687,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_6-2026-07-01_03-13-15.csv",
+        "sha256": "742e5b373875bbfddac1f64e4e482445871f8201d486c1c57b4b2fea2f6db768"
+      },
+      {
+        "bytes": 2985809,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_60-2026-07-01_03-15-23.csv",
+        "sha256": "913203382c52b60a6414377c997722c4020e1346ef8f1032e544acabed087d4d"
+      },
+      {
+        "bytes": 2976776,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_61-2026-07-01_03-15-25.csv",
+        "sha256": "ba3510d3a845716d34f66b5b85f1c257cfebd85e819bdf75abf80c603b5ba2e9"
+      },
+      {
+        "bytes": 2987893,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_62-2026-07-01_03-15-27.csv",
+        "sha256": "68bf92a67c2ffb178ae110d86806aa01c6f61c052bf33d1e68bc27bf6abbc36d"
+      },
+      {
+        "bytes": 3017277,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_63-2026-07-01_03-15-30.csv",
+        "sha256": "14fc9741cfc5d685d3503e633c216b75e738597680e777498e7ce419ee8990ff"
+      },
+      {
+        "bytes": 3015538,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_64-2026-07-01_03-15-33.csv",
+        "sha256": "8417e36e0ff25ada1a12e868566c4adf82c7e734195234bb29370254384c9622"
+      },
+      {
+        "bytes": 2992181,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_65-2026-07-01_03-15-35.csv",
+        "sha256": "0b62842d21110c76c82fffddf52a11a4436940e967a1d07a24763cdc3b585e92"
+      },
+      {
+        "bytes": 2972161,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_66-2026-07-01_03-15-37.csv",
+        "sha256": "817a24e49939788c8a6a7e2d5f85bb0c07265c24c2569d6df783af55e4c64a44"
+      },
+      {
+        "bytes": 2988897,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_67-2026-07-01_03-15-39.csv",
+        "sha256": "5d954ad271fff2f6ebf982694a1fe36957f5e9f33eedb01cef6bc40253a37aa9"
+      },
+      {
+        "bytes": 2975556,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_68-2026-07-01_03-15-41.csv",
+        "sha256": "9d0daa1ab5184097843cce25db69b9cc43c1f5c9aa13ea569374d5e274cbc61e"
+      },
+      {
+        "bytes": 3010804,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_69-2026-07-01_03-15-43.csv",
+        "sha256": "9730429f33fd7fc4cd51caa9730892b347b0ba8ade101f08cf6b4bce5ab1e78b"
+      },
+      {
+        "bytes": 2996670,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_7-2026-07-01_03-13-18.csv",
+        "sha256": "804821951692f1972e232e39912fcaa2169a3aac3ef20c76dd61f1cbbd665c99"
+      },
+      {
+        "bytes": 3004106,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_70-2026-07-01_03-15-46.csv",
+        "sha256": "018f8b5066b5db79a0ccfa98ed70d51029e854923004b8ac9738165b582b83f1"
+      },
+      {
+        "bytes": 3015235,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_71-2026-07-01_03-15-49.csv",
+        "sha256": "521d087c2629012ea64ecadd5d1fd299cf0fe5a2cb6396618ecb519686c7d57e"
+      },
+      {
+        "bytes": 3004500,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_72-2026-07-01_03-15-51.csv",
+        "sha256": "586f0facba0d3cd6d8798ab627e6585ff304436b787c06557b635d8240408945"
+      },
+      {
+        "bytes": 2985113,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_73-2026-07-01_03-15-54.csv",
+        "sha256": "6987465c55a174d1ec2793afa8500ebe09f1609ea5ee598132f004d562bb82c1"
+      },
+      {
+        "bytes": 3010727,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_74-2026-07-01_03-15-56.csv",
+        "sha256": "bff2f6c2bd2504ec187feacf17e964056706aa6cc6760a0e951a91ff5e6ba64b"
+      },
+      {
+        "bytes": 2976587,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_75-2026-07-01_03-15-58.csv",
+        "sha256": "fb2c0e1ed76ff00057dd6ac3350399ea16939f83f666b4bc5a0a607a0568ba5a"
+      },
+      {
+        "bytes": 2991963,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_76-2026-07-01_03-16-00.csv",
+        "sha256": "1e3253f09e708c32d11493f911ce61076fd6ac4cc73b2b2ab6a11b8378f1ba15"
+      },
+      {
+        "bytes": 3002275,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_77-2026-07-01_03-16-03.csv",
+        "sha256": "5d122f3ac32ddf9dbfe33f3f2379f7fe5d902621925b4f6aa296182abfeab7f2"
+      },
+      {
+        "bytes": 3014964,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_78-2026-07-01_03-16-05.csv",
+        "sha256": "03f86cf996c7c87c656d882d45d84258772da612ab371ec1804e71db9e23e95b"
+      },
+      {
+        "bytes": 3011621,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_79-2026-07-01_03-16-08.csv",
+        "sha256": "fee8df2d66222213f589714ad37a8e4d77003255a4a330c67d11fbab92f26f72"
+      },
+      {
+        "bytes": 3007979,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_8-2026-07-01_03-13-20.csv",
+        "sha256": "f44f4ad8e75f31129fd9dc178d3cdb9d1227e91301c2357e5fddbdc0cef2d8e3"
+      },
+      {
+        "bytes": 2995315,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_80-2026-07-01_03-16-10.csv",
+        "sha256": "f9e80153318dcc852e7d8fe679baf9997563920e2cf2103dff1ca92506c866d2"
+      },
+      {
+        "bytes": 3013081,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_81-2026-07-01_03-16-14.csv",
+        "sha256": "cc8846ef7cfd0c80b2263365009bf9885f88623cf612b66f29b18bdce819fd3c"
+      },
+      {
+        "bytes": 2982587,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_82-2026-07-01_03-16-16.csv",
+        "sha256": "67e30c8b7a591266f2a9707866fbc9b8b40cb96d909093cde6d87f9ff8fb181f"
+      },
+      {
+        "bytes": 3008461,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_83-2026-07-01_03-16-19.csv",
+        "sha256": "e174977e76856034a7bbd7f0a61bd50e048f42efef7e45a7b8790e9dc3518f37"
+      },
+      {
+        "bytes": 3021715,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_84-2026-07-01_03-16-22.csv",
+        "sha256": "decec834699894a53c1e03b1613e090b1fad592668645be8653f69ee69804c0e"
+      },
+      {
+        "bytes": 2976196,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_85-2026-07-01_03-16-24.csv",
+        "sha256": "84f8e1c592e9408e5ebf2f3201901eea71004eb47a38eb4c9f738ff41cda205f"
+      },
+      {
+        "bytes": 2988252,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_86-2026-07-01_03-16-26.csv",
+        "sha256": "23fa5c21e15c262753ba4512ee531e8261acdff552c1dd6ff2f890b7b5ef8040"
+      },
+      {
+        "bytes": 3004405,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_87-2026-07-01_03-16-29.csv",
+        "sha256": "575a646b6a59f048fa1e5699c237119ddc98536bc9b7c3387757c31cdb7a9605"
+      },
+      {
+        "bytes": 2975324,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_88-2026-07-01_03-16-31.csv",
+        "sha256": "5062fecfb0345581ecae91d8f5943e6983c64f0c37d37f92564f158b3985444a"
+      },
+      {
+        "bytes": 3002709,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_89-2026-07-01_03-16-33.csv",
+        "sha256": "e9a035677b2016aac20615281dede24829dcbfac5ae19075a6d974bb1a501a6d"
+      },
+      {
+        "bytes": 3023170,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_9-2026-07-01_03-13-22.csv",
+        "sha256": "0742c8ea68209343b62a16efd3499ce58950ba33d108ca2c372740503fb94397"
+      },
+      {
+        "bytes": 2983575,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_90-2026-07-01_03-16-35.csv",
+        "sha256": "3ed65243951c3c1798d66edb880fe70b28be25a5bbf0a21deb16bf0546da3eaa"
+      },
+      {
+        "bytes": 2982348,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_91-2026-07-01_03-16-37.csv",
+        "sha256": "64d44cd7f89f3d7fef4ab20859b302cb75be7a278de2cfd0d0a03c558ac6d7d7"
+      },
+      {
+        "bytes": 3001483,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_92-2026-07-01_03-16-39.csv",
+        "sha256": "c0f5b05d59e2e4780d1a4822e8d5f56510cf436c50aa30555eabdcc38194f28c"
+      },
+      {
+        "bytes": 3005390,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_93-2026-07-01_03-16-41.csv",
+        "sha256": "7e76cec9ff97ca3c54835adbc37afc1142ec261ca6ec0c12d951e096113cd199"
+      },
+      {
+        "bytes": 2996577,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_94-2026-07-01_03-16-43.csv",
+        "sha256": "445d0ae9425864ab30824d4d3d58db6d44371d2a00bf2048e01efa8b88afef5a"
+      },
+      {
+        "bytes": 3015278,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_95-2026-07-01_03-16-46.csv",
+        "sha256": "cd6ef3ed36f4f20ae511f693613abdefdd8cb10011735e29ab7bfb946f7bb1eb"
+      },
+      {
+        "bytes": 2997291,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_96-2026-07-01_03-16-48.csv",
+        "sha256": "0991a835221ef13306f9638cd708b3a67a95a0788838560799a2a6502cd12c06"
+      },
+      {
+        "bytes": 2987061,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_97-2026-07-01_03-16-50.csv",
+        "sha256": "37d55e186883ff17516d5aebe8d36a5136b553f053821d416fbf7de912040e37"
+      },
+      {
+        "bytes": 2997506,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_98-2026-07-01_03-16-52.csv",
+        "sha256": "40a917c7f043928b6d046e43200c3d8fa4db24bb486114e88b2c3dd89f8aad57"
+      },
+      {
+        "bytes": 3016650,
+        "path": "experiment_knapsack/data/training_consistent/strongly_correlated/size_40/SC_inst_1_150_items_40_first_stage_11_scenarios_50_consistent_run_consistent_data/opt_99-2026-07-01_03-16-55.csv",
+        "sha256": "ba95a31f118a00e60f19661b7b988b8c8f5c26523596fa9f55f5f1bb45e4ef87"
+      }
+    ],
+    "gamma": 8.0,
+    "index": "experiment_knapsack/results/strict_budget_full504_20261205/warm_input_index.json",
+    "index_sha256": "1315b1bbec158bc16a766415ee2b70f485d3f5b2844a4b0e095f62ebf9c4c0db",
+    "size": 40
+  },
+  "warm_start_policy": "Original consistent pool; native Julia Random.seed!(1);randperm(...)[1:5]. Pending data-only exact selection sidecar."
+}

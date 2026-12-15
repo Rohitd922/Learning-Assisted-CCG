@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 16124,
+      "included_relative_path": "analysis/network_replication/model_scaling_ablation.py",
+      "original_relative_path": "paper_cnas_ccg/model_scaling_ablation.py",
+      "sha256": "713d2c805255ecef5f5bfc5385c9c31403d3a5f7661f124e1443396c36b0dfd3"
+    },
+    {
+      "bytes": 6609,
+      "included_relative_path": "analysis/network_replication/mip_embedding_scaling_ablation.py",
+      "original_relative_path": "paper_cnas_ccg/mip_embedding_scaling_ablation.py",
+      "sha256": "07548966fb4e2d60725c64b869013fe5daf2eeb6210e1609fc6e5283f4e45fea"
+    },
+    {
+      "bytes": 1388,
+      "included_relative_path": "analysis/network_replication/recorded/query/per_case.csv",
+      "original_relative_path": "paper_cnas_ccg/generated_data/model_scaling/per_case.csv",
+      "sha256": "abea156a434b10982b537f306e396edc83daa4e983bebd7c968a4a412c4850de"
+    },
+    {
+      "bytes": 12220,
+      "included_relative_path": "analysis/network_replication/recorded/query/summary.json",
+      "original_relative_path": "paper_cnas_ccg/generated_data/model_scaling/summary.json",
+      "sha256": "c0b0a28379465362021c423616a7788d416c25e7dfe712ad38ebf3b3fd0f3115"
+    },
+    {
+      "bytes": 1306,
+      "included_relative_path": "analysis/network_replication/recorded/mip_embedding/per_case.csv",
+      "original_relative_path": "paper_cnas_ccg/generated_data/model_scaling/mip_embedding/per_case.csv",
+      "sha256": "e7eb287da7fcea75f6beca86a1c749f89831dcf97e874ab2b3a9fb99b61891dc"
+    },
+    {
+      "bytes": 5177,
+      "included_relative_path": "analysis/network_replication/recorded/mip_embedding/summary.json",
+      "original_relative_path": "paper_cnas_ccg/generated_data/model_scaling/mip_embedding/summary.json",
+      "sha256": "daa12d0d1aa2352f7a7827aed700ed2e454296a77137503d698e98542e7680ad"
+    }
+  ],
+  "historical_gurobi_ml_version": "not_recorded",
+  "original_source_bytes_preserved": true,
+  "portable_entrypoint": "analysis/network_replication/run_replication.py",
+  "recorded_checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "recorded_mip_gurobi_version": "13.0.0",
+  "scope": "Original function-preserving width microbenchmarks and retained observations; no training or optimization executed during packaging."
+}

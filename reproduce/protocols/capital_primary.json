@@ -1,0 +1,2017 @@
+{
+  "schema_version": "public_benchmark_inventory_v1",
+  "application": "cb",
+  "settings": {
+    "instances": 250,
+    "scenario_target": 8,
+    "scenario_limit": 16,
+    "online_seconds": 600,
+    "restarts": 30,
+    "gradient_updates": 150
+  },
+  "jobs": [
+    {
+      "arm_id": "n10_seed1",
+      "instance_id": "n10_seed1",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s1",
+      "input_sha256": "bacac51a6827111c20ec606394bb4a53304c3eee4a024eace42457ddc35182b8",
+      "reference_scale": 3.2617202827284375
+    },
+    {
+      "arm_id": "n10_seed2",
+      "instance_id": "n10_seed2",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s2",
+      "input_sha256": "0b5106fdf462e308f41f54eaf007151ea4bd71a4f7bc47be218791c7caf73cc5",
+      "reference_scale": 3.659664708078929
+    },
+    {
+      "arm_id": "n10_seed3",
+      "instance_id": "n10_seed3",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s3",
+      "input_sha256": "ac874a589bf93049a25060edb22d477e21724c6889825f587a8a322b9d53b32c",
+      "reference_scale": 4.389440936647489
+    },
+    {
+      "arm_id": "n10_seed4",
+      "instance_id": "n10_seed4",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s4",
+      "input_sha256": "b3cf16f396ab7d99a7bae5b58685561f109c5ac81a434bd9c9ab7be9f08c1c3f",
+      "reference_scale": 5.361570966389294
+    },
+    {
+      "arm_id": "n10_seed5",
+      "instance_id": "n10_seed5",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s5",
+      "input_sha256": "acbe67d24545484d01f5ab3bf35db99ae802e98ce77f4654af0c69fa1816003a",
+      "reference_scale": 4.826737038515025
+    },
+    {
+      "arm_id": "n10_seed6",
+      "instance_id": "n10_seed6",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s6",
+      "input_sha256": "83a49433f307a1dec526221589fd871aa2a06c642c81663aa4331d20acaadb28",
+      "reference_scale": 4.1846870525621895
+    },
+    {
+      "arm_id": "n10_seed7",
+      "instance_id": "n10_seed7",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s7",
+      "input_sha256": "b442e58b6a9ba22addeef799575f82bacc8c9df113b35719ad3ee40693738d89",
+      "reference_scale": 4.669893808710394
+    },
+    {
+      "arm_id": "n10_seed8",
+      "instance_id": "n10_seed8",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s8",
+      "input_sha256": "e1a372050ce7be3b0dc1dbee0585a3f3376977627f87fb8eaa52261c0f0b0766",
+      "reference_scale": 4.787072906197332
+    },
+    {
+      "arm_id": "n10_seed9",
+      "instance_id": "n10_seed9",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s9",
+      "input_sha256": "5fa18ccf2397a6c8e819407953605bf85156856b053088a39013bd2a1c476e23",
+      "reference_scale": 2.5955036361692456
+    },
+    {
+      "arm_id": "n10_seed10",
+      "instance_id": "n10_seed10",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s10",
+      "input_sha256": "f132b6fbf32432b37c8dce2e77283f5a1e3c3fd6ef3f62813ab7782aad2818a2",
+      "reference_scale": 3.949848318517904
+    },
+    {
+      "arm_id": "n10_seed11",
+      "instance_id": "n10_seed11",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s11",
+      "input_sha256": "62d7d1a89f5649aa6e8bdd8d4f5f9096a257c18a5dab62d3d6b63af8e5093d2e",
+      "reference_scale": 4.272970843074431
+    },
+    {
+      "arm_id": "n10_seed12",
+      "instance_id": "n10_seed12",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s12",
+      "input_sha256": "4c24276b3ec8a73a7cced0f74f0468339f38f407bdbd2313c40a2ebf2907fac0",
+      "reference_scale": 4.1027749411414165
+    },
+    {
+      "arm_id": "n10_seed13",
+      "instance_id": "n10_seed13",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s13",
+      "input_sha256": "c12743634b96fc924104b45d4c8943ea40be39f3bc1b816a04f28bea12552805",
+      "reference_scale": 6.309546653908557
+    },
+    {
+      "arm_id": "n10_seed14",
+      "instance_id": "n10_seed14",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s14",
+      "input_sha256": "9f1b9ff8c947fe90fef507c384a234e852e4404fa372275067e737362d93c8e4",
+      "reference_scale": 4.713187515619754
+    },
+    {
+      "arm_id": "n10_seed15",
+      "instance_id": "n10_seed15",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s15",
+      "input_sha256": "b00954a043a05d92451a9c98506c44b1e574896657191fe3131fcbd0182f16f4",
+      "reference_scale": 3.2446723939401507
+    },
+    {
+      "arm_id": "n10_seed16",
+      "instance_id": "n10_seed16",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s16",
+      "input_sha256": "9e858d908a708f3f2e67f9c871aec237684e86e652b27db36e10124714d46099",
+      "reference_scale": 3.8181182962879454
+    },
+    {
+      "arm_id": "n10_seed17",
+      "instance_id": "n10_seed17",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s17",
+      "input_sha256": "eaec8cfc210a86d424d6bf0782132cc19317ed6d7e13a6b8000a3f5502bfe096",
+      "reference_scale": 3.7094518527284572
+    },
+    {
+      "arm_id": "n10_seed18",
+      "instance_id": "n10_seed18",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s18",
+      "input_sha256": "7723457b650172424845bb3a60bc9afc5743eb78abe274d8c4986fba630f8680",
+      "reference_scale": 5.351599732652461
+    },
+    {
+      "arm_id": "n10_seed19",
+      "instance_id": "n10_seed19",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s19",
+      "input_sha256": "836a703a6aaa6392cadbf923c39c9156f625795da55883e4685e19d1cf09c69a",
+      "reference_scale": 4.255563751372681
+    },
+    {
+      "arm_id": "n10_seed20",
+      "instance_id": "n10_seed20",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s20",
+      "input_sha256": "e3a23426cdfa2250bb2cbd051045e5e9799b42b540325d9cd3bcd5aff5f7a52b",
+      "reference_scale": 5.077230457649305
+    },
+    {
+      "arm_id": "n10_seed21",
+      "instance_id": "n10_seed21",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s21",
+      "input_sha256": "1cfe4796c026c133f8b4ce183f72d713368ecbe0f4b3c1b98c19adb3be9a0160",
+      "reference_scale": 3.2911489983028175
+    },
+    {
+      "arm_id": "n10_seed22",
+      "instance_id": "n10_seed22",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s22",
+      "input_sha256": "a32cef0ce5b62e5361fb1a8c12330338f13cf3059bd0fc1337d1f7e86e4e85f8",
+      "reference_scale": 3.967603109728744
+    },
+    {
+      "arm_id": "n10_seed23",
+      "instance_id": "n10_seed23",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s23",
+      "input_sha256": "d6f6192ebefa0e3d7b7c55cf60a2efc0eb79042eb552383250fcacf86b447af2",
+      "reference_scale": 4.753715547263698
+    },
+    {
+      "arm_id": "n10_seed24",
+      "instance_id": "n10_seed24",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s24",
+      "input_sha256": "892268d492ae31e95e5fa6665f803dce81d02d5719a3726774a9279bd61e9511",
+      "reference_scale": 5.168806722543779
+    },
+    {
+      "arm_id": "n10_seed25",
+      "instance_id": "n10_seed25",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s25",
+      "input_sha256": "4de4a181e5fcc0ca2afe0474c0a7ba6077437dcb03f5cb438ef4e7c309738476",
+      "reference_scale": 4.316651279077173
+    },
+    {
+      "arm_id": "n10_seed26",
+      "instance_id": "n10_seed26",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s26",
+      "input_sha256": "43dc323591b4e3171dd6e2505b17962609671273284d0b8b914fd197746d0e08",
+      "reference_scale": 4.87322458003666
+    },
+    {
+      "arm_id": "n10_seed27",
+      "instance_id": "n10_seed27",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s27",
+      "input_sha256": "8289e221351cdacddf29f3bf5e0608fa226bf9a2049afe7214c027dd46655aa1",
+      "reference_scale": 6.103557564625621
+    },
+    {
+      "arm_id": "n10_seed28",
+      "instance_id": "n10_seed28",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s28",
+      "input_sha256": "0ba3ef7b9b0466863a34f82c991f7f324c4af9ac6e42c8406323472f5dfc813d",
+      "reference_scale": 4.845092040582041
+    },
+    {
+      "arm_id": "n10_seed29",
+      "instance_id": "n10_seed29",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s29",
+      "input_sha256": "d35e8ef90f185f15549be515527a5fa9b8bf1696f67e1b0e14e72477cd68bba4",
+      "reference_scale": 5.309760806971383
+    },
+    {
+      "arm_id": "n10_seed30",
+      "instance_id": "n10_seed30",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s30",
+      "input_sha256": "b1ca77d14cc2105d106377d38586aa4dc8fadbf453d60f63f75251cbe0427508",
+      "reference_scale": 5.0570365604505945
+    },
+    {
+      "arm_id": "n10_seed31",
+      "instance_id": "n10_seed31",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s31",
+      "input_sha256": "73ac991a25dcbaed5ff0579e53ddc45b9463964c5dc12b22f1c4edc09f5db5e3",
+      "reference_scale": 4.574057469250479
+    },
+    {
+      "arm_id": "n10_seed32",
+      "instance_id": "n10_seed32",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s32",
+      "input_sha256": "e441a0ea5064af011a513968bb9407ce95b8bc53040449cc30246c6dde5f6b16",
+      "reference_scale": 5.9335776970271175
+    },
+    {
+      "arm_id": "n10_seed33",
+      "instance_id": "n10_seed33",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s33",
+      "input_sha256": "2df166922b2d898b0320818d608de2f0682480509578479744709255b6d383b0",
+      "reference_scale": 4.195399268169935
+    },
+    {
+      "arm_id": "n10_seed34",
+      "instance_id": "n10_seed34",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s34",
+      "input_sha256": "dc0cfb2bf1b1dfbfc97c42fc8b5a667ce8335dc01feb967a3e1e884ee01e31ee",
+      "reference_scale": 3.6367514504243434
+    },
+    {
+      "arm_id": "n10_seed35",
+      "instance_id": "n10_seed35",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s35",
+      "input_sha256": "b516f5e0a2ece51686fe6740d4675bf3d6dc7eec20213717f5a0867274eac96e",
+      "reference_scale": 4.279309149217777
+    },
+    {
+      "arm_id": "n10_seed36",
+      "instance_id": "n10_seed36",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s36",
+      "input_sha256": "f1460f7a7c9158ca17654334292a058ee77a0330b89b685221bf31beefe68a5a",
+      "reference_scale": 4.429367852515745
+    },
+    {
+      "arm_id": "n10_seed37",
+      "instance_id": "n10_seed37",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s37",
+      "input_sha256": "2d5ada842992b474fa56703517a43ae315744852291ededff75ca98385082507",
+      "reference_scale": 4.803626289385432
+    },
+    {
+      "arm_id": "n10_seed38",
+      "instance_id": "n10_seed38",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s38",
+      "input_sha256": "56e7aa70f2912178c16e783192f620c3d0c4e9a53c3cd7f623bb78f2281ea496",
+      "reference_scale": 4.509448564837984
+    },
+    {
+      "arm_id": "n10_seed39",
+      "instance_id": "n10_seed39",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s39",
+      "input_sha256": "e94e56318c3579e862ab412ded943c31d682c10c1b67d8b4e8fe99d3c74914b3",
+      "reference_scale": 5.135127737024015
+    },
+    {
+      "arm_id": "n10_seed40",
+      "instance_id": "n10_seed40",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s40",
+      "input_sha256": "fbc9e926c18b10064d51e5f508609724bfa854be38df827f6b001501fc56addd",
+      "reference_scale": 4.403563584067711
+    },
+    {
+      "arm_id": "n10_seed41",
+      "instance_id": "n10_seed41",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s41",
+      "input_sha256": "e17c8bc1984a3752fd1b71e3754b2e9d79b295afc27babcdace7f3001d86d0e3",
+      "reference_scale": 3.934327184311789
+    },
+    {
+      "arm_id": "n10_seed42",
+      "instance_id": "n10_seed42",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s42",
+      "input_sha256": "9ba710a3b09f9e16cc166ca21dbb9e2170d1d58923ec25c382a93c8ca45af5d0",
+      "reference_scale": 4.872210988800047
+    },
+    {
+      "arm_id": "n10_seed43",
+      "instance_id": "n10_seed43",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s43",
+      "input_sha256": "30f71a3418232e6a71454654bcdb07e3d27bdd7e3dad73230eba70dba09ab838",
+      "reference_scale": 4.176701392501252
+    },
+    {
+      "arm_id": "n10_seed44",
+      "instance_id": "n10_seed44",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s44",
+      "input_sha256": "019822fe45197f049cebfec819fb0780802370681e41d1715ccfc3f76a6a6678",
+      "reference_scale": 4.403497794004924
+    },
+    {
+      "arm_id": "n10_seed45",
+      "instance_id": "n10_seed45",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s45",
+      "input_sha256": "1a618a8dd89f29820f8a95e8647cd3c44dda060bb7298a76ffde621ff654ae83",
+      "reference_scale": 3.4088553412425435
+    },
+    {
+      "arm_id": "n10_seed46",
+      "instance_id": "n10_seed46",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s46",
+      "input_sha256": "a746e3d01168cc914404cbabd43697e112d68941440becd805dbb3718f5c0b97",
+      "reference_scale": 5.056931188206265
+    },
+    {
+      "arm_id": "n10_seed47",
+      "instance_id": "n10_seed47",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s47",
+      "input_sha256": "f8a6a956535472adca8630e1806f16bd09e5c51c0a816057e545d89f4dc4f53c",
+      "reference_scale": 5.290280323682927
+    },
+    {
+      "arm_id": "n10_seed48",
+      "instance_id": "n10_seed48",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s48",
+      "input_sha256": "7b403c8c89a99a811c3a10683ce9cb6368904ef7d87617d3c4355a97ec143d5b",
+      "reference_scale": 4.619411391137438
+    },
+    {
+      "arm_id": "n10_seed49",
+      "instance_id": "n10_seed49",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s49",
+      "input_sha256": "0357ab177c016a6ec015380d4980442b4e2ae17fb92bf57c666029fffef5853c",
+      "reference_scale": 5.505200429617427
+    },
+    {
+      "arm_id": "n10_seed50",
+      "instance_id": "n10_seed50",
+      "size": 10,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n10_xi4_s50",
+      "input_sha256": "e2b2ab7a19b0ba9126f05fe62b6da44fec8479cb3f2e81cc0767408d2f134aa7",
+      "reference_scale": 4.705710267269655
+    },
+    {
+      "arm_id": "n20_seed1",
+      "instance_id": "n20_seed1",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s1",
+      "input_sha256": "d55fe1f52b0315834ec032154da8705ee98e324a862aa2b77f28df01c9a29072",
+      "reference_scale": 7.4589805936290015
+    },
+    {
+      "arm_id": "n20_seed2",
+      "instance_id": "n20_seed2",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s2",
+      "input_sha256": "731595d0c6656e6adfc3a5b4fd432ee75e409322e035225970cb0b8e8c9dc2e5",
+      "reference_scale": 8.45974477379969
+    },
+    {
+      "arm_id": "n20_seed3",
+      "instance_id": "n20_seed3",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s3",
+      "input_sha256": "508479a6a28c7dff51a275f6287f48b15b2f4ce07b1abccb9c68f319ead5d72b",
+      "reference_scale": 8.44919769739398
+    },
+    {
+      "arm_id": "n20_seed4",
+      "instance_id": "n20_seed4",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s4",
+      "input_sha256": "d4a23ad1da55dffabdd24372eb63e4bcd8c9eb48bf435ae08f20519d203abeb6",
+      "reference_scale": 10.073115702117933
+    },
+    {
+      "arm_id": "n20_seed5",
+      "instance_id": "n20_seed5",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s5",
+      "input_sha256": "8072b8f2bfed8916d2476df33c4062281fa45b72721dfb4cf39e88c005823e81",
+      "reference_scale": 9.163055050096206
+    },
+    {
+      "arm_id": "n20_seed6",
+      "instance_id": "n20_seed6",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s6",
+      "input_sha256": "9cb7bb010bddfa16a14db7f3dd54217585e8e3503fde2be36d380dc09d265ba5",
+      "reference_scale": 10.447039237725734
+    },
+    {
+      "arm_id": "n20_seed7",
+      "instance_id": "n20_seed7",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s7",
+      "input_sha256": "cf5252268790c8415e2db24d75e272ea88be1d8ed6845219d5742890faeadf5d",
+      "reference_scale": 9.209236853388461
+    },
+    {
+      "arm_id": "n20_seed8",
+      "instance_id": "n20_seed8",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s8",
+      "input_sha256": "d4887ecf04b3ee0d287ce38f07ec1c92233c41040f15511f798f0b0854867aea",
+      "reference_scale": 10.069347120422815
+    },
+    {
+      "arm_id": "n20_seed9",
+      "instance_id": "n20_seed9",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s9",
+      "input_sha256": "5038ad573a0d3217ced985b458a207fc927c945c2170dbd7993eee2a4b2e3230",
+      "reference_scale": 8.531234937196375
+    },
+    {
+      "arm_id": "n20_seed10",
+      "instance_id": "n20_seed10",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s10",
+      "input_sha256": "01472f00fa19bd242aee3623546b1a64a05598ae05a24bccc68f9cf27f322e52",
+      "reference_scale": 9.790555703919567
+    },
+    {
+      "arm_id": "n20_seed11",
+      "instance_id": "n20_seed11",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s11",
+      "input_sha256": "18f96b9abe874b2dc1624da9ed0e30d09574558c49470cb787004ff8fc4adae5",
+      "reference_scale": 8.391947517705168
+    },
+    {
+      "arm_id": "n20_seed12",
+      "instance_id": "n20_seed12",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s12",
+      "input_sha256": "61bda0ec8f6c16b625fa7db4fb4a7ab14cfcdf458d4a3182f815e656ea3f0e1b",
+      "reference_scale": 9.377979769380868
+    },
+    {
+      "arm_id": "n20_seed13",
+      "instance_id": "n20_seed13",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s13",
+      "input_sha256": "ab6fe49a24c9b0ee11f160451a7edc2ae546c7cb7dc48b39c046bccb272f4e70",
+      "reference_scale": 9.638445683217766
+    },
+    {
+      "arm_id": "n20_seed14",
+      "instance_id": "n20_seed14",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s14",
+      "input_sha256": "13a9e2bfe42dbcabf4fd51c48db025d079e0f683e4b83435aae42924254532bd",
+      "reference_scale": 9.857808416855388
+    },
+    {
+      "arm_id": "n20_seed15",
+      "instance_id": "n20_seed15",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s15",
+      "input_sha256": "437f3bf3572c8c5fa0a758e1e698180a218f8a45247180db9da47ed217b9468a",
+      "reference_scale": 7.54839268880938
+    },
+    {
+      "arm_id": "n20_seed16",
+      "instance_id": "n20_seed16",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s16",
+      "input_sha256": "19b671505c36ee921897714816c604310c317610fa7d8a3d7ab7512a372d7659",
+      "reference_scale": 7.696296659363075
+    },
+    {
+      "arm_id": "n20_seed17",
+      "instance_id": "n20_seed17",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s17",
+      "input_sha256": "b028a8c7a23f5c7827988cc3d3f7505402dbe139b402fff8145f43153654f932",
+      "reference_scale": 9.02690765959476
+    },
+    {
+      "arm_id": "n20_seed18",
+      "instance_id": "n20_seed18",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s18",
+      "input_sha256": "3b4f9d1f4ce79af9236b8d90f7b0e9a0abc139cec42c92095faf13ce201eadad",
+      "reference_scale": 10.031259769202924
+    },
+    {
+      "arm_id": "n20_seed19",
+      "instance_id": "n20_seed19",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s19",
+      "input_sha256": "efa7e4f9e3a7758b71a95f035392ee153737f2a43f5225e5c887559fd045485a",
+      "reference_scale": 8.498210783449592
+    },
+    {
+      "arm_id": "n20_seed20",
+      "instance_id": "n20_seed20",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s20",
+      "input_sha256": "bbb8d0c61e63181986afe370e78dcb73cb2504de4cfc5b7b27344a4336a029c9",
+      "reference_scale": 9.853821762485541
+    },
+    {
+      "arm_id": "n20_seed21",
+      "instance_id": "n20_seed21",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s21",
+      "input_sha256": "20b211a44f32529fe0dfd2c740ce99b38e6396181613db26bead63baa4780621",
+      "reference_scale": 8.455158888288816
+    },
+    {
+      "arm_id": "n20_seed22",
+      "instance_id": "n20_seed22",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s22",
+      "input_sha256": "ed91826a776d9110d1353681451a44b126070a0867907eee54b8dcb5c44d57e2",
+      "reference_scale": 9.080376057444669
+    },
+    {
+      "arm_id": "n20_seed23",
+      "instance_id": "n20_seed23",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s23",
+      "input_sha256": "bae198e4dd815910582362f61b6856f634ebc6c2ffdcc3cb787543910a15c707",
+      "reference_scale": 9.442891038412213
+    },
+    {
+      "arm_id": "n20_seed24",
+      "instance_id": "n20_seed24",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s24",
+      "input_sha256": "8e6b0f3c4dce6a914d000398473eaa1356d5ab86c5f9e3c49041fa91c5cf8c6c",
+      "reference_scale": 10.750740855063935
+    },
+    {
+      "arm_id": "n20_seed25",
+      "instance_id": "n20_seed25",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s25",
+      "input_sha256": "6d07567dedad0bf9473c70872f8faa18189a060f78ae23ec9568d5f3afbe5361",
+      "reference_scale": 8.713375189944417
+    },
+    {
+      "arm_id": "n20_seed26",
+      "instance_id": "n20_seed26",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s26",
+      "input_sha256": "27012a5993479c017e9d83fddb773412a7f7fcba989502729f02c84c8ed5d4f7",
+      "reference_scale": 9.691811724258129
+    },
+    {
+      "arm_id": "n20_seed27",
+      "instance_id": "n20_seed27",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s27",
+      "input_sha256": "cefb6217fc87a6717ee5b897c528f296d3d1d6087af9ab6e6664c7bb1617b573",
+      "reference_scale": 11.153407096108621
+    },
+    {
+      "arm_id": "n20_seed28",
+      "instance_id": "n20_seed28",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s28",
+      "input_sha256": "b643020fc3b50ac07a22b9a65ce407ada3b78fc0531bd052a5bcca1d8f440533",
+      "reference_scale": 10.110010364516624
+    },
+    {
+      "arm_id": "n20_seed29",
+      "instance_id": "n20_seed29",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s29",
+      "input_sha256": "eb4a523b75324feee4e2a9f9a0b5b209aa5ab9ced967942606f108aa216fb96a",
+      "reference_scale": 10.291958151244616
+    },
+    {
+      "arm_id": "n20_seed30",
+      "instance_id": "n20_seed30",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s30",
+      "input_sha256": "296cb4686dcacd9cdaabc814e3854a95ea626db3282258ce85744f9c4e383ee7",
+      "reference_scale": 9.554584257718679
+    },
+    {
+      "arm_id": "n20_seed31",
+      "instance_id": "n20_seed31",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s31",
+      "input_sha256": "b907ea5ff8803cb63a89b024f8444dc176ab857dd696963384ad7419087a67c8",
+      "reference_scale": 8.241083185730979
+    },
+    {
+      "arm_id": "n20_seed32",
+      "instance_id": "n20_seed32",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s32",
+      "input_sha256": "c113cb7cd3d33b9beb5a6254d5206d381997224e4e75ba75902c356b188be0a1",
+      "reference_scale": 10.388128426378595
+    },
+    {
+      "arm_id": "n20_seed33",
+      "instance_id": "n20_seed33",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s33",
+      "input_sha256": "f56bc628ea4380997b03620e08f0d885b55509f3bdf939c78a134a7152a40beb",
+      "reference_scale": 9.218526854289275
+    },
+    {
+      "arm_id": "n20_seed34",
+      "instance_id": "n20_seed34",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s34",
+      "input_sha256": "55a7606faed8498958fdc4b2a89140cd5ba2bb3e0991dfd939cbc48e60f71681",
+      "reference_scale": 8.8174154656974
+    },
+    {
+      "arm_id": "n20_seed35",
+      "instance_id": "n20_seed35",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s35",
+      "input_sha256": "543f5c8ebcc6090f4f1b457dd6c12f4acbff7027eeb2724ef1d046335238db11",
+      "reference_scale": 9.3856929907826
+    },
+    {
+      "arm_id": "n20_seed36",
+      "instance_id": "n20_seed36",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s36",
+      "input_sha256": "3fcfb57c3fa6866e7ade95cd62e3da08fcca4e3f47afbb8602bf37d4bf686bc4",
+      "reference_scale": 8.534301599297045
+    },
+    {
+      "arm_id": "n20_seed37",
+      "instance_id": "n20_seed37",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s37",
+      "input_sha256": "e6c6e9b0b110054c1a5d224cdcf4858084276c4c4436285bed05c21141f697d5",
+      "reference_scale": 11.029471615538021
+    },
+    {
+      "arm_id": "n20_seed38",
+      "instance_id": "n20_seed38",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s38",
+      "input_sha256": "2eb83b6562c9c7794bb8496761180c72d190a6834a2b8f4fe2240eb7e4327144",
+      "reference_scale": 9.993377633673944
+    },
+    {
+      "arm_id": "n20_seed39",
+      "instance_id": "n20_seed39",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s39",
+      "input_sha256": "78845bc0301a35bd30753991f4cdc2522569ba43d52e41470cdbdefc44f96b00",
+      "reference_scale": 11.831605044492932
+    },
+    {
+      "arm_id": "n20_seed40",
+      "instance_id": "n20_seed40",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s40",
+      "input_sha256": "f37d03d6f373b4ae5b4a6ba0a4a7adc9d160c62cec3501f5e5d3f201f1490580",
+      "reference_scale": 9.96028945757385
+    },
+    {
+      "arm_id": "n20_seed41",
+      "instance_id": "n20_seed41",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s41",
+      "input_sha256": "429c5243de801d85adaf83f7b60869a71aad2b3207d64ae0d125e42704816f41",
+      "reference_scale": 7.787233002724439
+    },
+    {
+      "arm_id": "n20_seed42",
+      "instance_id": "n20_seed42",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s42",
+      "input_sha256": "eeb8c02557957ff25abd72d2b3591c176bc70743e7cb87ee29df890e3b0bc38e",
+      "reference_scale": 8.871678141067019
+    },
+    {
+      "arm_id": "n20_seed43",
+      "instance_id": "n20_seed43",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s43",
+      "input_sha256": "506549fd7b0317f817602480b4721a28469b691c8b0dcb1719121f16d7d04253",
+      "reference_scale": 8.062373675796644
+    },
+    {
+      "arm_id": "n20_seed44",
+      "instance_id": "n20_seed44",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s44",
+      "input_sha256": "8d9a947fd37ca6715a1cebb9925a73c23e2ead6794365e2bf8f5a0ed7dc8d020",
+      "reference_scale": 10.088226455244683
+    },
+    {
+      "arm_id": "n20_seed45",
+      "instance_id": "n20_seed45",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s45",
+      "input_sha256": "768e56d6b83c9a5cb0aae31d9e30ca93968989d89615350fd4cefe7afdf4ef5d",
+      "reference_scale": 9.53739073816218
+    },
+    {
+      "arm_id": "n20_seed46",
+      "instance_id": "n20_seed46",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s46",
+      "input_sha256": "f95b8d35c6f4fd987b13fbe41f3a7c1e8a43073e4f0435af34f814865d568b0c",
+      "reference_scale": 9.852084464181084
+    },
+    {
+      "arm_id": "n20_seed47",
+      "instance_id": "n20_seed47",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s47",
+      "input_sha256": "0e5640aed04e12285074eefe509db0c0efbcbb2d4377c106d80439bb187f2789",
+      "reference_scale": 8.734537051074415
+    },
+    {
+      "arm_id": "n20_seed48",
+      "instance_id": "n20_seed48",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s48",
+      "input_sha256": "414f41c582394397253254c748105db7ec1cc316cb1d7e040aaffba062df9d47",
+      "reference_scale": 8.514084097683053
+    },
+    {
+      "arm_id": "n20_seed49",
+      "instance_id": "n20_seed49",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s49",
+      "input_sha256": "36e92ac6cc1cc40710b905f1fea05b442ddf226e3b7fc064bfde724b715ad78c",
+      "reference_scale": 10.468917259184028
+    },
+    {
+      "arm_id": "n20_seed50",
+      "instance_id": "n20_seed50",
+      "size": 20,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n20_xi4_s50",
+      "input_sha256": "0cb2451c4bf968431a1dd2052a40b2a07ae5bf6a955ca4c50c984361ab095bdd",
+      "reference_scale": 9.940401826830017
+    },
+    {
+      "arm_id": "n30_seed1",
+      "instance_id": "n30_seed1",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s1",
+      "input_sha256": "4b6c171e591ec8d97bb2ef28453822d9967936616b689417322fd16df281784b",
+      "reference_scale": 12.778646991903434
+    },
+    {
+      "arm_id": "n30_seed2",
+      "instance_id": "n30_seed2",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s2",
+      "input_sha256": "34ff95ef765fcb1a766e2ad668c337d70a895de7c163c4e58f43f964ad691023",
+      "reference_scale": 11.452113686746515
+    },
+    {
+      "arm_id": "n30_seed3",
+      "instance_id": "n30_seed3",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s3",
+      "input_sha256": "20c4a85538fe7d1f62ca967d0d143321c63ee77b8292873decf76d69915adc94",
+      "reference_scale": 12.951091230192745
+    },
+    {
+      "arm_id": "n30_seed4",
+      "instance_id": "n30_seed4",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s4",
+      "input_sha256": "f33b4d03e703afed0fa827ff50e978a63e7b41e6f36089900964ebf894d9f4f0",
+      "reference_scale": 15.047130835823499
+    },
+    {
+      "arm_id": "n30_seed5",
+      "instance_id": "n30_seed5",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s5",
+      "input_sha256": "426a3ca586abdd2ff69fee2e54f006c1259461170c21d1d721a86700cee54d9d",
+      "reference_scale": 13.31063245268536
+    },
+    {
+      "arm_id": "n30_seed6",
+      "instance_id": "n30_seed6",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s6",
+      "input_sha256": "0add52473bc613fb2984a85c20bf69bc13d90510f81cfb2e8dea46e923d6f890",
+      "reference_scale": 15.704620627863068
+    },
+    {
+      "arm_id": "n30_seed7",
+      "instance_id": "n30_seed7",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s7",
+      "input_sha256": "f69ff634a025d632c3ccfdd288b74f359ea529acaf7753838a4a002edefd1242",
+      "reference_scale": 14.505844082165567
+    },
+    {
+      "arm_id": "n30_seed8",
+      "instance_id": "n30_seed8",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s8",
+      "input_sha256": "d0a4a6dfcf446847911ffee123b0f0ac52623ba01020f98a8064fcabe3b95fa4",
+      "reference_scale": 14.4285675735217
+    },
+    {
+      "arm_id": "n30_seed9",
+      "instance_id": "n30_seed9",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s9",
+      "input_sha256": "695d38702f94ca5533b1d3b814d141ca9ea1ddf037dd2fa4285b8936b79344d3",
+      "reference_scale": 14.655176750669296
+    },
+    {
+      "arm_id": "n30_seed10",
+      "instance_id": "n30_seed10",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s10",
+      "input_sha256": "e1762421dc567ade4c398afa9afe7425347e462ade5e0cbdf9628d1e6635f04c",
+      "reference_scale": 14.556113225687472
+    },
+    {
+      "arm_id": "n30_seed11",
+      "instance_id": "n30_seed11",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s11",
+      "input_sha256": "5da5a5033b3ebe296fdaaaeb29b79efdb2e72d1b56f522e431cafe88a1b55088",
+      "reference_scale": 12.570414393510143
+    },
+    {
+      "arm_id": "n30_seed12",
+      "instance_id": "n30_seed12",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s12",
+      "input_sha256": "1e4422a6c9f7933ceb9a3c229b78cd97450f03ed04b97d91f64637fa4686b437",
+      "reference_scale": 13.634932777276864
+    },
+    {
+      "arm_id": "n30_seed13",
+      "instance_id": "n30_seed13",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s13",
+      "input_sha256": "70274843121075a7dc3fbf6ee77dc8fa1404add9d69b69c6e4a015af587d4ee8",
+      "reference_scale": 14.186816761590322
+    },
+    {
+      "arm_id": "n30_seed14",
+      "instance_id": "n30_seed14",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s14",
+      "input_sha256": "e324586cc67d6059dbc93dc58c131f11885cee8490ff61f962828c6fa77d768e",
+      "reference_scale": 14.273186502430491
+    },
+    {
+      "arm_id": "n30_seed15",
+      "instance_id": "n30_seed15",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s15",
+      "input_sha256": "5cb0d4b633c073dc2917c4e497631970a456d159ace97dc36a9cf1c7e3f75896",
+      "reference_scale": 12.560627578238787
+    },
+    {
+      "arm_id": "n30_seed16",
+      "instance_id": "n30_seed16",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s16",
+      "input_sha256": "7fd45150c5ccd9bbb5c7f7edd2a2c6f836363946b3d3735582fc75e7ea934c1a",
+      "reference_scale": 12.712801266708961
+    },
+    {
+      "arm_id": "n30_seed17",
+      "instance_id": "n30_seed17",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s17",
+      "input_sha256": "ef63fd58b327bd556f3253f4e30605b6ec0803a35fdd574d9e451249080e0a13",
+      "reference_scale": 12.991628502395928
+    },
+    {
+      "arm_id": "n30_seed18",
+      "instance_id": "n30_seed18",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s18",
+      "input_sha256": "2892c9e430749461a7c343c2ba3e993cbb23fc0a9e67a224ad78bb6efbd2bf96",
+      "reference_scale": 15.683901477605946
+    },
+    {
+      "arm_id": "n30_seed19",
+      "instance_id": "n30_seed19",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s19",
+      "input_sha256": "261e6d3b5d133c5271cc3419d013e712fc3b97cb6b938c9bb07a5d3fff0c9c20",
+      "reference_scale": 14.022952886225088
+    },
+    {
+      "arm_id": "n30_seed20",
+      "instance_id": "n30_seed20",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s20",
+      "input_sha256": "cb4e29511490638613c54af478b032f18a70617268eb142410e92e5f587ec86c",
+      "reference_scale": 15.625369120289186
+    },
+    {
+      "arm_id": "n30_seed21",
+      "instance_id": "n30_seed21",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s21",
+      "input_sha256": "dfd28c4a5d514602351f8b8e434f6fcd5eb3aec4f6363a0fce89a812b457a8e2",
+      "reference_scale": 13.355507148802241
+    },
+    {
+      "arm_id": "n30_seed22",
+      "instance_id": "n30_seed22",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s22",
+      "input_sha256": "31b9301150603427acfddbad024616094a91226447b2521c1f98e097e9cd6c2c",
+      "reference_scale": 14.85521560614314
+    },
+    {
+      "arm_id": "n30_seed23",
+      "instance_id": "n30_seed23",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s23",
+      "input_sha256": "529f25a83f41cd5017bf47a2de21a1cbfa12b5f1705ed08950cefa751675681f",
+      "reference_scale": 14.183692287115113
+    },
+    {
+      "arm_id": "n30_seed24",
+      "instance_id": "n30_seed24",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s24",
+      "input_sha256": "ba5097e22721b6b5b222174458630443689b7d29e1d985a1b2cc12dfd19f3e97",
+      "reference_scale": 16.86813462463935
+    },
+    {
+      "arm_id": "n30_seed25",
+      "instance_id": "n30_seed25",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s25",
+      "input_sha256": "76c4fdc199cb6ef8d72e5b937dc1412d33ecd7ae66884b889385a628f4e52a21",
+      "reference_scale": 13.435057183230905
+    },
+    {
+      "arm_id": "n30_seed26",
+      "instance_id": "n30_seed26",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s26",
+      "input_sha256": "2e67e5a855191e54df8f406f43345f7d9469c56a8ae196aad26bd820889d48c0",
+      "reference_scale": 15.612188944425856
+    },
+    {
+      "arm_id": "n30_seed27",
+      "instance_id": "n30_seed27",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s27",
+      "input_sha256": "12c5d4856540f9e1353e1f2afdf3af7eb736276c05712b435d8d906f3d068ac4",
+      "reference_scale": 14.822877019642329
+    },
+    {
+      "arm_id": "n30_seed28",
+      "instance_id": "n30_seed28",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s28",
+      "input_sha256": "f81f2370c5c502b4e9f87ca7a3d59156e9cdf12e19d3cde8516500ca3ad10d54",
+      "reference_scale": 15.109715974613145
+    },
+    {
+      "arm_id": "n30_seed29",
+      "instance_id": "n30_seed29",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s29",
+      "input_sha256": "9dbd05553f87c5569555a37002c8e65f1316f247a4db2e2fb7af9409efc2a44e",
+      "reference_scale": 15.954017087095218
+    },
+    {
+      "arm_id": "n30_seed30",
+      "instance_id": "n30_seed30",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s30",
+      "input_sha256": "3b227bdf181d49bb54b1b2c2ae6cd4ef4b8263f64f87748eeb1fae909da536f5",
+      "reference_scale": 14.111280471073012
+    },
+    {
+      "arm_id": "n30_seed31",
+      "instance_id": "n30_seed31",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s31",
+      "input_sha256": "4386d96e4866fa84ae104ab38fa8248c78f863a12fe53e55e3054a40c4104bec",
+      "reference_scale": 12.57352477448572
+    },
+    {
+      "arm_id": "n30_seed32",
+      "instance_id": "n30_seed32",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s32",
+      "input_sha256": "8b26a58cad7c966114e4fd393fbd5952b8339e64057f2631be26a4ee3cd27562",
+      "reference_scale": 15.825134768401586
+    },
+    {
+      "arm_id": "n30_seed33",
+      "instance_id": "n30_seed33",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s33",
+      "input_sha256": "d019abca5d3e3e2e95b155928af758374f16b95e1ab5b007a43d2d4a6cdfd644",
+      "reference_scale": 13.55392880279104
+    },
+    {
+      "arm_id": "n30_seed34",
+      "instance_id": "n30_seed34",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s34",
+      "input_sha256": "4f1ba2ba458ef1cee1ee61f4e32203d1223c15f5f4aea0dd007c60fc45f56c46",
+      "reference_scale": 13.472856438132107
+    },
+    {
+      "arm_id": "n30_seed35",
+      "instance_id": "n30_seed35",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s35",
+      "input_sha256": "9e4b9b56b9ad2397a8c26b61fdae692c47f83c69c86183fc81afdf8f028213d4",
+      "reference_scale": 13.219022199222731
+    },
+    {
+      "arm_id": "n30_seed36",
+      "instance_id": "n30_seed36",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s36",
+      "input_sha256": "0fa56c5ed51842294d3ce043306cbf20b4f1347867b5d551c9e709b4a4648c43",
+      "reference_scale": 12.102550426899233
+    },
+    {
+      "arm_id": "n30_seed37",
+      "instance_id": "n30_seed37",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s37",
+      "input_sha256": "a31fada212ed536644939bc2dd269ad32b26a70dbfa23ed647130bdb364cf49e",
+      "reference_scale": 15.409886425291472
+    },
+    {
+      "arm_id": "n30_seed38",
+      "instance_id": "n30_seed38",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s38",
+      "input_sha256": "72c8119ec06e43009f7faa22dea924b991c7397d5eb718f12b1608b7c6544a1e",
+      "reference_scale": 16.358573595539003
+    },
+    {
+      "arm_id": "n30_seed39",
+      "instance_id": "n30_seed39",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s39",
+      "input_sha256": "8df73e36b59f9639a63914182dc852f14e19bf5ab1fdf088f6b8dad50c1a3d33",
+      "reference_scale": 16.50401348057608
+    },
+    {
+      "arm_id": "n30_seed40",
+      "instance_id": "n30_seed40",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s40",
+      "input_sha256": "6a6fdfe98934067f75af2d59d0720f03bd89a6754be82fa8695f3235d1b7cd60",
+      "reference_scale": 15.702163127666413
+    },
+    {
+      "arm_id": "n30_seed41",
+      "instance_id": "n30_seed41",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s41",
+      "input_sha256": "8858d1852db35737a1b5507079eec68e51a513bb3b1048bb8fde59472524ea26",
+      "reference_scale": 12.185464325001046
+    },
+    {
+      "arm_id": "n30_seed42",
+      "instance_id": "n30_seed42",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s42",
+      "input_sha256": "e5f32e0af45ee2d3485ac5e491e34a055fbcde8de9611077c7e3a9cfc27848d3",
+      "reference_scale": 12.860596797042575
+    },
+    {
+      "arm_id": "n30_seed43",
+      "instance_id": "n30_seed43",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s43",
+      "input_sha256": "7991315275dc15a300bbdf8d2764c64c3f1b9a81463b7b720891631533bcb442",
+      "reference_scale": 13.757633387473815
+    },
+    {
+      "arm_id": "n30_seed44",
+      "instance_id": "n30_seed44",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s44",
+      "input_sha256": "e41dab9018d6701e92c9365ca7184c3ad3976151855ee8dfe1567ce733f9ee2f",
+      "reference_scale": 14.78192316122222
+    },
+    {
+      "arm_id": "n30_seed45",
+      "instance_id": "n30_seed45",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s45",
+      "input_sha256": "195bba408f02c6eefde4f3b1bbbe9f7e23c06863027582829a7589f7caecc357",
+      "reference_scale": 13.530247315616512
+    },
+    {
+      "arm_id": "n30_seed46",
+      "instance_id": "n30_seed46",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s46",
+      "input_sha256": "4899d7194f84280b9063145ddc3a218c1c67315a32d66e38b77afa8e69b3bd40",
+      "reference_scale": 13.27696432862012
+    },
+    {
+      "arm_id": "n30_seed47",
+      "instance_id": "n30_seed47",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s47",
+      "input_sha256": "1d1c72bdcb8cf9cc3f032c6929989bc042404095844bb8f27f8510ac9bf12481",
+      "reference_scale": 13.940536690784757
+    },
+    {
+      "arm_id": "n30_seed48",
+      "instance_id": "n30_seed48",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s48",
+      "input_sha256": "7c3c273b4a548d9baf8e4a99f1d7a30ceb004db1194b28949c602f6dfc49d81b",
+      "reference_scale": 12.147694390320778
+    },
+    {
+      "arm_id": "n30_seed49",
+      "instance_id": "n30_seed49",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s49",
+      "input_sha256": "0c530c6a2288422a85d01bad42ef348cd9d4c144f03d33379f6922d1aaef6063",
+      "reference_scale": 15.449009836613538
+    },
+    {
+      "arm_id": "n30_seed50",
+      "instance_id": "n30_seed50",
+      "size": 30,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n30_xi4_s50",
+      "input_sha256": "e3ee54bac724bb22b2e9cbb2f619c69f1672a8665b76da0482b1a70fbcff0e4d",
+      "reference_scale": 14.464639893237393
+    },
+    {
+      "arm_id": "n40_seed1",
+      "instance_id": "n40_seed1",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s1",
+      "input_sha256": "67382683c0fab69b421b605c73e2a7a19dc1fea833bf43e3bee9d98f2b3521ba",
+      "reference_scale": 17.77873885603244
+    },
+    {
+      "arm_id": "n40_seed2",
+      "instance_id": "n40_seed2",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s2",
+      "input_sha256": "250617703284d95f665a9969bf4dac4214dde0f17d244e8b049b2ddeb68bc40d",
+      "reference_scale": 16.15365593928809
+    },
+    {
+      "arm_id": "n40_seed3",
+      "instance_id": "n40_seed3",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s3",
+      "input_sha256": "6295d40f0d07a3f17b9d0b59a1a4d69e6ced9ca733839a586b758a1c43e51656",
+      "reference_scale": 18.309284395881257
+    },
+    {
+      "arm_id": "n40_seed4",
+      "instance_id": "n40_seed4",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s4",
+      "input_sha256": "128ad327223bd1dbaaef8c9397f35c5c8135532325bd70935b6bce0cc794f184",
+      "reference_scale": 19.77306320850083
+    },
+    {
+      "arm_id": "n40_seed5",
+      "instance_id": "n40_seed5",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s5",
+      "input_sha256": "4548faf497084253ac47c3cc176dff8474491d729a449136b5522e776588cf3f",
+      "reference_scale": 17.64748675060914
+    },
+    {
+      "arm_id": "n40_seed6",
+      "instance_id": "n40_seed6",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s6",
+      "input_sha256": "a9018453e3cbfbac6548761c3be71f69fd9cf9f249941dc6653781379305ddba",
+      "reference_scale": 21.169701554308634
+    },
+    {
+      "arm_id": "n40_seed7",
+      "instance_id": "n40_seed7",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s7",
+      "input_sha256": "5cfd0b450259b0b01d286fe39e941e380d33732c9257f158201e80f66f0ab163",
+      "reference_scale": 19.134762435454377
+    },
+    {
+      "arm_id": "n40_seed8",
+      "instance_id": "n40_seed8",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s8",
+      "input_sha256": "ced2abada93fa8f2152425453ee182ad211f85627a4c6c4504e0ca74183551d7",
+      "reference_scale": 19.130779447805622
+    },
+    {
+      "arm_id": "n40_seed9",
+      "instance_id": "n40_seed9",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s9",
+      "input_sha256": "bf3557688ab09f87e8d28b3e63b0491439d867417205278cda796d1dd7ef7a95",
+      "reference_scale": 20.396886672588735
+    },
+    {
+      "arm_id": "n40_seed10",
+      "instance_id": "n40_seed10",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s10",
+      "input_sha256": "797adb8e358d55a5e7429a6151d0bac2de3808876cc6d18dc0e9f6da8d254546",
+      "reference_scale": 18.980659912543885
+    },
+    {
+      "arm_id": "n40_seed11",
+      "instance_id": "n40_seed11",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s11",
+      "input_sha256": "d8ff215438a43b3967d31991ffe32c19e35772f8540ebeddb19ed94c18c399f5",
+      "reference_scale": 18.51308824036052
+    },
+    {
+      "arm_id": "n40_seed12",
+      "instance_id": "n40_seed12",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s12",
+      "input_sha256": "c06601ec34d68ce917845a8a16d6d6929a52606449b76142ff077ed9f531f4ea",
+      "reference_scale": 19.47363743630084
+    },
+    {
+      "arm_id": "n40_seed13",
+      "instance_id": "n40_seed13",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s13",
+      "input_sha256": "a9d2cc98ef47b610dd6daaa90d1d2e57faf937452bf2ac7f0fc7f893542ddb0e",
+      "reference_scale": 18.897451915101886
+    },
+    {
+      "arm_id": "n40_seed14",
+      "instance_id": "n40_seed14",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s14",
+      "input_sha256": "3fe10dd737c4a25f7135102b7a248952a79d436f118398f2923cf3f9d7fd6335",
+      "reference_scale": 19.27092245319659
+    },
+    {
+      "arm_id": "n40_seed15",
+      "instance_id": "n40_seed15",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s15",
+      "input_sha256": "9ae4948da72d6a50c53cd00213875bbe890accb6a6a43810676214489217705e",
+      "reference_scale": 17.12104004949529
+    },
+    {
+      "arm_id": "n40_seed16",
+      "instance_id": "n40_seed16",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s16",
+      "input_sha256": "29d9cb7c2e4e8f7c343fa4d41b960a8589c53402828de7d87462a4a5bc332683",
+      "reference_scale": 16.70734098612888
+    },
+    {
+      "arm_id": "n40_seed17",
+      "instance_id": "n40_seed17",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s17",
+      "input_sha256": "2ee07381d654ddeab16e70312bbfef01bcb1ff8b5d1e55204f9c2cfdb356dc7e",
+      "reference_scale": 17.375715289736196
+    },
+    {
+      "arm_id": "n40_seed18",
+      "instance_id": "n40_seed18",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s18",
+      "input_sha256": "15b6d6676ef9ae344856e170ff511447f37642e40467afa96478251a380f2d26",
+      "reference_scale": 20.31934900036466
+    },
+    {
+      "arm_id": "n40_seed19",
+      "instance_id": "n40_seed19",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s19",
+      "input_sha256": "03e50211e51df0cba66c3f2eb058b3a8adf8b2226ad201296d9a0d7f8e450298",
+      "reference_scale": 18.409091852709075
+    },
+    {
+      "arm_id": "n40_seed20",
+      "instance_id": "n40_seed20",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s20",
+      "input_sha256": "5a8cd3c2ecdb519517ff6faff19edeeac79ef64c91be28c8fe1da7c876c48e04",
+      "reference_scale": 19.875844703462654
+    },
+    {
+      "arm_id": "n40_seed21",
+      "instance_id": "n40_seed21",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s21",
+      "input_sha256": "3b50f6e055a61b2ace77ba41da2a2566a084a5eb643d36a9e3d8479fa558f03e",
+      "reference_scale": 18.538389226323954
+    },
+    {
+      "arm_id": "n40_seed22",
+      "instance_id": "n40_seed22",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s22",
+      "input_sha256": "d957ad5c336d675a8d78e170b4a20f3d68d380716df07135558f9389c2a7b488",
+      "reference_scale": 19.58053511915159
+    },
+    {
+      "arm_id": "n40_seed23",
+      "instance_id": "n40_seed23",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s23",
+      "input_sha256": "3ef89b09d26b8f81ca8bf7d35e07b60c282866595e9e6e82fbe47db85ae633e2",
+      "reference_scale": 18.540922247331824
+    },
+    {
+      "arm_id": "n40_seed24",
+      "instance_id": "n40_seed24",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s24",
+      "input_sha256": "f1507ca70fc1aacef070feee8abae2760a9fbe1e7d6bc64694e05a6fb5c1d5a6",
+      "reference_scale": 22.807457655047255
+    },
+    {
+      "arm_id": "n40_seed25",
+      "instance_id": "n40_seed25",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s25",
+      "input_sha256": "0d1aea99bb857fab40a97c54b94f58f54408ca4db76a78a77d860accb0112e64",
+      "reference_scale": 19.13382617404874
+    },
+    {
+      "arm_id": "n40_seed26",
+      "instance_id": "n40_seed26",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s26",
+      "input_sha256": "968ab38f2202d1c4040d590801ec4a33de12fd15c9851024a5016ee230d675e7",
+      "reference_scale": 20.733515046603845
+    },
+    {
+      "arm_id": "n40_seed27",
+      "instance_id": "n40_seed27",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s27",
+      "input_sha256": "bb0fabb3eac90c226c806f285227c8071ca45b7bc229114e1ae23d7a316bd23a",
+      "reference_scale": 19.81876076307004
+    },
+    {
+      "arm_id": "n40_seed28",
+      "instance_id": "n40_seed28",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s28",
+      "input_sha256": "7682f00546798f6d5f3e63449aadaa34b21820005e323fc79ac4fea9411991d9",
+      "reference_scale": 20.302901217201782
+    },
+    {
+      "arm_id": "n40_seed29",
+      "instance_id": "n40_seed29",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s29",
+      "input_sha256": "562c0848f4c0de57794bc3ab2103dc2cf8648949a30a2958c4a5b2f19cee6da8",
+      "reference_scale": 20.41085903533981
+    },
+    {
+      "arm_id": "n40_seed30",
+      "instance_id": "n40_seed30",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s30",
+      "input_sha256": "dea3036e3e87540b05585181115a5522b5ebedbd06ecc8f4363d37f68819ff78",
+      "reference_scale": 18.807126477091245
+    },
+    {
+      "arm_id": "n40_seed31",
+      "instance_id": "n40_seed31",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s31",
+      "input_sha256": "665596416650e325a3acc45538da63d1d96f88dc38b9c371896bf77265d7fbba",
+      "reference_scale": 16.016903611213486
+    },
+    {
+      "arm_id": "n40_seed32",
+      "instance_id": "n40_seed32",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s32",
+      "input_sha256": "dba21a2d25f1c1cd44ad3624df22246a447ad8a042b560f19e50d5d6fd7a0c8f",
+      "reference_scale": 19.658890407196505
+    },
+    {
+      "arm_id": "n40_seed33",
+      "instance_id": "n40_seed33",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s33",
+      "input_sha256": "2174ae854761bcc429a310c9c9ffe9916f8be7bb4b3f57685f2f0d9042cf3f39",
+      "reference_scale": 18.296540803402635
+    },
+    {
+      "arm_id": "n40_seed34",
+      "instance_id": "n40_seed34",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s34",
+      "input_sha256": "6a391e515aa5236506927e549d9d18aa327a6ac3be3814cae97d242023ba81cd",
+      "reference_scale": 19.70367473401857
+    },
+    {
+      "arm_id": "n40_seed35",
+      "instance_id": "n40_seed35",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s35",
+      "input_sha256": "e08adc9547b26f0ed3a32920473802b522199322b6421b38fee4db5be90a3e37",
+      "reference_scale": 18.92792910650885
+    },
+    {
+      "arm_id": "n40_seed36",
+      "instance_id": "n40_seed36",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s36",
+      "input_sha256": "ef4e9255b93bc6ea5e1a7f53278778e7062f51274acd5c5d175347bce5eb18b3",
+      "reference_scale": 15.935728171036624
+    },
+    {
+      "arm_id": "n40_seed37",
+      "instance_id": "n40_seed37",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s37",
+      "input_sha256": "41842c7109d4eb1a31baf687bd0c25c4159ffb0641432a7510640af602f53e85",
+      "reference_scale": 19.91605009141594
+    },
+    {
+      "arm_id": "n40_seed38",
+      "instance_id": "n40_seed38",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s38",
+      "input_sha256": "4da1e7fab4806abbf3c57b1d7ff411f50034b426ce27f0c5281f1e37a3986e6d",
+      "reference_scale": 20.669490168686043
+    },
+    {
+      "arm_id": "n40_seed39",
+      "instance_id": "n40_seed39",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s39",
+      "input_sha256": "f09311ccf11599274e1b2fc7b23212dc37c578b9808d4b62ad9f11164621f664",
+      "reference_scale": 21.93798234291925
+    },
+    {
+      "arm_id": "n40_seed40",
+      "instance_id": "n40_seed40",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s40",
+      "input_sha256": "6fe1165f280707e1c999568b7b9cf16504eeb1a72cf46bf5b569b6f242f8753c",
+      "reference_scale": 19.229090236828533
+    },
+    {
+      "arm_id": "n40_seed41",
+      "instance_id": "n40_seed41",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s41",
+      "input_sha256": "487d337736e16413077034b555d7b0692a2f00465d7c8dcc61ccc29a8003f205",
+      "reference_scale": 16.83843303947482
+    },
+    {
+      "arm_id": "n40_seed42",
+      "instance_id": "n40_seed42",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s42",
+      "input_sha256": "6c6e0b53f1bb550ca29d8a8a5fcaa5ccc3566972b362c38315f6e3414de4a6ec",
+      "reference_scale": 17.69980598941054
+    },
+    {
+      "arm_id": "n40_seed43",
+      "instance_id": "n40_seed43",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s43",
+      "input_sha256": "d9e61ea995ab6b9eafae940d4c1896b3de29bd7b36022e52ccb58c77fccb302f",
+      "reference_scale": 18.732748548313754
+    },
+    {
+      "arm_id": "n40_seed44",
+      "instance_id": "n40_seed44",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s44",
+      "input_sha256": "b676527f1b47abcd17e7ac61881e6d9242f67434c64805a609ed08fb0c6bf72f",
+      "reference_scale": 18.97666613842123
+    },
+    {
+      "arm_id": "n40_seed45",
+      "instance_id": "n40_seed45",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s45",
+      "input_sha256": "d624cbece0dcc536ff3650a2e7185cc17d1dca2273b45cdb49ad3336899ad587",
+      "reference_scale": 17.74059004807553
+    },
+    {
+      "arm_id": "n40_seed46",
+      "instance_id": "n40_seed46",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s46",
+      "input_sha256": "c5b771cc1c9e03ddaef27010c61d68de37e4ab8987e86caf0e73b5530babf345",
+      "reference_scale": 18.07671198312962
+    },
+    {
+      "arm_id": "n40_seed47",
+      "instance_id": "n40_seed47",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s47",
+      "input_sha256": "c4f4863639490d929d9706bb7063b1db6489faca32f0d0974e010bd944da3d7e",
+      "reference_scale": 18.88287184885136
+    },
+    {
+      "arm_id": "n40_seed48",
+      "instance_id": "n40_seed48",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s48",
+      "input_sha256": "33765e73403ecd15d1a451c5b1b94cb974b4e6f7d91772fb0e16570d45c417fc",
+      "reference_scale": 16.618228941912882
+    },
+    {
+      "arm_id": "n40_seed49",
+      "instance_id": "n40_seed49",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s49",
+      "input_sha256": "2889412d6c0d3fdbf4ecd18ba280387dd1dbfdb65eabf9ef9a6b1076ff1eec01",
+      "reference_scale": 22.092666272132778
+    },
+    {
+      "arm_id": "n40_seed50",
+      "instance_id": "n40_seed50",
+      "size": 40,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n40_xi4_s50",
+      "input_sha256": "e2cf9d48cbe40b08d799ef043d586a0b1d0dd7926c67c2920f3d6c982db0a363",
+      "reference_scale": 20.33751984877845
+    },
+    {
+      "arm_id": "n50_seed1",
+      "instance_id": "n50_seed1",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s1",
+      "input_sha256": "02bb8e7cf23e472aac8af806f74fc0a6977bb8f156707f6466052fa2a7372e8d",
+      "reference_scale": 22.534857684324383
+    },
+    {
+      "arm_id": "n50_seed2",
+      "instance_id": "n50_seed2",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s2",
+      "input_sha256": "100c9559c58cf7d2e86ac66f9b87aebd1666237ff3dd90095fe77c53ec84cf45",
+      "reference_scale": 22.013182609282698
+    },
+    {
+      "arm_id": "n50_seed3",
+      "instance_id": "n50_seed3",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s3",
+      "input_sha256": "5a7598dddb3f58baedca052c683c7add3a65f543e38e9bfee1bd2b249d2d3f1c",
+      "reference_scale": 22.574761915603613
+    },
+    {
+      "arm_id": "n50_seed4",
+      "instance_id": "n50_seed4",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s4",
+      "input_sha256": "6a6ee68b30f21cae66a95a01e4f01af5216d984773455ec47e68a3c18f0d5e90",
+      "reference_scale": 24.56634788253855
+    },
+    {
+      "arm_id": "n50_seed5",
+      "instance_id": "n50_seed5",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s5",
+      "input_sha256": "4d9cf3222de485f7d0eba08ab0b6aa8c21ce1014974740614d8e0bfe649ded18",
+      "reference_scale": 23.24592474540195
+    },
+    {
+      "arm_id": "n50_seed6",
+      "instance_id": "n50_seed6",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s6",
+      "input_sha256": "026b9689c044f029def4c8046d6279e2a2c9807cd3ea36ed82e913fa21577d3c",
+      "reference_scale": 26.423393484202993
+    },
+    {
+      "arm_id": "n50_seed7",
+      "instance_id": "n50_seed7",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s7",
+      "input_sha256": "6cfc844fa293bb05173a5e6253ba43a4301099dc38a82b354db11d373426fabd",
+      "reference_scale": 24.020434943399888
+    },
+    {
+      "arm_id": "n50_seed8",
+      "instance_id": "n50_seed8",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s8",
+      "input_sha256": "9ce287801997a2a79684d198c6c00e4e8faf7c483389bda6763dcfac6db192dd",
+      "reference_scale": 23.741640493441754
+    },
+    {
+      "arm_id": "n50_seed9",
+      "instance_id": "n50_seed9",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s9",
+      "input_sha256": "1c76da88189a711459372eeaeb1d64468cd2d0d24aea55f1418207ad1c2c9d53",
+      "reference_scale": 25.508558369363936
+    },
+    {
+      "arm_id": "n50_seed10",
+      "instance_id": "n50_seed10",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s10",
+      "input_sha256": "cfb5ed7fb4ff583e71abdfef9eb0ef58739aa86aeb6d433313697b908526146c",
+      "reference_scale": 23.900899134083968
+    },
+    {
+      "arm_id": "n50_seed11",
+      "instance_id": "n50_seed11",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s11",
+      "input_sha256": "2fffd09dbc3d8278773b0b8abbd2bbf4f7ba8b69d6f9cf9b20d5b90d0e480501",
+      "reference_scale": 22.677184809218033
+    },
+    {
+      "arm_id": "n50_seed12",
+      "instance_id": "n50_seed12",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s12",
+      "input_sha256": "2526e3d5465d1991612ce9d5efa8ce7eb949f16b62e7fdb4bf49d35e606073e4",
+      "reference_scale": 24.021994061534826
+    },
+    {
+      "arm_id": "n50_seed13",
+      "instance_id": "n50_seed13",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s13",
+      "input_sha256": "c8fee00ac01c008181143cef95b49e419a5563c400f55b421beb136b6510dc52",
+      "reference_scale": 23.404482577308844
+    },
+    {
+      "arm_id": "n50_seed14",
+      "instance_id": "n50_seed14",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s14",
+      "input_sha256": "07b9d675b562ccf10ac7bfc8cced0a2ba9407c5170f97d79d34ab1be2340f8c5",
+      "reference_scale": 24.212433831778434
+    },
+    {
+      "arm_id": "n50_seed15",
+      "instance_id": "n50_seed15",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s15",
+      "input_sha256": "8ae97779378d72c063fec2a7fa9d08731edbc492ae72f0be349cc664ba95782d",
+      "reference_scale": 20.097185372376472
+    },
+    {
+      "arm_id": "n50_seed16",
+      "instance_id": "n50_seed16",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s16",
+      "input_sha256": "886c4b5655e78756c79c572cd8ce5126a108da09bd0c4ae368c6b2041eec219e",
+      "reference_scale": 21.11525058505047
+    },
+    {
+      "arm_id": "n50_seed17",
+      "instance_id": "n50_seed17",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s17",
+      "input_sha256": "b44d95510f16211fd57441627ea5629c0a90a0ea851f90ca28667658f7453f1a",
+      "reference_scale": 23.31108132057034
+    },
+    {
+      "arm_id": "n50_seed18",
+      "instance_id": "n50_seed18",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s18",
+      "input_sha256": "19f4d53adf2bebd9ce105f5b64e74d17a267940bcf869ad4248415a5a983e9ff",
+      "reference_scale": 23.46839677885094
+    },
+    {
+      "arm_id": "n50_seed19",
+      "instance_id": "n50_seed19",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s19",
+      "input_sha256": "553ce15da9c6db65aace67dabde6dcf7010952517dbf842e293de055ebc5f6d7",
+      "reference_scale": 22.824015550328777
+    },
+    {
+      "arm_id": "n50_seed20",
+      "instance_id": "n50_seed20",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s20",
+      "input_sha256": "ff097cc670577d8d7c2f494531eeba4d1a3d3b2e33c75c191be8dda3ddbf8a77",
+      "reference_scale": 24.234141087485835
+    },
+    {
+      "arm_id": "n50_seed21",
+      "instance_id": "n50_seed21",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s21",
+      "input_sha256": "b69e0757a7e6db92c52fe37f1d279f480fa6bf16795c4e520603f4210317b892",
+      "reference_scale": 24.833508250103556
+    },
+    {
+      "arm_id": "n50_seed22",
+      "instance_id": "n50_seed22",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s22",
+      "input_sha256": "483c9e4dbe4be36b009ab04230fcd481b2b64d2a8d6109ddc1a370459dfe7174",
+      "reference_scale": 22.933469192799926
+    },
+    {
+      "arm_id": "n50_seed23",
+      "instance_id": "n50_seed23",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s23",
+      "input_sha256": "003c66fa2c5d57e4e931f4a5a1e59afd3bd296fc14a38bdd87e311c68726114d",
+      "reference_scale": 23.564462013492395
+    },
+    {
+      "arm_id": "n50_seed24",
+      "instance_id": "n50_seed24",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s24",
+      "input_sha256": "0d35c2463644f97b067478af5a1449b26f313b0be1b606825b0b19a3c06b7fd6",
+      "reference_scale": 27.853028368203503
+    },
+    {
+      "arm_id": "n50_seed25",
+      "instance_id": "n50_seed25",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s25",
+      "input_sha256": "9e04125fd3428c631edfda5d0a89ebb91244b8671fe0ea2662fafe305ff28575",
+      "reference_scale": 23.848732085359785
+    },
+    {
+      "arm_id": "n50_seed26",
+      "instance_id": "n50_seed26",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s26",
+      "input_sha256": "e0ff5d546b238e9f955bd528d2818de006f6928bf9d516f27cf39cd568fbb7a2",
+      "reference_scale": 26.489792731735147
+    },
+    {
+      "arm_id": "n50_seed27",
+      "instance_id": "n50_seed27",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s27",
+      "input_sha256": "2c9840d6cdb088e983d681206fbe2d7c572393ff599700a2f9cea4432ae8b38f",
+      "reference_scale": 25.572379297885828
+    },
+    {
+      "arm_id": "n50_seed28",
+      "instance_id": "n50_seed28",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s28",
+      "input_sha256": "6b8c3e30c2e0a60243b6c25f6e4b66eb78ae71123cdc042583aad456448479ec",
+      "reference_scale": 24.99715060627157
+    },
+    {
+      "arm_id": "n50_seed29",
+      "instance_id": "n50_seed29",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s29",
+      "input_sha256": "3baef28c33f18b27a22906831d765dbe5af0160843d35fc6b9ce48171a5fd6e9",
+      "reference_scale": 26.639044609934135
+    },
+    {
+      "arm_id": "n50_seed30",
+      "instance_id": "n50_seed30",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s30",
+      "input_sha256": "4c87c182a055884268f8150328bb095f4109a4d228af6c3978dec591f449cdc3",
+      "reference_scale": 23.021290045084108
+    },
+    {
+      "arm_id": "n50_seed31",
+      "instance_id": "n50_seed31",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s31",
+      "input_sha256": "948dae499b80e3bd74029c6048120f288f6adeba9ef51ddb45ec98a6ef98f361",
+      "reference_scale": 20.905392562712503
+    },
+    {
+      "arm_id": "n50_seed32",
+      "instance_id": "n50_seed32",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s32",
+      "input_sha256": "17c195a959462aea641a1610dee5f83b00ec20f625df1b39266dd59f2589ad9e",
+      "reference_scale": 24.584005110671693
+    },
+    {
+      "arm_id": "n50_seed33",
+      "instance_id": "n50_seed33",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s33",
+      "input_sha256": "29a3efc18822d512e208e3346449b2bf2b438ff829f4f2aadf6cf6ad7c76aa50",
+      "reference_scale": 22.368789874943978
+    },
+    {
+      "arm_id": "n50_seed34",
+      "instance_id": "n50_seed34",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s34",
+      "input_sha256": "e8596eaf3ab4b6be3dfefad666204b67a3270e526e65a391999dfd6bc5f9dc3c",
+      "reference_scale": 24.280701131965603
+    },
+    {
+      "arm_id": "n50_seed35",
+      "instance_id": "n50_seed35",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s35",
+      "input_sha256": "f65d0d31a9829e586593010176d7cca344b6af3287612a8231a767f4c485570e",
+      "reference_scale": 23.163768064813645
+    },
+    {
+      "arm_id": "n50_seed36",
+      "instance_id": "n50_seed36",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s36",
+      "input_sha256": "efd6b5555519ebfacb54d08e6ce5f631055fb7447418db2f2bde7317845ebfe5",
+      "reference_scale": 20.395614190863313
+    },
+    {
+      "arm_id": "n50_seed37",
+      "instance_id": "n50_seed37",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s37",
+      "input_sha256": "630d561c4e42a9c16e2ea3b97b080eed928e3f07a8979b52cee3557733e00995",
+      "reference_scale": 24.770113240926204
+    },
+    {
+      "arm_id": "n50_seed38",
+      "instance_id": "n50_seed38",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s38",
+      "input_sha256": "ee78ecf660c65fc1f546f866aff77f89dcf0b8df18fb962ce69fe50a3d70e69f",
+      "reference_scale": 24.829381053209755
+    },
+    {
+      "arm_id": "n50_seed39",
+      "instance_id": "n50_seed39",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s39",
+      "input_sha256": "9613917301cd75edc7c84c63931c3a8df670b42e2d7ad8fa976921735bf3a90e",
+      "reference_scale": 25.948443107087975
+    },
+    {
+      "arm_id": "n50_seed40",
+      "instance_id": "n50_seed40",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s40",
+      "input_sha256": "3a0a641967598a882a0dee467d05148bc2d70895fbb13316a519d43c3c6c8f0c",
+      "reference_scale": 24.262173718176516
+    },
+    {
+      "arm_id": "n50_seed41",
+      "instance_id": "n50_seed41",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s41",
+      "input_sha256": "e499559f49458c558b50b2e8a37a65fa475c4db2346463e2f433b45d3bd124cc",
+      "reference_scale": 21.367923315519768
+    },
+    {
+      "arm_id": "n50_seed42",
+      "instance_id": "n50_seed42",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s42",
+      "input_sha256": "8699f74f5bffafb22c8ef90d0676986c6067f309b1e1c5453eb47b748bbf407e",
+      "reference_scale": 21.724127812616242
+    },
+    {
+      "arm_id": "n50_seed43",
+      "instance_id": "n50_seed43",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s43",
+      "input_sha256": "176c10164d9133deb296c771548d4225b7aeb5cafa9c0bb8b8efd1bbbef8736a",
+      "reference_scale": 24.45158689216205
+    },
+    {
+      "arm_id": "n50_seed44",
+      "instance_id": "n50_seed44",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s44",
+      "input_sha256": "e2e1048d4109b570002c4b512e8199ad61c080300d67b06e1a01758892f67ee8",
+      "reference_scale": 25.107522653061523
+    },
+    {
+      "arm_id": "n50_seed45",
+      "instance_id": "n50_seed45",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s45",
+      "input_sha256": "047efb352909224833428b08bb4cad5a8204174cf56bf76d592980cd5ac6b810",
+      "reference_scale": 22.576001193890246
+    },
+    {
+      "arm_id": "n50_seed46",
+      "instance_id": "n50_seed46",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s46",
+      "input_sha256": "a9c93ad3885432692afc69940c2d626f5844ba7e8b3f272fde54a65122f31349",
+      "reference_scale": 21.343616459441268
+    },
+    {
+      "arm_id": "n50_seed47",
+      "instance_id": "n50_seed47",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s47",
+      "input_sha256": "8cf79ec9e22ee7aa61baebbbea50f6ffe5764f7d3f1daa94dedb09206e21d12c",
+      "reference_scale": 22.836785627355503
+    },
+    {
+      "arm_id": "n50_seed48",
+      "instance_id": "n50_seed48",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s48",
+      "input_sha256": "50496af2e6d5883a3a4b34c09f9967814640bfeb51309bc6b685fb985491de44",
+      "reference_scale": 21.922304029038553
+    },
+    {
+      "arm_id": "n50_seed49",
+      "instance_id": "n50_seed49",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s49",
+      "input_sha256": "1d8059dc55b8006a27341abc394114eb22b167b45e01a6ea6a7af0a7214e0c29",
+      "reference_scale": 26.70848298754757
+    },
+    {
+      "arm_id": "n50_seed50",
+      "instance_id": "n50_seed50",
+      "size": 50,
+      "input_path": "experiment_capital_budgeting/data/benchmarks/CB_n50_xi4_s50",
+      "input_sha256": "fed519d130ecccdcaefb3d0753ae7c5558a3a27b69ebf9b4cd1141846554f477",
+      "reference_scale": 26.38292394753497
+    }
+  ],
+  "historical_protocol_replay": false,
+  "scope": "Published benchmark inputs and selected settings; fresh reproduction uses a locally bound public protocol.",
+  "model_root": "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918"
+}

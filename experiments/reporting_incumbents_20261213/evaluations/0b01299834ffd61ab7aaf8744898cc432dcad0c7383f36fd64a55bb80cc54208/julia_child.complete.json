@@ -1,0 +1,28 @@
+{
+  "schema_version": "owned_julia_child_v3",
+  "started_utc": "2026-12-14T01:39:04.540329Z",
+  "started_observer_ns": 223772976521100,
+  "observation_clock": "time.perf_counter_ns / Windows QueryPerformanceCounter",
+  "command": [
+    "C:\\Users\\rohit\\.julia\\juliaup\\julia-1.12.4+0.x64.w64.mingw32\\bin\\julia.exe",
+    "--startup-file=no",
+    "--pkgimages=no",
+    "--project=C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_knapsack\\scripts\\cnas_runtime_20261205_v5\\evaluate_decision.jl",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\cnas_runtime_20261205_v5\\primary_runs_v1\\materialized\\ks_literal_materialization\\primary_preparation\\inputs\\ks_primary_67a6b74519e2c0a8b832.json",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\decisions\\0b01299834ffd61ab7aaf8744898cc432dcad0c7383f36fd64a55bb80cc54208.json",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\evaluations\\0b01299834ffd61ab7aaf8744898cc432dcad0c7383f36fd64a55bb80cc54208\\evaluation.json"
+  ],
+  "spec_sha256": "1ed0d6cec422b197f0ffe1168c2f00024aed11355e3f67dd5b66ea73042b2a73",
+  "parent_bootstrap_job_inherited": true,
+  "pid": 41824,
+  "creation_filetime": 134416859445464264,
+  "exit_code": 0,
+  "exit_observed_ns": 223794100810200,
+  "exit_filetime": 134416859656111253,
+  "kernel_seconds": 0.65625,
+  "user_seconds": 20.265625,
+  "finished_utc": "2026-12-14T01:39:25.668447Z",
+  "finished_observer_ns": 223794100846200,
+  "process_wall_seconds": 21.1243251
+}

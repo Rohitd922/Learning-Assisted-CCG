@@ -1,0 +1,35 @@
+Neur2RODeepSet(
+  (first_embed): SetEmbedder(
+    (phi): Sequential(
+      (0): Linear(in_features=8, out_features=48, bias=True)
+      (1): ReLU()
+      (2): Linear(in_features=48, out_features=24, bias=True)
+      (3): ReLU()
+    )
+    (rho): Sequential(
+      (0): Linear(in_features=24, out_features=64, bias=True)
+      (1): ReLU()
+      (2): Linear(in_features=64, out_features=16, bias=True)
+      (3): ReLU()
+    )
+  )
+  (scenario_embed): SetEmbedder(
+    (phi): Sequential(
+      (0): Linear(in_features=8, out_features=48, bias=True)
+      (1): ReLU()
+      (2): Linear(in_features=48, out_features=24, bias=True)
+      (3): ReLU()
+    )
+    (rho): Sequential(
+      (0): Linear(in_features=24, out_features=64, bias=True)
+      (1): ReLU()
+      (2): Linear(in_features=64, out_features=16, bias=True)
+      (3): ReLU()
+    )
+  )
+  (value_net): Sequential(
+    (0): Linear(in_features=32, out_features=16, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=16, out_features=1, bias=True)
+  )
+)

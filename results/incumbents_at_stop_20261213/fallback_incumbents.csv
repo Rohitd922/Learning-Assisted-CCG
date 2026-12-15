@@ -1,0 +1,4 @@
+study,case_id,instance_id,original_termination_reason,original_native_eligible,native_online_seconds,reported_incumbent_available,reward_lower,reward_upper,selected_native_keypath,new_posthoc_seconds
+primary,ks_primary_559a83a4f6f8ec310b55,"(70, :SC, 80, 0.1, 0.1)",budget_unresolved,False,3.9898860999383032,True,29729.676540987723,29729.676703675348,last_accepted.x,26.5646396
+primary,ks_primary_5d63e7e64b2eb358451b,"(30, :UN, 80, 0.2, 0.1)",native_primal_unresolved,False,19.58984499995131,True,13132.799359585131,13132.799422222373,last_accepted.x,0.0
+primary,ks_primary_2c837ee4ca78fccd6f99,"(50, :SC, 80, 0.15, 0.1)",budget_unresolved,False,3.93566890002694,True,21959.82025014029,21959.82037324876,last_accepted.x,21.6761073

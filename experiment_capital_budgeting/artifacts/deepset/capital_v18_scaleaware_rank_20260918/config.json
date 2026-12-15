@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "created_utc": "2026-09-18T17:29:22.508539+00:00",
+  "algorithm": "capital_budgeting_v18_scaleaware_ranking_finetune",
+  "warm_artifact_dir": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_capital_budgeting\\artifacts\\deepset\\exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002",
+  "warm_model_sha256": "474fec57c8405632fd2fa32c38f5719d8775b0df9c4238e35c1924686ea84c58",
+  "data_run": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_capital_budgeting\\data\\training\\run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002",
+  "source_manifest_sha256": "1363bc15d764799ccc3f93cce5096459946875cfd935105714eacd109fb76b6b",
+  "prediction_target": "negative_total_revenue",
+  "exact_feasibility_oracle": true,
+  "milp_safe_modules": [
+    "Linear",
+    "ReLU"
+  ],
+  "aggregation": "sum",
+  "device": "cuda",
+  "epochs": 22,
+  "group_batch_size": 32,
+  "learning_rate": 0.0007,
+  "seed": 74001,
+  "scenarios_per_decision": 50,
+  "loss": {
+    "mse_anchor": 1.0,
+    "balanced_pairwise": 0.075,
+    "balanced_expected_regret": 0.175,
+    "prediction_standardization": "within_exact_50_scenario_decision_group",
+    "normalization": "detached_batchwise_match_to_mse"
+  },
+  "mse_cap_ratio": 1.15,
+  "split_counts": {
+    "train_rows": 200000,
+    "validation_rows": 25000,
+    "test_rows": 25000,
+    "train_decision_groups": 4000,
+    "validation_decision_groups": 500,
+    "test_decision_groups": 500
+  }
+}

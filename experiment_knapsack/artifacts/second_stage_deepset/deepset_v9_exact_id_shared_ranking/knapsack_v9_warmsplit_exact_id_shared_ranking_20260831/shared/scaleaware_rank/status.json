@@ -1,0 +1,215 @@
+{
+  "status": "completed",
+  "finished_utc": "2026-09-01T01:07:21.692185+00:00",
+  "ablation": "scaleaware_rank",
+  "contract_hash": "2fd09bedc8429ca7b0df08448adefce892bef9a10a1ec060662b1e1a9448b567",
+  "best_epoch": 12,
+  "epochs_completed": 22,
+  "runtime_sec_this_invocation": 485.8483812001068,
+  "best_model_path": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_knapsack\\artifacts\\second_stage_deepset\\deepset_v9_exact_id_shared_ranking\\knapsack_v9_warmsplit_exact_id_shared_ranking_20260831\\shared\\scaleaware_rank\\best_model.pth",
+  "best_model_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "warm_validation": {
+    "scaled_mse": 0.0002801144146360457,
+    "scaled_mae": 0.01195574551820755,
+    "original_mse": 421337.4026126537,
+    "original_mae": 413.73168771271656,
+    "normalized_top1_adversarial_regret": 0.10463059937343011,
+    "recall_at_5": 0.4178217821782178,
+    "spearman": 0.49015373278024077,
+    "sample_count": 50500,
+    "decision_group_count": 1010,
+    "by_size": {
+      "20": {
+        "scaled_mse": 0.0002529047487769276,
+        "scaled_mae": 0.012656224891543388,
+        "original_mse": 62459.360664962114,
+        "original_mae": 198.89527258300782,
+        "normalized_top1_adversarial_regret": 0.16440779829314572,
+        "recall_at_5": 0.25,
+        "spearman": 0.42504501800720285,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "30": {
+        "scaled_mse": 0.0002871260221581906,
+        "scaled_mae": 0.01243880856782198,
+        "original_mse": 138057.6807657442,
+        "original_mae": 272.75500927734373,
+        "normalized_top1_adversarial_regret": 0.1071394997040799,
+        "recall_at_5": 0.4,
+        "spearman": 0.43925090036014397,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "40": {
+        "scaled_mse": 0.0002848040603566915,
+        "scaled_mae": 0.011337553150951862,
+        "original_mse": 250627.56034768076,
+        "original_mae": 336.32616350446426,
+        "normalized_top1_adversarial_regret": 0.09663711808556842,
+        "recall_at_5": 0.45,
+        "spearman": 0.4915767449837077,
+        "sample_count": 7000,
+        "decision_group_count": 140
+      },
+      "50": {
+        "scaled_mse": 0.00020340268383733928,
+        "scaled_mae": 0.010514062829315662,
+        "original_mse": 246509.85639707994,
+        "original_mae": 366.02386352539065,
+        "normalized_top1_adversarial_regret": 0.11146704880619733,
+        "recall_at_5": 0.48125,
+        "spearman": 0.48454261704681867,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "60": {
+        "scaled_mse": 0.00019462966884020716,
+        "scaled_mae": 0.010977288708090782,
+        "original_mse": 348537.40644252126,
+        "original_mae": 464.53158482142857,
+        "normalized_top1_adversarial_regret": 0.07125379639214656,
+        "recall_at_5": 0.44285714285714284,
+        "spearman": 0.488918538844109,
+        "sample_count": 7000,
+        "decision_group_count": 140
+      },
+      "70": {
+        "scaled_mse": 0.00034277414670214057,
+        "scaled_mae": 0.011440963484346867,
+        "original_mse": 857989.2459241479,
+        "original_mae": 572.3998160807291,
+        "normalized_top1_adversarial_regret": 0.057937302342101614,
+        "recall_at_5": 0.4083333333333333,
+        "spearman": 0.5457478991596638,
+        "sample_count": 6000,
+        "decision_group_count": 120
+      },
+      "80": {
+        "scaled_mse": 0.00042855850188061595,
+        "scaled_mae": 0.014468111097812653,
+        "original_mse": 1286035.9086523713,
+        "original_mae": 792.5621433293269,
+        "normalized_top1_adversarial_regret": 0.10721081208218802,
+        "recall_at_5": 0.5153846153846153,
+        "spearman": 0.5883232062055592,
+        "sample_count": 6500,
+        "decision_group_count": 130
+      }
+    }
+  },
+  "selected_validation": {
+    "scaled_mse": 0.0002904905704781413,
+    "scaled_mae": 0.012060039676725864,
+    "original_mse": 450223.3404610231,
+    "original_mae": 420.2632979675897,
+    "normalized_top1_adversarial_regret": 0.10087513577972208,
+    "recall_at_5": 0.4198019801980198,
+    "spearman": 0.4956895391820094,
+    "sample_count": 50500,
+    "decision_group_count": 1010,
+    "by_size": {
+      "20": {
+        "scaled_mse": 0.00025550424470566213,
+        "scaled_mae": 0.01258216705173254,
+        "original_mse": 63101.360165517595,
+        "original_mae": 197.7314175415039,
+        "normalized_top1_adversarial_regret": 0.15503583726963155,
+        "recall_at_5": 0.26875,
+        "spearman": 0.43522989195678263,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "30": {
+        "scaled_mse": 0.0002892937045544386,
+        "scaled_mae": 0.012377813458442688,
+        "original_mse": 139099.9474814968,
+        "original_mae": 271.4175419921875,
+        "normalized_top1_adversarial_regret": 0.10464921964090394,
+        "recall_at_5": 0.4,
+        "spearman": 0.4390120048019207,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "40": {
+        "scaled_mse": 0.00028770885546691716,
+        "scaled_mae": 0.01134629175066948,
+        "original_mse": 253183.78829857308,
+        "original_mae": 336.5853953683036,
+        "normalized_top1_adversarial_regret": 0.0977820978587705,
+        "recall_at_5": 0.45,
+        "spearman": 0.49885302692505573,
+        "sample_count": 7000,
+        "decision_group_count": 140
+      },
+      "50": {
+        "scaled_mse": 0.0001979322114493698,
+        "scaled_mae": 0.010448122397065163,
+        "original_mse": 239880.05877310465,
+        "original_mae": 363.72826904296875,
+        "normalized_top1_adversarial_regret": 0.10876811176565501,
+        "recall_at_5": 0.45625,
+        "spearman": 0.4849285714285713,
+        "sample_count": 8000,
+        "decision_group_count": 160
+      },
+      "60": {
+        "scaled_mse": 0.00019481575873214751,
+        "scaled_mae": 0.010901770554482937,
+        "original_mse": 348870.63250778033,
+        "original_mae": 461.33587527901784,
+        "normalized_top1_adversarial_regret": 0.07026878367078261,
+        "recall_at_5": 0.45,
+        "spearman": 0.4963169267707082,
+        "sample_count": 7000,
+        "decision_group_count": 140
+      },
+      "70": {
+        "scaled_mse": 0.00035827711690217257,
+        "scaled_mae": 0.011912384070456028,
+        "original_mse": 896794.2861741981,
+        "original_mae": 595.9853352864583,
+        "normalized_top1_adversarial_regret": 0.05489770454708144,
+        "recall_at_5": 0.4,
+        "spearman": 0.5457567026810725,
+        "sample_count": 6000,
+        "decision_group_count": 120
+      },
+      "80": {
+        "scaled_mse": 0.0004923995002172887,
+        "scaled_mae": 0.01516253687441349,
+        "original_mse": 1477612.4768047768,
+        "original_mae": 830.6027403846153,
+        "normalized_top1_adversarial_regret": 0.09858870915032016,
+        "recall_at_5": 0.5384615384615384,
+        "spearman": 0.6028043217286915,
+        "sample_count": 6500,
+        "decision_group_count": 130
+      }
+    }
+  },
+  "selected_mse_cap": {
+    "cap_ratio": 1.15,
+    "pass": true,
+    "maximum_ratio": 1.1489668226310372,
+    "ratios": {
+      "aggregate_scaled_mse": 1.0370425629669127,
+      "aggregate_original_mse": 1.0685577346545827,
+      "size_20_scaled_mse": 1.0102785572090123,
+      "size_20_original_mse": 1.0102786755054896,
+      "size_30_scaled_mse": 1.0075495853004006,
+      "size_30_original_mse": 1.0075495018456895,
+      "size_40_scaled_mse": 1.0101992756233449,
+      "size_40_original_mse": 1.0101993090757706,
+      "size_50_scaled_mse": 0.9731052103897301,
+      "size_50_original_mse": 0.9731053446670467,
+      "size_60_scaled_mse": 1.0009561229438926,
+      "size_60_original_mse": 1.0009560697334048,
+      "size_70_scaled_mse": 1.0452279448411947,
+      "size_70_original_mse": 1.0452278865200146,
+      "size_80_scaled_mse": 1.1489668226310372,
+      "size_80_original_mse": 1.148966733248652
+    }
+  },
+  "external_evaluation_or_solver_launched": false
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\rohit\\miniconda3\\envs\\gpu-env\\python.exe",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\cnas_repaired_20261205_v3\\julia_owned_entry.py",
+    "--spec",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\evaluations\\e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802\\native_command.json"
+  ],
+  "cwd": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro",
+  "gate_path": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\evaluations\\e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802\\process\\owned_release.json",
+  "bootstrap_sha256": "14945a87babf76f1cbd0c25ec25a9999cdbb66ac6e4f681b2887e4904f2dd7b5",
+  "parent_pid": 2140,
+  "created_utc": "2026-12-14T01:38:18.954117Z"
+}

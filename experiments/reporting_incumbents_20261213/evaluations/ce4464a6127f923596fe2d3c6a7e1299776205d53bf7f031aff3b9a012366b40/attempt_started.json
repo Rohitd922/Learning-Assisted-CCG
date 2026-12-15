@@ -1,0 +1,6 @@
+{
+  "job_sha256": "b69596c975b0009ab9952c6350cdb2491b922c8d5e4d4c3f83ef9af8525a0064",
+  "started_utc": "2026-12-14T01:37:51.929593Z",
+  "maximum_solver_seconds": 60,
+  "maximum_threads": 1
+}

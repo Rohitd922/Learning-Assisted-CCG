@@ -1,0 +1,10 @@
+{
+  "compatible_total_objective": true,
+  "terminal_master_total_objective": 20.905392562712503,
+  "source_sha256": "ec1caead3bd1e3678751d8cab8e680bd33bd1929c8f33c1d305f54ebfaa238c0",
+  "source_path": "experiment_capital_budgeting/results/v22_persistent/cb_v22_persistent_r30_i150_all250_20260925/size_50_seed_31.json",
+  "source_field": "result.terminal_master_revenue",
+  "frozen_reference_scale": 20.905392562712503,
+  "used_as_bound": false,
+  "scope": "Normalization only; no historical decision or bound is imported"
+}

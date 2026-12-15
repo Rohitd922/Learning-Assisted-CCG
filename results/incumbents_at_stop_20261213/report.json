@@ -1,0 +1,5602 @@
+{
+  "BNP_subsets": {
+    "all": {
+      "BNP_reported_optimal_counts": {
+        "0": 225,
+        "1": 279
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.413947960223804,
+          1.4139484919397718
+        ],
+        "available_pair_mean_interval": [
+          1.413947960223804,
+          1.4139484919397718
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.7122009671727746,
+          0.7122017949727459
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.589112036494282,
+          5.589113061680423
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 355,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 355
+          },
+          "0.5": {
+            "certain": 286,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 286
+          },
+          "1.0": {
+            "certain": 214,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 214
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 115,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 115
+          },
+          "5.0": {
+            "certain": 38,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 38
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 121,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1419186299823345,
+          1.1419193899137983
+        ],
+        "available_pair_mean_interval": [
+          1.1419186299823345,
+          1.1419193899137983
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.7122009671727746,
+          0.7122017949727459
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.589112036494282,
+          5.589113061680423
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 355,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 355
+          },
+          "0.5": {
+            "certain": 286,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 286
+          },
+          "1.0": {
+            "certain": 214,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 214
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 115,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 115
+          },
+          "5.0": {
+            "certain": 38,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 38
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "full_domain_quality_complete": 504,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_85235599acf676bed153",
+          "instance_id": "(20, :ASC, 40, 0.1, 0.5)",
+          "interval": [
+            18.97886674679235,
+            18.97886853520147
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "budget_unresolved": 2,
+        "iteration_limit": 499,
+        "master_budget_exhausted": 2,
+        "native_primal_unresolved": 1
+      },
+      "new_posthoc_seconds": 48.240746900000005,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 501,
+      "planned": 504,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.4943214296963718,
+          1.4943220828614943
+        ],
+        "available_pair_mean_interval": [
+          1.4943214296963718,
+          1.4943220828614943
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.9585415515150112,
+          0.9585424343083347
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.777746194298727,
+          4.777747274607864
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 416,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 416
+          },
+          "0.5": {
+            "certain": 329,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 329
+          },
+          "1.0": {
+            "certain": 245,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 245
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 136,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 136
+          },
+          "5.0": {
+            "certain": 25,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 25
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.933559186449169,
+          0.9335600530940612
+        ],
+        "available_pair_mean_interval": [
+          0.933559186449169,
+          0.9335600530940612
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.07593849893404167,
+          0.07593956333001864
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.159324666067686,
+          4.1593269518051965
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 249,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 249
+          },
+          "0.5": {
+            "certain": 199,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 199
+          },
+          "1.0": {
+            "certain": 144,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 144
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 78,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 78
+          },
+          "5.0": {
+            "certain": 19,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 19
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 263,
+        "robust_win": 240,
+        "same_decision": 1
+      },
+      "reported_incumbents": 504,
+      "robust_BNP_beating_count": 61,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.3919444007015775,
+          1.3919451606330413
+        ],
+        "available_pair_mean_interval": [
+          1.3919444007015775,
+          1.3919451606330413
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.9585415515150112,
+          0.9585424343083347
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.777746194298727,
+          4.777747274607864
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 416,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 416
+          },
+          "0.5": {
+            "certain": 329,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 329
+          },
+          "1.0": {
+            "certain": 245,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 245
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 136,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 136
+          },
+          "5.0": {
+            "certain": 25,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 25
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.21315731918614195,
+          0.2131588509976671
+        ],
+        "available_pair_mean_interval": [
+          0.21315731918614195,
+          0.2131588509976671
+        ],
+        "complete_pairs": 504,
+        "median_interval": [
+          0.07593849893404167,
+          0.07593956333001864
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.159324666067686,
+          4.1593269518051965
+        ],
+        "planned": 504,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 249,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 249
+          },
+          "0.5": {
+            "certain": 199,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 199
+          },
+          "1.0": {
+            "certain": 144,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 144
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 78,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 78
+          },
+          "5.0": {
+            "certain": 19,
+            "complete_pairs": 504,
+            "planned": 504,
+            "possible": 19
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 504,
+          "maximum": 38.40800589998253,
+          "mean": 7.9822831867088375,
+          "median": 3.8440430000046035,
+          "minimum": 1.2379035000922158,
+          "missing": 0,
+          "p95": 21.361286735008424,
+          "planned": 504
+        },
+        "native_faster_count": 372,
+        "native_slower_count": 132,
+        "paired_ratio": {
+          "count": 504,
+          "maximum": 6.752415505426441,
+          "mean": 1.0189492312227846,
+          "median": 0.5366501861247288,
+          "minimum": 0.006437488750562127,
+          "missing": 0,
+          "p95": 3.8235251343697434,
+          "planned": 504
+        },
+        "paired_saving_pct": {
+          "count": 504,
+          "maximum": 99.35625112494378,
+          "mean": -1.8949231222784626,
+          "median": 46.33498138752712,
+          "minimum": -575.2415505426441,
+          "missing": 0,
+          "p95": 88.805621506492,
+          "planned": 504
+        },
+        "pairs": 504,
+        "planned": 504,
+        "ratio_of_means": 0.5930720207362757,
+        "reference": {
+          "count": 504,
+          "maximum": 541.7053039073944,
+          "mean": 13.459213902552923,
+          "median": 7.7943373918533325,
+          "minimum": 2.685593605041504,
+          "missing": 0,
+          "p95": 36.667926132678964,
+          "planned": 504
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -40.69279792637243
+      },
+      "win_tie_loss": {
+        "loss": 263,
+        "overlap": 0,
+        "tie_same_decision": 1,
+        "unknown": 0,
+        "win": 240
+      }
+    },
+    "not_reported_optimal": {
+      "BNP_reported_optimal_counts": {
+        "0": 225
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.5645036606415307,
+          0.5645040590056217
+        ],
+        "available_pair_mean_interval": [
+          0.5645036606415307,
+          0.5645040590056217
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.023338491330388757,
+          0.02333904738840293
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.4422356007763555,
+          2.4422366586470354
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 103,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 103
+          },
+          "0.5": {
+            "certain": 75,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 75
+          },
+          "1.0": {
+            "certain": 46,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 46
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 20,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 20
+          },
+          "5.0": {
+            "certain": 3,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 3
+          }
+        },
+        "worst_interval": [
+          6.651896586592457,
+          6.65189772554255
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 111,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          -0.04483758528003977,
+          -0.04483670490777118
+        ],
+        "available_pair_mean_interval": [
+          -0.04483758528003977,
+          -0.04483670490777118
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.023338491330388757,
+          0.02333904738840293
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.4422356007763555,
+          2.4422366586470354
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 103,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 103
+          },
+          "0.5": {
+            "certain": 75,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 75
+          },
+          "1.0": {
+            "certain": 46,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 46
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 20,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 20
+          },
+          "5.0": {
+            "certain": 3,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 3
+          }
+        },
+        "worst_interval": [
+          6.651896586592457,
+          6.65189772554255
+        ]
+      },
+      "full_domain_quality_complete": 225,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_a1982a49be6587661fab",
+          "instance_id": "(60, :SC, 40, 0.15, 1.0)",
+          "interval": [
+            9.015953224031156,
+            9.015955185953898
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "budget_unresolved": 2,
+        "iteration_limit": 222,
+        "master_budget_exhausted": 1
+      },
+      "new_posthoc_seconds": 48.240746900000005,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 223,
+      "planned": 225,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1406663735064593,
+          1.1406670266720067
+        ],
+        "available_pair_mean_interval": [
+          1.1406663735064593,
+          1.1406670266720067
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.571479919569715,
+          0.5714811663736202
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.8618948403613467,
+          3.861895896222896
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 161,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 161
+          },
+          "0.5": {
+            "certain": 119,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 119
+          },
+          "1.0": {
+            "certain": 84,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 84
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 50,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 50
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          7.702338128091105,
+          7.702339170193178
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          1.285488633371193,
+          1.2854898620973398
+        ],
+        "available_pair_mean_interval": [
+          1.285488633371193,
+          1.2854898620973398
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.6270454319408534,
+          0.6270465424743856
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.624549402497074,
+          4.624551537624321
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 147,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 147
+          },
+          "0.5": {
+            "certain": 121,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 121
+          },
+          "1.0": {
+            "certain": 89,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 89
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 57,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 57
+          },
+          "5.0": {
+            "certain": 10,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 10
+          }
+        },
+        "worst_interval": [
+          9.015953224031156,
+          9.015955185953898
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 150,
+        "robust_win": 75
+      },
+      "reported_incumbents": 225,
+      "robust_BNP_beating_count": 57,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.9113436541011942,
+          0.9113445344734602
+        ],
+        "available_pair_mean_interval": [
+          0.9113436541011942,
+          0.9113445344734602
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.571479919569715,
+          0.5714811663736202
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.8618948403613467,
+          3.861895896222896
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 161,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 161
+          },
+          "0.5": {
+            "certain": 119,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 119
+          },
+          "1.0": {
+            "certain": 84,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 84
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 50,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 50
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          7.702338128091105,
+          7.702339170193178
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.9348260301658049,
+          0.9348277775450125
+        ],
+        "available_pair_mean_interval": [
+          0.9348260301658049,
+          0.9348277775450125
+        ],
+        "complete_pairs": 225,
+        "median_interval": [
+          0.6270454319408534,
+          0.6270465424743856
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.624549402497074,
+          4.624551537624321
+        ],
+        "planned": 225,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 147,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 147
+          },
+          "0.5": {
+            "certain": 121,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 121
+          },
+          "1.0": {
+            "certain": 89,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 89
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 57,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 57
+          },
+          "5.0": {
+            "certain": 10,
+            "complete_pairs": 225,
+            "planned": 225,
+            "possible": 10
+          }
+        },
+        "worst_interval": [
+          9.015953224031156,
+          9.015955185953898
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 225,
+          "maximum": 35.124372599995695,
+          "mean": 8.801119524000192,
+          "median": 4.333731300081126,
+          "minimum": 1.835587100009434,
+          "missing": 0,
+          "p95": 23.441479240008615,
+          "planned": 225
+        },
+        "native_faster_count": 166,
+        "native_slower_count": 59,
+        "paired_ratio": {
+          "count": 225,
+          "maximum": 5.534341031289789,
+          "mean": 0.8979567751726151,
+          "median": 0.5227904385070871,
+          "minimum": 0.006437488750562127,
+          "missing": 0,
+          "p95": 3.658511920891352,
+          "planned": 225
+        },
+        "paired_saving_pct": {
+          "count": 225,
+          "maximum": 99.35625112494378,
+          "mean": 10.20432248273849,
+          "median": 47.7209561492913,
+          "minimum": -453.4341031289789,
+          "missing": 0,
+          "p95": 90.8086377685401,
+          "planned": 225
+        },
+        "pairs": 225,
+        "planned": 225,
+        "ratio_of_means": 0.4569339612228565,
+        "reference": {
+          "count": 225,
+          "maximum": 541.7053039073944,
+          "mean": 19.261250576443143,
+          "median": 11.418634176254272,
+          "minimum": 2.704862594604492,
+          "missing": 0,
+          "p95": 42.71687006950378,
+          "planned": 225
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -54.30660387771435
+      },
+      "win_tie_loss": {
+        "loss": 150,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 75
+      }
+    },
+    "reported_optimal": {
+      "BNP_reported_optimal_counts": {
+        "1": 279
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.0989836856933795,
+          2.098984324951183
+        ],
+        "available_pair_mean_interval": [
+          2.0989836856933795,
+          2.098984324951183
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          1.3312214899446708,
+          1.3312220484880424
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.412548850677293,
+          7.4125495050448595
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 252,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 252
+          },
+          "0.5": {
+            "certain": 211,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 211
+          },
+          "1.0": {
+            "certain": 168,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 168
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 95,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 95
+          },
+          "5.0": {
+            "certain": 35,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 35
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 10,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.098980093903604,
+          2.0989807567053864
+        ],
+        "available_pair_mean_interval": [
+          2.098980093903604,
+          2.0989807567053864
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          1.3312214899446708,
+          1.3312220484880424
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.412548850677293,
+          7.4125495050448595
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 252,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 252
+          },
+          "0.5": {
+            "certain": 211,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 211
+          },
+          "1.0": {
+            "certain": 168,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 168
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 95,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 95
+          },
+          "5.0": {
+            "certain": 35,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 35
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "full_domain_quality_complete": 279,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_85235599acf676bed153",
+          "instance_id": "(20, :ASC, 40, 0.1, 0.5)",
+          "interval": [
+            18.97886674679235,
+            18.97886853520147
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 277,
+        "master_budget_exhausted": 1,
+        "native_primal_unresolved": 1
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 278,
+      "planned": 279,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.7795271201721077,
+          1.7795277733368877
+        ],
+        "available_pair_mean_interval": [
+          1.7795271201721077,
+          1.7795277733368877
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          1.1591258529318857,
+          1.1591265567147682
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.773056495191288,
+          5.773057623435611
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 255,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 255
+          },
+          "0.5": {
+            "certain": 210,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 210
+          },
+          "1.0": {
+            "certain": 161,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 161
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 86,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 86
+          },
+          "5.0": {
+            "certain": 20,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 20
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.6497451163507626,
+          0.6497456909946431
+        ],
+        "available_pair_mean_interval": [
+          0.6497451163507626,
+          0.6497456909946431
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          0.0,
+          0.0
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.5546916019101165,
+          2.5546936866852485
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 102,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 102
+          },
+          "0.5": {
+            "certain": 78,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 78
+          },
+          "1.0": {
+            "certain": 55,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 55
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 21,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 21
+          },
+          "5.0": {
+            "certain": 9,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 9
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 113,
+        "robust_win": 165,
+        "same_decision": 1
+      },
+      "reported_incumbents": 279,
+      "robust_BNP_beating_count": 4,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.779525647959951,
+          1.7795263107617356
+        ],
+        "available_pair_mean_interval": [
+          1.779525647959951,
+          1.7795263107617356
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          1.1591258529318857,
+          1.1591265567147682
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.773056495191288,
+          5.773057623435611
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 255,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 255
+          },
+          "0.5": {
+            "certain": 210,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 210
+          },
+          "1.0": {
+            "certain": 161,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 161
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 86,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 86
+          },
+          "5.0": {
+            "certain": 20,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 20
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          -0.36883357676519923,
+          -0.3688322187985791
+        ],
+        "available_pair_mean_interval": [
+          -0.36883357676519923,
+          -0.3688322187985791
+        ],
+        "complete_pairs": 279,
+        "median_interval": [
+          -0.3096822229141206,
+          -0.3096813334607428
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.5546916019101165,
+          2.5546936866852485
+        ],
+        "planned": 279,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 102,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 102
+          },
+          "0.5": {
+            "certain": 78,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 78
+          },
+          "1.0": {
+            "certain": 55,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 55
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 21,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 21
+          },
+          "5.0": {
+            "certain": 9,
+            "complete_pairs": 279,
+            "planned": 279,
+            "possible": 9
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 279,
+          "maximum": 38.40800589998253,
+          "mean": 7.321931301796454,
+          "median": 3.433308899984695,
+          "minimum": 1.2379035000922158,
+          "missing": 0,
+          "p95": 20.45247438000006,
+          "planned": 279
+        },
+        "native_faster_count": 206,
+        "native_slower_count": 73,
+        "paired_ratio": {
+          "count": 279,
+          "maximum": 6.752415505426441,
+          "mean": 1.1165237925535665,
+          "median": 0.549469034215083,
+          "minimum": 0.0501974017979931,
+          "missing": 0,
+          "p95": 3.846318390959407,
+          "planned": 279
+        },
+        "paired_saving_pct": {
+          "count": 279,
+          "maximum": 94.98025982020069,
+          "mean": -11.652379255356651,
+          "median": 45.053096578491704,
+          "minimum": -575.2415505426441,
+          "missing": 0,
+          "p95": 82.49281685652383,
+          "planned": 279
+        },
+        "pairs": 279,
+        "planned": 279,
+        "ratio_of_means": 0.8339185067009628,
+        "reference": {
+          "count": 279,
+          "maximum": 61.77929711341858,
+          "mean": 8.780152068770487,
+          "median": 6.408007383346558,
+          "minimum": 2.685593605041504,
+          "missing": 0,
+          "p95": 23.154455685615524,
+          "planned": 279
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -16.60814932990372
+      },
+      "win_tie_loss": {
+        "loss": 113,
+        "overlap": 0,
+        "tie_same_decision": 1,
+        "unknown": 0,
+        "win": 165
+      }
+    }
+  },
+  "by_size": {
+    "20": {
+      "BNP_reported_optimal_counts": {
+        "1": 72
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.3292889248530897,
+          2.329289633106871
+        ],
+        "available_pair_mean_interval": [
+          2.3292889248530897,
+          2.329289633106871
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.5521532331149395,
+          1.5521543463999643
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.351519021713866,
+          7.35151985978894
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 61,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 61
+          },
+          "0.5": {
+            "certain": 53,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 53
+          },
+          "1.0": {
+            "certain": 49,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 49
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "5.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 4,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.329285625077228,
+          2.329286378023554
+        ],
+        "available_pair_mean_interval": [
+          2.329285625077228,
+          2.329286378023554
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.5521532331149395,
+          1.5521543463999643
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.351519021713866,
+          7.35151985978894
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 61,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 61
+          },
+          "0.5": {
+            "certain": 53,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 53
+          },
+          "1.0": {
+            "certain": 49,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 49
+          },
+          "10.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          },
+          "2.0": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "5.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          }
+        },
+        "worst_interval": [
+          12.851119614016463,
+          12.85112070049264
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_85235599acf676bed153",
+          "instance_id": "(20, :ASC, 40, 0.1, 0.5)",
+          "interval": [
+            18.97886674679235,
+            18.97886853520147
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 72
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 72,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.460490428037892,
+          2.460491158972723
+        ],
+        "available_pair_mean_interval": [
+          2.460490428037892,
+          2.460491158972723
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.9847903405458547,
+          1.9847908993575492
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.081697173476519,
+          7.081698240229805
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 63,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 63
+          },
+          "0.5": {
+            "certain": 59,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 59
+          },
+          "1.0": {
+            "certain": 45,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 45
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 34,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 34
+          },
+          "5.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          1.1257122014476904,
+          1.1257128906570257
+        ],
+        "available_pair_mean_interval": [
+          1.1257122014476904,
+          1.1257128906570257
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.0,
+          0.0
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.527379908077927,
+          4.527382260586774
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 29,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 29
+          },
+          "0.5": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 31,
+        "robust_win": 40,
+        "same_decision": 1
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 2,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.460489947287814,
+          2.4604907002341414
+        ],
+        "available_pair_mean_interval": [
+          2.460489947287814,
+          2.4604907002341414
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.9847903405458547,
+          1.9847908993575492
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          7.081697173476519,
+          7.081698240229805
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 63,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 63
+          },
+          "0.5": {
+            "certain": 59,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 59
+          },
+          "1.0": {
+            "certain": 45,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 45
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 34,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 34
+          },
+          "5.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          }
+        },
+        "worst_interval": [
+          18.9788833273961,
+          18.97888431535193
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.07514599049330534,
+          0.07514752267997933
+        ],
+        "available_pair_mean_interval": [
+          0.07514599049330534,
+          0.07514752267997933
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          -0.19096122554475023,
+          -0.19095947586413856
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.527379908077927,
+          4.527382260586774
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 29,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 29
+          },
+          "0.5": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 22.263031799928285,
+          "mean": 8.231457897228312,
+          "median": 2.920430400001351,
+          "minimum": 1.2379035000922158,
+          "missing": 0,
+          "p95": 19.97279382502493,
+          "planned": 72
+        },
+        "native_faster_count": 44,
+        "native_slower_count": 28,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 6.752415505426441,
+          "mean": 1.6729297882063285,
+          "median": 0.6702580577916595,
+          "minimum": 0.19513366999825266,
+          "missing": 0,
+          "p95": 4.242749181103118,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 80.48663300017473,
+          "mean": -67.29297882063285,
+          "median": 32.97419422083405,
+          "minimum": -575.2415505426441,
+          "missing": 0,
+          "p95": 75.05805265506794,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 1.6377036802889011,
+        "reference": {
+          "count": 72,
+          "maximum": 7.688579320907593,
+          "mean": 5.026219331555897,
+          "median": 5.020573616027832,
+          "minimum": 2.685593605041504,
+          "missing": 0,
+          "p95": 6.863998389244081,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": 63.77036802889011
+      },
+      "win_tie_loss": {
+        "loss": 31,
+        "overlap": 0,
+        "tie_same_decision": 1,
+        "unknown": 0,
+        "win": 40
+      }
+    },
+    "30": {
+      "BNP_reported_optimal_counts": {
+        "0": 7,
+        "1": 65
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.521671214025956,
+          1.521671881931189
+        ],
+        "available_pair_mean_interval": [
+          1.521671214025956,
+          1.521671881931189
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.0380206808018952,
+          1.0380215066427305
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.873923896538721,
+          4.873924902987495
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 59,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 59
+          },
+          "0.5": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "1.0": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 20,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 20
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          7.775395530570541,
+          7.775396546773602
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 7,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.462160771589339,
+          1.4621615271924144
+        ],
+        "available_pair_mean_interval": [
+          1.462160771589339,
+          1.4621615271924144
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.0380206808018952,
+          1.0380215066427305
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.873923896538721,
+          4.873924902987495
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 59,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 59
+          },
+          "0.5": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "1.0": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 20,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 20
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          7.775395530570541,
+          7.775396546773602
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_8692366f8730e287709b",
+          "instance_id": "(30, :ASC, 40, 0.2, 1.0)",
+          "interval": [
+            7.973215743067428,
+            7.973218045546617
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 70,
+        "master_budget_exhausted": 1,
+        "native_primal_unresolved": 1
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 71,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.110197690057075,
+          2.1101984059238896
+        ],
+        "available_pair_mean_interval": [
+          2.110197690057075,
+          2.1101984059238896
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.4593386205495922,
+          1.459339272965718
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.700747059745291,
+          6.700748186836073
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 67,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 67
+          },
+          "0.5": {
+            "certain": 56,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 56
+          },
+          "1.0": {
+            "certain": 46,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 46
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "5.0": {
+            "certain": 6,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 6
+          }
+        },
+        "worst_interval": [
+          10.416204504321573,
+          10.416205671531909
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          1.043693556911598,
+          1.0436944838441622
+        ],
+        "available_pair_mean_interval": [
+          1.043693556911598,
+          1.0436944838441622
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.26522613173647336,
+          0.26522792121818084
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.3089322919029955,
+          5.308934568523245
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 28,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 28
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 12,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 12
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          7.973215743067428,
+          7.973218045546617
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 43,
+        "robust_win": 29
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 3,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          2.0655843702635153,
+          2.0655851258665896
+        ],
+        "available_pair_mean_interval": [
+          2.0655843702635153,
+          2.0655851258665896
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.4593386205495922,
+          1.459339272965718
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.700747059745291,
+          6.700748186836073
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 67,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 67
+          },
+          "0.5": {
+            "certain": 56,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 56
+          },
+          "1.0": {
+            "certain": 46,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 46
+          },
+          "10.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          },
+          "2.0": {
+            "certain": 27,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 27
+          },
+          "5.0": {
+            "certain": 6,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 6
+          }
+        },
+        "worst_interval": [
+          10.416204504321573,
+          10.416205671531909
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.5964820489777231,
+          0.596483580455389
+        ],
+        "available_pair_mean_interval": [
+          0.5964820489777231,
+          0.596483580455389
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.26522613173647336,
+          0.26522792121818084
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.3089322919029955,
+          5.308934568523245
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 28,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 28
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 12,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 12
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          7.973215743067428,
+          7.973218045546617
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 38.40800589998253,
+          "mean": 8.950575281949922,
+          "median": 3.6273550500627607,
+          "minimum": 1.5178056999575347,
+          "missing": 0,
+          "p95": 25.74740204499722,
+          "planned": 72
+        },
+        "native_faster_count": 48,
+        "native_slower_count": 24,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 4.530619298792424,
+          "mean": 1.2979364707419185,
+          "median": 0.582804378045086,
+          "minimum": 0.11610344401116195,
+          "missing": 0,
+          "p95": 3.663427944119629,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 88.3896555988838,
+          "mean": -29.79364707419185,
+          "median": 41.71956219549139,
+          "minimum": -353.0619298792424,
+          "missing": 0,
+          "p95": 74.69438863864201,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 1.185130307651405,
+        "reference": {
+          "count": 72,
+          "maximum": 35.49356985092163,
+          "mean": 7.552397592200173,
+          "median": 6.5779746770858765,
+          "minimum": 3.0635910034179688,
+          "missing": 0,
+          "p95": 12.4412139415741,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": 18.513030765140503
+      },
+      "win_tie_loss": {
+        "loss": 43,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 29
+      }
+    },
+    "40": {
+      "BNP_reported_optimal_counts": {
+        "0": 23,
+        "1": 49
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.6741519637309268,
+          1.6741525952484164
+        ],
+        "available_pair_mean_interval": [
+          1.6741519637309268,
+          1.6741525952484164
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.1800277941807018,
+          1.1800282407412241
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.891730938598701,
+          5.89173179125954
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "0.5": {
+            "certain": 51,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 51
+          },
+          "1.0": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 17,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 17
+          },
+          "5.0": {
+            "certain": 7,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 7
+          }
+        },
+        "worst_interval": [
+          9.094305692951284,
+          9.094306400045662
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 9,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.540593653248887,
+          1.5405944129592288
+        ],
+        "available_pair_mean_interval": [
+          1.540593653248887,
+          1.5405944129592288
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.1800277941807018,
+          1.1800282407412241
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.891730938598701,
+          5.89173179125954
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "0.5": {
+            "certain": 51,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 51
+          },
+          "1.0": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 17,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 17
+          },
+          "5.0": {
+            "certain": 7,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 7
+          }
+        },
+        "worst_interval": [
+          9.094305692951284,
+          9.094306400045662
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_16d2279473f362f5308f",
+          "instance_id": "(40, :SC, 40, 0.1, 1.0)",
+          "interval": [
+            6.673494416897827,
+            6.673496309074325
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 72
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 72,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.816689107836704,
+          1.8166898199461647
+        ],
+        "available_pair_mean_interval": [
+          1.816689107836704,
+          1.8166898199461647
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.3898178312661555,
+          1.38981839245875
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.051794206849891,
+          5.051795231996412
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 67,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 67
+          },
+          "0.5": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "1.0": {
+            "certain": 44,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 44
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 24,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 24
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          6.673517211118385,
+          6.673518189864706
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.878909836408858,
+          0.8789106561559474
+        ],
+        "available_pair_mean_interval": [
+          0.878909836408858,
+          0.8789106561559474
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.014771553677334065,
+          0.01477219238653627
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.712816327708377,
+          4.712818563654957
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 33,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 33
+          },
+          "0.5": {
+            "certain": 24,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 24
+          },
+          "1.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 11,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 11
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          6.673494416897827,
+          6.673496309074325
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 36,
+        "robust_win": 36
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 3,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.7537452762571235,
+          1.753746035967468
+        ],
+        "available_pair_mean_interval": [
+          1.7537452762571235,
+          1.753746035967468
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.3898178312661555,
+          1.38981839245875
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          5.051794206849891,
+          5.051795231996412
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 67,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 67
+          },
+          "0.5": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "1.0": {
+            "certain": 44,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 44
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 24,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 24
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          6.673517211118385,
+          6.673518189864706
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.17959279253538263,
+          0.17959433286041948
+        ],
+        "available_pair_mean_interval": [
+          0.17959279253538263,
+          0.17959433286041948
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          -0.0010801237526891893,
+          -0.0010788899236779826
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.712816327708377,
+          4.712818563654957
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 33,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 33
+          },
+          "0.5": {
+            "certain": 24,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 24
+          },
+          "1.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 11,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 11
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          6.673494416897827,
+          6.673496309074325
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 35.124372599995695,
+          "mean": 7.523439233328848,
+          "median": 3.846306050030762,
+          "minimum": 1.3868523000273854,
+          "missing": 0,
+          "p95": 20.81570457996568,
+          "planned": 72
+        },
+        "native_faster_count": 59,
+        "native_slower_count": 13,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 4.5413150031862255,
+          "mean": 0.8107575084422571,
+          "median": 0.5047189067745491,
+          "minimum": 0.06562549042879064,
+          "missing": 0,
+          "p95": 2.6440224848460865,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 93.43745095712094,
+          "mean": 18.92424915577429,
+          "median": 49.52810932254508,
+          "minimum": -354.13150031862256,
+          "missing": 0,
+          "p95": 88.38785103900354,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 0.5936147750708582,
+        "reference": {
+          "count": 72,
+          "maximum": 50.820505142211914,
+          "mean": 12.673942006296581,
+          "median": 8.46175503730774,
+          "minimum": 3.958617925643921,
+          "missing": 0,
+          "p95": 40.72994078397752,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -40.63852249291418
+      },
+      "win_tie_loss": {
+        "loss": 36,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 36
+      }
+    },
+    "50": {
+      "BNP_reported_optimal_counts": {
+        "0": 37,
+        "1": 35
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.4845925492027197,
+          1.484593031253088
+        ],
+        "available_pair_mean_interval": [
+          1.4845925492027197,
+          1.484593031253088
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.7936631486531942,
+          0.7936639745397852
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.860908667764644,
+          6.860909573378765
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 49,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 49
+          },
+          "0.5": {
+            "certain": 40,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 40
+          },
+          "1.0": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "5.0": {
+            "certain": 7,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 7
+          }
+        },
+        "worst_interval": [
+          8.877987937034776,
+          8.87798863516408
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 19,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.0532019434783688,
+          1.0532027112899174
+        ],
+        "available_pair_mean_interval": [
+          1.0532019434783688,
+          1.0532027112899174
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.7936631486531942,
+          0.7936639745397852
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.860908667764644,
+          6.860909573378765
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 49,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 49
+          },
+          "0.5": {
+            "certain": 40,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 40
+          },
+          "1.0": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "5.0": {
+            "certain": 7,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 7
+          }
+        },
+        "worst_interval": [
+          8.877987937034776,
+          8.87798863516408
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_69a41b7923351e7ee332",
+          "instance_id": "(50, :ASC, 40, 0.2, 1.0)",
+          "interval": [
+            8.254864896565724,
+            8.254867200160612
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "budget_unresolved": 1,
+        "iteration_limit": 71
+      },
+      "new_posthoc_seconds": 21.6761073,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 71,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.241515832683744,
+          1.241516505719797
+        ],
+        "available_pair_mean_interval": [
+          1.241515832683744,
+          1.241516505719797
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.0062717397248044,
+          1.0062723412928445
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.1956422626433776,
+          3.1956433932241186
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "0.5": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "1.0": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 16,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 16
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          5.767501943779408,
+          5.767503070535731
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          1.044032775162892,
+          1.0440336439731164
+        ],
+        "available_pair_mean_interval": [
+          1.044032775162892,
+          1.0440336439731164
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.01323515436327804,
+          0.01323571324891582
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.500999012140829,
+          4.501001279771704
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 35,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 35
+          },
+          "0.5": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "1.0": {
+            "certain": 23,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 23
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 13,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 13
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          8.254864896565724,
+          8.254867200160612
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 36,
+        "robust_win": 36
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 8,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1646444891411871,
+          1.1646452569527488
+        ],
+        "available_pair_mean_interval": [
+          1.1646444891411871,
+          1.1646452569527488
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          1.0062717397248044,
+          1.0062723412928445
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.1956422626433776,
+          3.1956433932241186
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 60,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 60
+          },
+          "0.5": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "1.0": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 16,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 16
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          5.767501943779408,
+          5.767503070535731
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.04782863379944004,
+          0.04783017885347098
+        ],
+        "available_pair_mean_interval": [
+          0.04782863379944004,
+          0.04783017885347098
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          -0.09900402167016825,
+          -0.0990029261302871
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.500999012140829,
+          4.501001279771704
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 35,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 35
+          },
+          "0.5": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "1.0": {
+            "certain": 23,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 23
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 13,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 13
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          8.254864896565724,
+          8.254867200160612
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 31.520368800032884,
+          "mean": 8.013007334729082,
+          "median": 3.684318199999325,
+          "minimum": 2.055290599935688,
+          "missing": 0,
+          "p95": 23.30357062501189,
+          "planned": 72
+        },
+        "native_faster_count": 54,
+        "native_slower_count": 18,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 4.903606655485599,
+          "mean": 1.0070003505599017,
+          "median": 0.4821012387664366,
+          "minimum": 0.09083862373216306,
+          "missing": 0,
+          "p95": 3.8529623729100266,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 90.9161376267837,
+          "mean": -0.7000350559901607,
+          "median": 51.789876123356336,
+          "minimum": -390.3606655485599,
+          "missing": 0,
+          "p95": 83.16623482828025,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 0.7234933675777434,
+        "reference": {
+          "count": 72,
+          "maximum": 45.51773166656494,
+          "mean": 11.075439933273527,
+          "median": 8.62727177143097,
+          "minimum": 3.97072696685791,
+          "missing": 0,
+          "p95": 24.67352503538132,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -27.650663242225658
+      },
+      "win_tie_loss": {
+        "loss": 36,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 36
+      }
+    },
+    "60": {
+      "BNP_reported_optimal_counts": {
+        "0": 50,
+        "1": 22
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1954614211926178,
+          1.195461848318498
+        ],
+        "available_pair_mean_interval": [
+          1.1954614211926178,
+          1.195461848318498
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.31111304548739716,
+          0.3111135633627628
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.06084900740013,
+          6.060849874204186
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 45,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 45
+          },
+          "0.5": {
+            "certain": 32,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 32
+          },
+          "1.0": {
+            "certain": 19,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 19
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 13,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 13
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          9.629404215781092,
+          9.629405243921939
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 24,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.8706864760788225,
+          0.870687233024547
+        ],
+        "available_pair_mean_interval": [
+          0.8706864760788225,
+          0.870687233024547
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.31111304548739716,
+          0.3111135633627628
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          6.06084900740013,
+          6.060849874204186
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 45,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 45
+          },
+          "0.5": {
+            "certain": 32,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 32
+          },
+          "1.0": {
+            "certain": 19,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 19
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 13,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 13
+          },
+          "5.0": {
+            "certain": 5,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 5
+          }
+        },
+        "worst_interval": [
+          9.629404215781092,
+          9.629405243921939
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_a1982a49be6587661fab",
+          "instance_id": "(60, :SC, 40, 0.15, 1.0)",
+          "interval": [
+            9.015953224031156,
+            9.015955185953898
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 72
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 72,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1954659478777752,
+          1.1954665555236232
+        ],
+        "available_pair_mean_interval": [
+          1.1954659478777752,
+          1.1954665555236232
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.6171078749696716,
+          0.6171087845209726
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.8264412340385903,
+          3.8264423253067177
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 58,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 58
+          },
+          "0.5": {
+            "certain": 38,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 38
+          },
+          "1.0": {
+            "certain": 28,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 28
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 15,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 15
+          },
+          "5.0": {
+            "certain": 3,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 3
+          }
+        },
+        "worst_interval": [
+          7.702338128091105,
+          7.702339170193178
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.9792145940369243,
+          0.9792155788869175
+        ],
+        "available_pair_mean_interval": [
+          0.9792145940369243,
+          0.9792155788869175
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.4009765069387548,
+          0.4009776418493984
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.6657426312576487,
+          3.665744682212695
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 34,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 34
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 14,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 14
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          9.015953224031156,
+          9.015955185953898
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 41,
+        "robust_win": 31
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 12,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.1003564366243603,
+          1.100357193570068
+        ],
+        "available_pair_mean_interval": [
+          1.1003564366243603,
+          1.100357193570068
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.6171078749696716,
+          0.6171087845209726
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.8264412340385903,
+          3.8264423253067177
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 58,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 58
+          },
+          "0.5": {
+            "certain": 38,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 38
+          },
+          "1.0": {
+            "certain": 28,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 28
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 15,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 15
+          },
+          "5.0": {
+            "certain": 3,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 3
+          }
+        },
+        "worst_interval": [
+          7.702338128091105,
+          7.702339170193178
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.18194717899513588,
+          0.18194870140215672
+        ],
+        "available_pair_mean_interval": [
+          0.18194717899513588,
+          0.18194870140215672
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.4009765069387548,
+          0.4009776418493984
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.6657426312576487,
+          3.665744682212695
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 34,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 34
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 14,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 14
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          9.015953224031156,
+          9.015955185953898
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 22.736312599969096,
+          "mean": 7.477738470839591,
+          "median": 3.8775354000390507,
+          "minimum": 1.6261607999913394,
+          "missing": 0,
+          "p95": 20.57922115997826,
+          "planned": 72
+        },
+        "native_faster_count": 58,
+        "native_slower_count": 14,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 3.765807245855217,
+          "mean": 0.6558628233140275,
+          "median": 0.4244783604654446,
+          "minimum": 0.006437488750562127,
+          "missing": 0,
+          "p95": 2.2226716509998146,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 99.35625112494378,
+          "mean": 34.41371766859726,
+          "median": 57.55216395345553,
+          "minimum": -276.5807245855217,
+          "missing": 0,
+          "p95": 95.20680518868144,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 0.2588100310487789,
+        "reference": {
+          "count": 72,
+          "maximum": 541.7053039073944,
+          "mean": 28.892769111527336,
+          "median": 11.48417854309082,
+          "minimum": 4.395433664321899,
+          "missing": 0,
+          "p95": 74.82332748174676,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -74.11899689512211
+      },
+      "win_tie_loss": {
+        "loss": 41,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 31
+      }
+    },
+    "70": {
+      "BNP_reported_optimal_counts": {
+        "0": 54,
+        "1": 18
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          1.0093786414568762,
+          1.0093790728938372
+        ],
+        "available_pair_mean_interval": [
+          1.0093786414568762,
+          1.0093790728938372
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.41516061747605354,
+          0.41516118891741427
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.4943998533490435,
+          4.494400697767288
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 42,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 42
+          },
+          "0.5": {
+            "certain": 33,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 33
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 11,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 11
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          9.11941670080929,
+          9.119417316058735
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 26,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.5741537876409749,
+          0.5741545504519892
+        ],
+        "available_pair_mean_interval": [
+          0.5741537876409749,
+          0.5741545504519892
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.41516061747605354,
+          0.41516118891741427
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          4.4943998533490435,
+          4.494400697767288
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 42,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 42
+          },
+          "0.5": {
+            "certain": 33,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 33
+          },
+          "1.0": {
+            "certain": 22,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 22
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 11,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 11
+          },
+          "5.0": {
+            "certain": 4,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 4
+          }
+        },
+        "worst_interval": [
+          9.11941670080929,
+          9.119417316058735
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_87a5c24245ba4db6a9a4",
+          "instance_id": "(70, :ASC, 40, 0.1, 0.1)",
+          "interval": [
+            6.0878920410425845,
+            6.087894014302144
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "budget_unresolved": 1,
+        "iteration_limit": 71
+      },
+      "new_posthoc_seconds": 26.5646396,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 71,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.9323155638648107,
+          0.9323161480889579
+        ],
+        "available_pair_mean_interval": [
+          0.9323155638648107,
+          0.9323161480889579
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.6024579837050466,
+          0.6024586066801947
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.086857299843886,
+          3.086858371709457
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 53,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 53
+          },
+          "0.5": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "1.0": {
+            "certain": 26,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 26
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          5.382605880190674,
+          5.38260690543808
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.7522586270268472,
+          0.7522594864844694
+        ],
+        "available_pair_mean_interval": [
+          0.7522586270268472,
+          0.7522594864844694
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.14976464164345166,
+          0.1497661652425653
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.114865038557295,
+          3.1148672188050237
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "0.5": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "1.0": {
+            "certain": 20,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 20
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          6.0878920410425845,
+          6.087894014302144
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 37,
+        "robust_win": 35
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 14,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.7219004888826933,
+          0.7219012516937181
+        ],
+        "available_pair_mean_interval": [
+          0.7219004888826933,
+          0.7219012516937181
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.6024579837050466,
+          0.6024586066801947
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.086857299843886,
+          3.086858371709457
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 53,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 53
+          },
+          "0.5": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "1.0": {
+            "certain": 26,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 26
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          5.382605880190674,
+          5.38260690543808
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.11655107876556879,
+          0.11655260783042895
+        ],
+        "available_pair_mean_interval": [
+          0.11655107876556879,
+          0.11655260783042895
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.14976464164345166,
+          0.1497661652425653
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          3.114865038557295,
+          3.1148672188050237
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "0.5": {
+            "certain": 30,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 30
+          },
+          "1.0": {
+            "certain": 20,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 20
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          6.0878920410425845,
+          6.087894014302144
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 21.937426100001176,
+          "mean": 7.953926759720566,
+          "median": 3.970813249994535,
+          "minimum": 1.9729041999671608,
+          "missing": 0,
+          "p95": 20.240426700009266,
+          "planned": 72
+        },
+        "native_faster_count": 55,
+        "native_slower_count": 17,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 4.221102318513329,
+          "mean": 0.8301322296774138,
+          "median": 0.49526745776877446,
+          "minimum": 0.05922796744134587,
+          "missing": 0,
+          "p95": 3.4844217812638996,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 94.07720325586541,
+          "mean": 16.986777032258615,
+          "median": 50.47325422312256,
+          "minimum": -322.11023185133286,
+          "missing": 0,
+          "p95": 90.45842283216696,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 0.5384309225146666,
+        "reference": {
+          "count": 72,
+          "maximum": 84.32568287849426,
+          "mean": 14.772418200969696,
+          "median": 10.55923330783844,
+          "minimum": 3.850254535675049,
+          "missing": 0,
+          "p95": 41.85294808149338,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -46.156907748533335
+      },
+      "win_tie_loss": {
+        "loss": 37,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 35
+      }
+    },
+    "80": {
+      "BNP_reported_optimal_counts": {
+        "0": 54,
+        "1": 18
+      },
+      "Neur_positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.6830910071044424,
+          0.6830913808265028
+        ],
+        "available_pair_mean_interval": [
+          0.6830910071044424,
+          0.6830913808265028
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.2050828137983695,
+          0.20508335518525547
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.467325653562036,
+          2.4673262997544616
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 29,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 29
+          },
+          "1.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          6.260657661588238,
+          6.2606583676798495
+        ]
+      },
+      "Neur_robust_BNP_beating_count": 32,
+      "Neur_signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.16334815276272122,
+          0.16334891645493685
+        ],
+        "available_pair_mean_interval": [
+          0.16334815276272122,
+          0.16334891645493685
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.2050828137983695,
+          0.20508335518525547
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.467325653562036,
+          2.4673262997544616
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 39,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 39
+          },
+          "0.5": {
+            "certain": 29,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 29
+          },
+          "1.0": {
+            "certain": 18,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 18
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 9,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 9
+          },
+          "5.0": {
+            "certain": 1,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 1
+          }
+        },
+        "worst_interval": [
+          6.260657661588238,
+          6.2606583676798495
+        ]
+      },
+      "full_domain_quality_complete": 72,
+      "global_certificates_added": 0,
+      "maximum_loss_cases": [
+        {
+          "case_id": "ks_primary_7d971a6a44ad2a961574",
+          "instance_id": "(80, :ASC, 40, 0.2, 1.0)",
+          "interval": [
+            5.798186002734849,
+            5.79818799512425
+          ]
+        }
+      ],
+      "native_status_counts": {
+        "iteration_limit": 71,
+        "master_budget_exhausted": 1
+      },
+      "new_posthoc_seconds": 0.0,
+      "original_global_certificate_count": 0,
+      "original_native_eligible": 72,
+      "planned": 72,
+      "positive_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.7035754375166013,
+          0.7035759858553046
+        ],
+        "available_pair_mean_interval": [
+          0.7035754375166013,
+          0.7035759858553046
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.36916894466055006,
+          0.3691700281588014
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.4562040145403934,
+          2.4562046721832864
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "0.5": {
+            "certain": 31,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 31
+          },
+          "1.0": {
+            "certain": 19,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 19
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          }
+        },
+        "worst_interval": [
+          3.3878780718666466,
+          3.387879130204644
+        ]
+      },
+      "positive_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.7110927141493734,
+          0.7110936316567903
+        ],
+        "available_pair_mean_interval": [
+          0.7110927141493734,
+          0.7110936316567903
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.17679591221893548,
+          0.17679701789928287
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.8346871654297403,
+          2.8346892877366265
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "0.5": {
+            "certain": 26,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 26
+          },
+          "1.0": {
+            "certain": 17,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 17
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          5.798186002734849,
+          5.79818799512425
+        ]
+      },
+      "quality_relation_counts": {
+        "robust_loss": 39,
+        "robust_win": 33
+      },
+      "reported_incumbents": 72,
+      "robust_BNP_beating_count": 19,
+      "signed_BNP_shortfall_pct": {
+        "all_planned_mean_interval": [
+          0.47688979645434887,
+          0.47689056014655495
+        ],
+        "available_pair_mean_interval": [
+          0.47688979645434887,
+          0.47689056014655495
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.36916894466055006,
+          0.3691700281588014
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.4562040145403934,
+          2.4562046721832864
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 48,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 48
+          },
+          "0.5": {
+            "certain": 31,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 31
+          },
+          "1.0": {
+            "certain": 19,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 19
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          }
+        },
+        "worst_interval": [
+          3.3878780718666466,
+          3.387879130204644
+        ]
+      },
+      "signed_reward_loss_vs_Neur_pct": {
+        "all_planned_mean_interval": [
+          0.29455351073643793,
+          0.2945550329018254
+        ],
+        "available_pair_mean_interval": [
+          0.29455351073643793,
+          0.2945550329018254
+        ],
+        "complete_pairs": 72,
+        "median_interval": [
+          0.17679591221893548,
+          0.17679701789928287
+        ],
+        "missing_pairs": 0,
+        "p95_interval": [
+          2.8346871654297403,
+          2.8346892877366265
+        ],
+        "planned": 72,
+        "threshold_counts": {
+          "0.1": {
+            "certain": 37,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 37
+          },
+          "0.5": {
+            "certain": 26,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 26
+          },
+          "1.0": {
+            "certain": 17,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 17
+          },
+          "10.0": {
+            "certain": 0,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 0
+          },
+          "2.0": {
+            "certain": 10,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 10
+          },
+          "5.0": {
+            "certain": 2,
+            "complete_pairs": 72,
+            "planned": 72,
+            "possible": 2
+          }
+        },
+        "worst_interval": [
+          5.798186002734849,
+          5.79818799512425
+        ]
+      },
+      "timing": {
+        "native": {
+          "count": 72,
+          "maximum": 30.043881800000236,
+          "mean": 7.725837329165541,
+          "median": 4.305659050005488,
+          "minimum": 1.7644481000024825,
+          "missing": 0,
+          "p95": 21.61903743502353,
+          "planned": 72
+        },
+        "native_faster_count": 54,
+        "native_slower_count": 18,
+        "paired_ratio": {
+          "count": 72,
+          "maximum": 5.534341031289789,
+          "mean": 0.8580254476176454,
+          "median": 0.47517620290417134,
+          "minimum": 0.08414008731726197,
+          "missing": 0,
+          "p95": 3.5283746992513567,
+          "planned": 72
+        },
+        "paired_saving_pct": {
+          "count": 72,
+          "maximum": 91.5859912682738,
+          "mean": 14.197455238235456,
+          "median": 52.48237970958287,
+          "minimum": -453.4341031289789,
+          "missing": 0,
+          "p95": 88.65902894506702,
+          "planned": 72
+        },
+        "pairs": 72,
+        "planned": 72,
+        "ratio_of_means": 0.5432577384741305,
+        "reference": {
+          "count": 72,
+          "maximum": 53.373501777648926,
+          "mean": 14.221311142047247,
+          "median": 11.608550906181335,
+          "minimum": 2.704862594604492,
+          "missing": 0,
+          "p95": 36.071357393264776,
+          "planned": 72
+        },
+        "same_time_count": 0,
+        "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+        "time_change_pct": -45.67422615258695
+      },
+      "win_tie_loss": {
+        "loss": 39,
+        "overlap": 0,
+        "tie_same_decision": 0,
+        "unknown": 0,
+        "win": 33
+      }
+    }
+  },
+  "fallback_cases": [
+    {
+      "case_id": "ks_primary_559a83a4f6f8ec310b55",
+      "instance_id": "(70, :SC, 80, 0.1, 0.1)",
+      "native_online_seconds": 3.9898860999383032,
+      "original_native_eligible": false,
+      "original_native_status": "budget_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        29729.676540987723,
+        29729.676703675348
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 13000,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_559a83a4f6f8ec310b55.json",
+          "sha256": "125b1012d6d5d84182e98c239434d4191b5288616915caac009e69e65e3bcda2"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_006/cases/ks_primary_559a83a4f6f8ec310b55/native/result.json",
+          "sha256": "05adcc6cdd0f5d8ef4e08a83f927554b94d5161c63c24936284d4f7d00fe96f1"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 26.5646396,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 506,
+            "path": "experiments/reporting_incumbents_20261213/decisions/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40.json",
+            "sha256": "3ed0a432e936c64835d7d6b20db202d428b019128696bd83281d4fe878b930ed"
+          },
+          {
+            "bytes": 27827,
+            "path": "experiments/reporting_incumbents_20261213/jobs/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40.json",
+            "sha256": "cc7e4d636c296a216c55b431aa9221de174c2b108676966550ce411ef884c001"
+          },
+          {
+            "bytes": 1080606,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/evaluation.json",
+            "sha256": "c6a610fc973b6696d1053797ca2dbdb26b11bc15b3daa0b9eed8d4a51a2ea770"
+          },
+          {
+            "bytes": 4326,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/canonical_evaluation.json",
+            "sha256": "d99402c51195cd9443149af80d2450a89628cc5b26d7276699b2e5960f78eb36"
+          },
+          {
+            "bytes": 1844,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/process/owned_completion.json",
+            "sha256": "09f023a6d9ab96e628631ebc45139088150c23c420545f7d1c87aef911ad5849"
+          },
+          {
+            "bytes": 1489,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/ce4464a6127f923596fe2d3c6a7e1299776205d53bf7f031aff3b9a012366b40/native_exit_verification.json",
+            "sha256": "ba455fb04fdebf00198d44ea2a0cfaaadbcf532bb4072da78f71865193d8b6ee"
+          },
+          {
+            "bytes": 403,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_559a83a4f6f8ec310b55_independent_bound_review.json",
+            "sha256": "ed5e898051ebd59de9bada0e16a3a18233db48f1ca9dec0aba47054d8dcc48b9"
+          },
+          {
+            "bytes": 3024,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_559a83a4f6f8ec310b55.json",
+            "sha256": "5c06279dcba8ec93af70cf5b58c1ef9db8e62241cc9a02131e2ff4d98f3a7e80"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27839,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/d6bf377d873fda2989fc34a0d343595ea9bdb8f80ac12897f30d754ac67ed88c.json",
+            "sha256": "0a2c9d30a1eebe7318a524e88d57ae91d4ba05869fb1b00b1e737e4ae9e0ed21"
+          }
+        ],
+        "quality_mode": "new_bounded_fixed_decision_evaluation",
+        "reused_posthoc_seconds": null,
+        "reward": [
+          29729.676540987723,
+          29729.676703675348
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "case_id": "ks_primary_5d63e7e64b2eb358451b",
+      "instance_id": "(30, :UN, 80, 0.2, 0.1)",
+      "native_online_seconds": 19.58984499995131,
+      "original_native_eligible": false,
+      "original_native_status": "native_primal_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        13132.799359585131,
+        13132.799422222373
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 7681,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_5d63e7e64b2eb358451b.json",
+          "sha256": "efe73760d00a57c5405521f24519dc3a0ceb63b67bcc700f8d1e71c13c1c350d"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_040/cases/ks_primary_5d63e7e64b2eb358451b/native/result.json",
+          "sha256": "589a734fe77fc98b978ac27ea0842647f41273f34ff173ed842b76d1375e03c0"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 0.0,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 27477,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081.json",
+            "sha256": "827dbb6006e79292809ced242b9bca995472691b2b91fbfb80f240c8c49ca263"
+          },
+          {
+            "bytes": 4166,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/evaluations/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081/canonical_evaluation.json",
+            "sha256": "1309b8c36cc1c58bcc580d66aa01f82343121f7774f7fa8e2875ac2548a14443"
+          },
+          {
+            "bytes": 613086,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/evaluations/8d959ec913e14ba4b180b5630589706b35b2a8791d550f08f4ae4cc05c6b1081/evaluation.json",
+            "sha256": "b98197a21df701c375738490a51e78ff150f3dddd7bde951199f0801c00cfaaf"
+          },
+          {
+            "bytes": 403,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_5d63e7e64b2eb358451b_independent_bound_review.json",
+            "sha256": "4891fe56f6330b672670522b2652a9170c1550ffae3f358f54f99459dce3f311"
+          },
+          {
+            "bytes": 2823,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_5d63e7e64b2eb358451b.json",
+            "sha256": "e6e4584f39966736fdd84c5b09a7597c2cd3402356ad1f963e63bd299c0ee4bf"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27479,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/608aee05698c7cf894fd03d24962e762dde10664cf4da021305e899302c9e3a6.json",
+            "sha256": "3cf6dba1c8c84ead49aa5ec0d0bd6fc17c0416ecad788a5716919acf20f708f1"
+          }
+        ],
+        "quality_mode": "reused_exact_cached_proof",
+        "reused_posthoc_seconds": 16.3054841,
+        "reward": [
+          13132.799359585131,
+          13132.799422222373
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "case_id": "ks_primary_2c837ee4ca78fccd6f99",
+      "instance_id": "(50, :SC, 80, 0.15, 0.1)",
+      "native_online_seconds": 3.93566890002694,
+      "original_native_eligible": false,
+      "original_native_status": "budget_unresolved",
+      "reported_incumbent_available": true,
+      "reward_interval": [
+        21959.82025014029,
+        21959.82037324876
+      ],
+      "selection_and_proof": {
+        "input_binding": {
+          "bytes": 11114,
+          "path": "experiments/cnas_runtime_20261205_v5/primary_runs_v1/materialized/ks_literal_materialization/primary_preparation/inputs/ks_primary_2c837ee4ca78fccd6f99.json",
+          "sha256": "4f009a233b0de18d1e5142e8b7f9b356196b746a6737e9bcd43edf77258286cc"
+        },
+        "native_binding": {
+          "path": "experiments/cnas_ks_budget_tuning_20261209_v1/primary504_v1/batches/batch_059/cases/ks_primary_2c837ee4ca78fccd6f99/native/result.json",
+          "sha256": "13b616a7d82d7a87dcbb6a974061f1a3ba7f94274553bb9cc8525f2468fdd881"
+        },
+        "native_provenance": "Included selected-native excerpt; original raw hash additionally checked when available, without changing report bytes.",
+        "new_posthoc_seconds": 21.6761073,
+        "precision_target_met": true,
+        "proof_bindings": [
+          {
+            "bytes": 366,
+            "path": "experiments/reporting_incumbents_20261213/decisions/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802.json",
+            "sha256": "65bef88d0456e0e03399678a9b309134f749c34ee2893661a54141fcc03253cb"
+          },
+          {
+            "bytes": 27649,
+            "path": "experiments/reporting_incumbents_20261213/jobs/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802.json",
+            "sha256": "2a2018e61f373403a3b5b1e8a5722c2dc3a664e0852f2a2d7566467bc019029c"
+          },
+          {
+            "bytes": 1323138,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/evaluation.json",
+            "sha256": "9080a92a1788b0f997febb584db0db670feb5f411698b2956d4ba25c921f6210"
+          },
+          {
+            "bytes": 4181,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/canonical_evaluation.json",
+            "sha256": "a311c9d783e6dadce46cd0e3eb8ae2449cfe4c086f290a5df1f5f9a535d49a3a"
+          },
+          {
+            "bytes": 1844,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/process/owned_completion.json",
+            "sha256": "8075c44c4b76615612a0554f8f02290206df08620f811e53763355a2b5eca527"
+          },
+          {
+            "bytes": 1489,
+            "path": "experiments/reporting_incumbents_20261213/evaluations/e13ec57dc941eb992a7f8b704da796e7ae06b709ca03e540e796a21d18208802/native_exit_verification.json",
+            "sha256": "930befa4e483b54d45128345067c77b53c975c887b30321c82ee3517cd8b6fff"
+          },
+          {
+            "bytes": 401,
+            "path": "experiments/reporting_incumbents_20261213/proofs/ks_primary_2c837ee4ca78fccd6f99_independent_bound_review.json",
+            "sha256": "f91faa0b587cb76def43289762af1a10ec92202c38b012ebb22dead1364a570a"
+          },
+          {
+            "bytes": 2955,
+            "path": "experiments/reporting_incumbents_20261213/native_excerpts/ks_primary_2c837ee4ca78fccd6f99.json",
+            "sha256": "241fa07926aff6bececd779f24cef14d34bd6ed7e8d2a0ded30dec5c8e50b4a0"
+          },
+          {
+            "bytes": 2196,
+            "path": "experiment_knapsack/scripts/cnas_runtime_20261205_v5/evaluate_decision.jl",
+            "sha256": "66bf21165a1859cb629bd49fbbbc8ef37dc7f55692aab5977b0918a96ad14e43"
+          },
+          {
+            "bytes": 27661,
+            "path": "experiments/cnas_ks_paper_speed_20261206_v7/comparison_runs_v1/ks_full_domain_v1/jobs/1db876b616875b5f338a74d1c5e9afc18aa6e4dacb198fb35681986cac596b79.json",
+            "sha256": "4b23931c0659ef420c1fc46fa5e5436d0236c35e13413ec98343b14e6066d672"
+          }
+        ],
+        "quality_mode": "new_bounded_fixed_decision_evaluation",
+        "reused_posthoc_seconds": null,
+        "reward": [
+          21959.82025014029,
+          21959.82037324876
+        ],
+        "same_as_Neur2RO": false,
+        "selection": "last_accepted.x",
+        "status": "pricing_interval_target",
+        "x": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "inputs": {
+    "fallback_proofs": {
+      "bytes": 142108,
+      "path": "experiments/reporting_incumbents_20261213/fallback_proofs.json",
+      "sha256": "dd7204cf1a3b27f42756816bf63353c279c10b934d40e1379494933af4847b6d"
+    },
+    "reproduce/data/knapsack_original_observations.csv": {
+      "bytes": 263746,
+      "path": "reproduce/data/knapsack_original_observations.csv",
+      "sha256": "81ec65d152c82195e841d13b83f7a938a145a03efee67e1257d1aaaf904e15ea"
+    },
+    "results/incumbents_at_stop_20261213/baseline_plot_data_501.json": {
+      "bytes": 111967,
+      "path": "results/incumbents_at_stop_20261213/baseline_plot_data_501.json",
+      "sha256": "de64fbeb4475a1a2696ef9bbfd71cf11a42b24bd39f65564b0067d66dca46672"
+    }
+  },
+  "optimizer_calls_by_report": 0,
+  "original_summary_coverage": {
+    "primary": 501
+  },
+  "policy_date": "2026-12-13",
+  "posthoc_evaluations": {
+    "new_evaluations": 2,
+    "new_owned_process_seconds": 48.240746900000005,
+    "original_native_times_include_none_of_these_new_costs": true,
+    "reused_evaluations": 1,
+    "reused_historical_owned_process_seconds": 16.3054841,
+    "unique_fixed_decisions": 3
+  },
+  "posthoc_time_scope": "Independent value-evaluation cost is separate from original algorithm time.",
+  "preservation": {
+    "all_original_primary_cells_preserved": true,
+    "global_certificates_added": 0,
+    "original_eligible_primary_rows": 501,
+    "original_native_times_unchanged": true,
+    "original_primary_rows": 504
+  },
+  "primary": {
+    "BNP_reported_optimal_counts": {
+      "0": 225,
+      "1": 279
+    },
+    "Neur_positive_BNP_shortfall_pct": {
+      "all_planned_mean_interval": [
+        1.413947960223804,
+        1.4139484919397718
+      ],
+      "available_pair_mean_interval": [
+        1.413947960223804,
+        1.4139484919397718
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.7122009671727746,
+        0.7122017949727459
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        5.589112036494282,
+        5.589113061680423
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 355,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 355
+        },
+        "0.5": {
+          "certain": 286,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 286
+        },
+        "1.0": {
+          "certain": 214,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 214
+        },
+        "10.0": {
+          "certain": 2,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 2
+        },
+        "2.0": {
+          "certain": 115,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 115
+        },
+        "5.0": {
+          "certain": 38,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 38
+        }
+      },
+      "worst_interval": [
+        12.851119614016463,
+        12.85112070049264
+      ]
+    },
+    "Neur_robust_BNP_beating_count": 121,
+    "Neur_signed_BNP_shortfall_pct": {
+      "all_planned_mean_interval": [
+        1.1419186299823345,
+        1.1419193899137983
+      ],
+      "available_pair_mean_interval": [
+        1.1419186299823345,
+        1.1419193899137983
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.7122009671727746,
+        0.7122017949727459
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        5.589112036494282,
+        5.589113061680423
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 355,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 355
+        },
+        "0.5": {
+          "certain": 286,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 286
+        },
+        "1.0": {
+          "certain": 214,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 214
+        },
+        "10.0": {
+          "certain": 2,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 2
+        },
+        "2.0": {
+          "certain": 115,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 115
+        },
+        "5.0": {
+          "certain": 38,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 38
+        }
+      },
+      "worst_interval": [
+        12.851119614016463,
+        12.85112070049264
+      ]
+    },
+    "full_domain_quality_complete": 504,
+    "global_certificates_added": 0,
+    "maximum_loss_cases": [
+      {
+        "case_id": "ks_primary_85235599acf676bed153",
+        "instance_id": "(20, :ASC, 40, 0.1, 0.5)",
+        "interval": [
+          18.97886674679235,
+          18.97886853520147
+        ]
+      }
+    ],
+    "native_status_counts": {
+      "budget_unresolved": 2,
+      "iteration_limit": 499,
+      "master_budget_exhausted": 2,
+      "native_primal_unresolved": 1
+    },
+    "new_posthoc_seconds": 48.240746900000005,
+    "original_global_certificate_count": 0,
+    "original_native_eligible": 501,
+    "planned": 504,
+    "positive_BNP_shortfall_pct": {
+      "all_planned_mean_interval": [
+        1.4943214296963718,
+        1.4943220828614943
+      ],
+      "available_pair_mean_interval": [
+        1.4943214296963718,
+        1.4943220828614943
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.9585415515150112,
+        0.9585424343083347
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        4.777746194298727,
+        4.777747274607864
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 416,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 416
+        },
+        "0.5": {
+          "certain": 329,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 329
+        },
+        "1.0": {
+          "certain": 245,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 245
+        },
+        "10.0": {
+          "certain": 2,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 2
+        },
+        "2.0": {
+          "certain": 136,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 136
+        },
+        "5.0": {
+          "certain": 25,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 25
+        }
+      },
+      "worst_interval": [
+        18.9788833273961,
+        18.97888431535193
+      ]
+    },
+    "positive_reward_loss_vs_Neur_pct": {
+      "all_planned_mean_interval": [
+        0.933559186449169,
+        0.9335600530940612
+      ],
+      "available_pair_mean_interval": [
+        0.933559186449169,
+        0.9335600530940612
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.07593849893404167,
+        0.07593956333001864
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        4.159324666067686,
+        4.1593269518051965
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 249,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 249
+        },
+        "0.5": {
+          "certain": 199,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 199
+        },
+        "1.0": {
+          "certain": 144,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 144
+        },
+        "10.0": {
+          "certain": 1,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 1
+        },
+        "2.0": {
+          "certain": 78,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 78
+        },
+        "5.0": {
+          "certain": 19,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 19
+        }
+      },
+      "worst_interval": [
+        18.97886674679235,
+        18.97886853520147
+      ]
+    },
+    "quality_relation_counts": {
+      "robust_loss": 263,
+      "robust_win": 240,
+      "same_decision": 1
+    },
+    "reported_incumbents": 504,
+    "robust_BNP_beating_count": 61,
+    "signed_BNP_shortfall_pct": {
+      "all_planned_mean_interval": [
+        1.3919444007015775,
+        1.3919451606330413
+      ],
+      "available_pair_mean_interval": [
+        1.3919444007015775,
+        1.3919451606330413
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.9585415515150112,
+        0.9585424343083347
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        4.777746194298727,
+        4.777747274607864
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 416,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 416
+        },
+        "0.5": {
+          "certain": 329,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 329
+        },
+        "1.0": {
+          "certain": 245,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 245
+        },
+        "10.0": {
+          "certain": 2,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 2
+        },
+        "2.0": {
+          "certain": 136,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 136
+        },
+        "5.0": {
+          "certain": 25,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 25
+        }
+      },
+      "worst_interval": [
+        18.9788833273961,
+        18.97888431535193
+      ]
+    },
+    "signed_reward_loss_vs_Neur_pct": {
+      "all_planned_mean_interval": [
+        0.21315731918614195,
+        0.2131588509976671
+      ],
+      "available_pair_mean_interval": [
+        0.21315731918614195,
+        0.2131588509976671
+      ],
+      "complete_pairs": 504,
+      "median_interval": [
+        0.07593849893404167,
+        0.07593956333001864
+      ],
+      "missing_pairs": 0,
+      "p95_interval": [
+        4.159324666067686,
+        4.1593269518051965
+      ],
+      "planned": 504,
+      "threshold_counts": {
+        "0.1": {
+          "certain": 249,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 249
+        },
+        "0.5": {
+          "certain": 199,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 199
+        },
+        "1.0": {
+          "certain": 144,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 144
+        },
+        "10.0": {
+          "certain": 1,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 1
+        },
+        "2.0": {
+          "certain": 78,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 78
+        },
+        "5.0": {
+          "certain": 19,
+          "complete_pairs": 504,
+          "planned": 504,
+          "possible": 19
+        }
+      },
+      "worst_interval": [
+        18.97886674679235,
+        18.97886853520147
+      ]
+    },
+    "timing": {
+      "native": {
+        "count": 504,
+        "maximum": 38.40800589998253,
+        "mean": 7.9822831867088375,
+        "median": 3.8440430000046035,
+        "minimum": 1.2379035000922158,
+        "missing": 0,
+        "p95": 21.361286735008424,
+        "planned": 504
+      },
+      "native_faster_count": 372,
+      "native_slower_count": 132,
+      "paired_ratio": {
+        "count": 504,
+        "maximum": 6.752415505426441,
+        "mean": 1.0189492312227846,
+        "median": 0.5366501861247288,
+        "minimum": 0.006437488750562127,
+        "missing": 0,
+        "p95": 3.8235251343697434,
+        "planned": 504
+      },
+      "paired_saving_pct": {
+        "count": 504,
+        "maximum": 99.35625112494378,
+        "mean": -1.8949231222784626,
+        "median": 46.33498138752712,
+        "minimum": -575.2415505426441,
+        "missing": 0,
+        "p95": 88.805621506492,
+        "planned": 504
+      },
+      "pairs": 504,
+      "planned": 504,
+      "ratio_of_means": 0.5930720207362757,
+      "reference": {
+        "count": 504,
+        "maximum": 541.7053039073944,
+        "mean": 13.459213902552923,
+        "median": 7.7943373918533325,
+        "minimum": 2.685593605041504,
+        "missing": 0,
+        "p95": 36.667926132678964,
+        "planned": 504
+      },
+      "same_time_count": 0,
+      "scope": "Original native time including serialization; added posthoc evaluation excluded. Archived reference timing boundary retained.",
+      "time_change_pct": -40.69279792637243
+    },
+    "win_tie_loss": {
+      "loss": 263,
+      "overlap": 0,
+      "tie_same_decision": 1,
+      "unknown": 0,
+      "win": 240
+    }
+  },
+  "schema_version": "primary_incumbent_report_v2"
+}

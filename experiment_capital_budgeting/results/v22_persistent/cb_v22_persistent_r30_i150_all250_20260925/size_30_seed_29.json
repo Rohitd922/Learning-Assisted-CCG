@@ -1,0 +1,719 @@
+{
+  "status": "completed",
+  "size": 30,
+  "seed": 29,
+  "result": {
+    "result_schema_version": 1,
+    "algorithm": "capital_budgeting_v22_persistent_exact_master_fixedx_ranking_lp_ascent",
+    "stop_reason": "no_actionable_candidate",
+    "terminal_state_source": "converged_iteration_reuse",
+    "runtime_seconds": 2.644394874572754,
+    "settings": {
+      "max_ccg_iterations": 100,
+      "instance_time_limit_sec": 300.0,
+      "master_time_limit_sec": 60.0,
+      "master_relative_gap": 0.001,
+      "master_absolute_gap": 1e-06,
+      "ccg_relative_tolerance": 0.0001,
+      "ccg_absolute_tolerance": 1e-05,
+      "num_restarts": 30,
+      "lp_max_iterations": 150,
+      "routine_exact_limit": 10,
+      "cuts_per_iteration": 3,
+      "terminal_exact_limit": 108,
+      "violation_tolerance": 1e-06,
+      "active_top_k": 2,
+      "mandatory_recent": 2,
+      "correction_batch_size": 3,
+      "seed": 20260312
+    },
+    "first_stage_decision": [
+      -0.0,
+      0.0,
+      -0.0,
+      1.0,
+      1.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      1.0,
+      1.0,
+      1.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      1.0,
+      0.0,
+      1.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      1.0,
+      1.0,
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "terminal_master_revenue": 15.954017087095218,
+    "terminal_master_seconds": 0.5654239654541016,
+    "terminal_worst_first_stage_cost": 92.40944818869764,
+    "terminal_feasibility_scenario": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "terminal_scenario_count_at_evaluation": 8,
+    "scenario_count": 8,
+    "master_scenarios": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        -1.0,
+        0.7059999704360962,
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -0.3999999761581421,
+        -0.3999999761581421,
+        -1.0
+      ],
+      [
+        -1.0,
+        -0.28599998354911804,
+        -0.31400004029273987,
+        -1.0
+      ],
+      [
+        -0.952397882938385,
+        -0.767612636089325,
+        -0.6315721869468689,
+        -0.956275224685669
+      ],
+      [
+        -0.9739634990692139,
+        -0.7890437245368958,
+        -0.6721827983856201,
+        -0.9415835738182068
+      ],
+      [
+        -0.8739999532699585,
+        -0.6939999461174011,
+        -0.706000030040741,
+        -1.0
+      ]
+    ],
+    "iterations": [
+      {
+        "iteration": 1,
+        "master_revenue": 18.525334925482518,
+        "master_seconds": 0.0009822845458984375,
+        "master_active_set": {
+          "pool_size": 1,
+          "initial_active_size": 1,
+          "final_active_size": 1,
+          "persistent_master_total_size": 1,
+          "persistent_blocks_added": 1,
+          "correction_rounds": 0,
+          "audited_omitted_count": 0,
+          "audit_seconds": 0.0,
+          "master_calls": 1,
+          "master_seconds": 0.0009822845458984375,
+          "warm_start_reuses": 0,
+          "fixed_x_embedding_compute_count_delta": 1,
+          "finite_pool_certified": true,
+          "solver_tolerance_equivalent_to_full_pool": true,
+          "feasibility_and_objective_constraints_audited": true,
+          "solve_records": [
+            {
+              "active_size": 1,
+              "omitted_count": 0,
+              "master_revenue": 18.525334925482518,
+              "violations": 0
+            }
+          ]
+        },
+        "first_stage_decision": [
+          -0.0,
+          1.0,
+          -0.0,
+          1.0,
+          -0.0,
+          1.0,
+          1.0,
+          -0.0,
+          1.0,
+          1.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "worst_first_stage_cost": 138.94001194111888,
+        "scenario_count": 1,
+        "action": "add_exact_feasibility_scenario",
+        "cuts_added": 1
+      },
+      {
+        "iteration": 2,
+        "master_revenue": 17.28615212162046,
+        "master_seconds": 0.0029964447021484375,
+        "master_active_set": {
+          "pool_size": 2,
+          "initial_active_size": 2,
+          "final_active_size": 2,
+          "persistent_master_total_size": 2,
+          "persistent_blocks_added": 1,
+          "correction_rounds": 0,
+          "audited_omitted_count": 0,
+          "audit_seconds": 0.0,
+          "master_calls": 1,
+          "master_seconds": 0.0029964447021484375,
+          "warm_start_reuses": 1,
+          "fixed_x_embedding_compute_count_delta": 1,
+          "finite_pool_certified": true,
+          "solver_tolerance_equivalent_to_full_pool": true,
+          "feasibility_and_objective_constraints_audited": true,
+          "solve_records": [
+            {
+              "active_size": 2,
+              "omitted_count": 0,
+              "master_revenue": 17.28615212162046,
+              "violations": 0
+            }
+          ]
+        },
+        "first_stage_decision": [
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          1.0
+        ],
+        "worst_first_stage_cost": 92.46355523122091,
+        "scenario_count": 2,
+        "routine_worst_revenue": 14.945260632776804,
+        "candidate_objective_gap": 2.3408914888436563,
+        "objective_stopping_tolerance": 0.0017286152121620461,
+        "action": "add_objective_scenarios",
+        "cuts_added": 3
+      },
+      {
+        "iteration": 3,
+        "master_revenue": 16.01128087955201,
+        "master_seconds": 0.32396626472473145,
+        "master_active_set": {
+          "pool_size": 5,
+          "initial_active_size": 5,
+          "final_active_size": 5,
+          "persistent_master_total_size": 5,
+          "persistent_blocks_added": 3,
+          "correction_rounds": 0,
+          "audited_omitted_count": 0,
+          "audit_seconds": 0.0,
+          "master_calls": 1,
+          "master_seconds": 0.32396626472473145,
+          "warm_start_reuses": 1,
+          "fixed_x_embedding_compute_count_delta": 1,
+          "finite_pool_certified": true,
+          "solver_tolerance_equivalent_to_full_pool": true,
+          "feasibility_and_objective_constraints_audited": true,
+          "solve_records": [
+            {
+              "active_size": 5,
+              "omitted_count": 0,
+              "master_revenue": 16.01128087955201,
+              "violations": 0
+            }
+          ]
+        },
+        "first_stage_decision": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          1.0,
+          1.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "worst_first_stage_cost": 92.37154067319895,
+        "scenario_count": 5,
+        "routine_worst_revenue": 15.939280685767457,
+        "candidate_objective_gap": 0.0720001937845538,
+        "objective_stopping_tolerance": 0.0016011280879552011,
+        "action": "add_objective_scenarios",
+        "cuts_added": 3
+      },
+      {
+        "iteration": 4,
+        "master_revenue": 15.954017087095218,
+        "master_seconds": 0.5654239654541016,
+        "master_active_set": {
+          "pool_size": 8,
+          "initial_active_size": 8,
+          "final_active_size": 8,
+          "persistent_master_total_size": 8,
+          "persistent_blocks_added": 3,
+          "correction_rounds": 0,
+          "audited_omitted_count": 0,
+          "audit_seconds": 0.0,
+          "master_calls": 1,
+          "master_seconds": 0.5654239654541016,
+          "warm_start_reuses": 1,
+          "fixed_x_embedding_compute_count_delta": 1,
+          "finite_pool_certified": true,
+          "solver_tolerance_equivalent_to_full_pool": true,
+          "feasibility_and_objective_constraints_audited": true,
+          "solve_records": [
+            {
+              "active_size": 8,
+              "omitted_count": 0,
+              "master_revenue": 15.954017087095218,
+              "violations": 0
+            }
+          ]
+        },
+        "first_stage_decision": [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          1.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0,
+          0.0,
+          1.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          -0.0,
+          1.0,
+          1.0,
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "worst_first_stage_cost": 92.40944818869764,
+        "scenario_count": 8,
+        "routine_worst_revenue": 15.960475730659077,
+        "candidate_objective_gap": 0.0,
+        "objective_stopping_tolerance": 0.0015954017087095218,
+        "action": "no_actionable_candidate"
+      }
+    ],
+    "exact_master_calls": 4,
+    "exact_master_seconds": 0.8933689594268799,
+    "exact_master_omitted_audit_seconds": 0.0,
+    "terminal_audit": {
+      "result_schema_version": 1,
+      "solution_selection_policy": "terminal_incumbent_broad_exact_rerank",
+      "recommended_objective_field": "selected_candidate_loss",
+      "selected_candidate_loss": -15.954017087095185,
+      "selected_candidate_total_revenue": 15.954017087095185,
+      "selected_candidate_uncertainty": [
+        -0.952397882938385,
+        -0.767612636089325,
+        -0.6315721869468689,
+        -0.956275224685669
+      ],
+      "selected_candidate_source": "master_history",
+      "selected_candidate_adversarial_oracle_certified": false,
+      "selected_candidate_robust_bound": null,
+      "selected_candidate_certified_optimality_gap": null,
+      "terminal_audit_candidate_count": 24,
+      "terminal_audit_candidates": [
+        {
+          "xi": [
+            -0.952397882938385,
+            -0.767612636089325,
+            -0.6315721869468689,
+            -0.956275224685669
+          ],
+          "source": "master_history",
+          "surrogate_score": null,
+          "exact_loss": -15.954017087095185,
+          "exact_total_revenue": 15.954017087095185
+        },
+        {
+          "xi": [
+            -0.9739634990692139,
+            -0.7890437245368958,
+            -0.6721827983856201,
+            -0.9415835738182068
+          ],
+          "source": "master_history",
+          "surrogate_score": null,
+          "exact_loss": -15.960475730659077,
+          "exact_total_revenue": 15.960475730659077
+        },
+        {
+          "xi": [
+            -0.8739999532699585,
+            -0.6939999461174011,
+            -0.706000030040741,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -15.813692092895508,
+          "exact_loss": -15.962270313045313,
+          "exact_total_revenue": 15.962270313045313
+        },
+        {
+          "xi": [
+            -1.0,
+            -0.3999999761581421,
+            -0.3999999761581421,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -15.680679321289062,
+          "exact_loss": -16.01003167245786,
+          "exact_total_revenue": 16.01003167245786
+        },
+        {
+          "xi": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -15.9268159866333,
+          "exact_loss": -16.05321033473144,
+          "exact_total_revenue": 16.05321033473144
+        },
+        {
+          "xi": [
+            -1.0,
+            -0.28599998354911804,
+            -0.31400004029273987,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -15.688697814941406,
+          "exact_loss": -16.14084681570541,
+          "exact_total_revenue": 16.14084681570541
+        },
+        {
+          "xi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source": "master_history",
+          "surrogate_score": null,
+          "exact_loss": -17.285323884345623,
+          "exact_total_revenue": 17.285323884345623
+        },
+        {
+          "xi": [
+            -1.0,
+            1.0,
+            -1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -17.117738723754883,
+          "exact_loss": -17.392486002249832,
+          "exact_total_revenue": 17.392486002249832
+        },
+        {
+          "xi": [
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -16.618446350097656,
+          "exact_loss": -17.91401584858602,
+          "exact_total_revenue": 17.91401584858602
+        },
+        {
+          "xi": [
+            1.0,
+            1.0,
+            1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -17.155345916748047,
+          "exact_loss": -18.076644210410137,
+          "exact_total_revenue": 18.076644210410137
+        },
+        {
+          "xi": [
+            1.0,
+            1.0,
+            -1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -19.052352905273438,
+          "exact_loss": -18.14907362269141,
+          "exact_total_revenue": 18.14907362269141
+        },
+        {
+          "xi": [
+            -1.0,
+            0.3999999761581421,
+            1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -16.15644073486328,
+          "exact_loss": -18.307970826091953,
+          "exact_total_revenue": 18.307970826091953
+        },
+        {
+          "xi": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -18.311084747314453,
+          "exact_loss": -18.481889637739524,
+          "exact_total_revenue": 18.481889637739524
+        },
+        {
+          "xi": [
+            1.0,
+            -1.0,
+            1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -18.646282196044922,
+          "exact_loss": -18.501387036664394,
+          "exact_total_revenue": 18.501387036664394
+        },
+        {
+          "xi": [
+            -1.0,
+            0.7059999704360962,
+            1.0,
+            -1.0
+          ],
+          "source": "master_history",
+          "surrogate_score": null,
+          "exact_loss": -18.5296120423801,
+          "exact_total_revenue": 18.5296120423801
+        },
+        {
+          "xi": [
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -20.051305770874023,
+          "exact_loss": -18.711682599568988,
+          "exact_total_revenue": 18.711682599568988
+        },
+        {
+          "xi": [
+            -1.0,
+            1.0,
+            1.0,
+            -1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -16.18706703186035,
+          "exact_loss": -18.74617510208938,
+          "exact_total_revenue": 18.74617510208938
+        },
+        {
+          "xi": [
+            1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -20.24995994567871,
+          "exact_loss": -18.908670766039066,
+          "exact_total_revenue": 18.908670766039066
+        },
+        {
+          "xi": [
+            1.0,
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -20.701433181762695,
+          "exact_loss": -19.24335568073445,
+          "exact_total_revenue": 19.24335568073445
+        },
+        {
+          "xi": [
+            -1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -17.814178466796875,
+          "exact_loss": -20.033265616427897,
+          "exact_total_revenue": 20.033265616427897
+        },
+        {
+          "xi": [
+            1.0,
+            -1.0,
+            -1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -22.774080276489258,
+          "exact_loss": -20.464605853067773,
+          "exact_total_revenue": 20.464605853067773
+        },
+        {
+          "xi": [
+            -1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -19.521772384643555,
+          "exact_loss": -20.967821150374608,
+          "exact_total_revenue": 20.967821150374608
+        },
+        {
+          "xi": [
+            -1.0,
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -20.503759384155273,
+          "exact_loss": -21.109535500130868,
+          "exact_total_revenue": 21.109535500130868
+        },
+        {
+          "xi": [
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0
+          ],
+          "source": "lp_ascent",
+          "surrogate_score": -21.49578857421875,
+          "exact_loss": -21.762213619126072,
+          "exact_total_revenue": 21.762213619126072
+        }
+      ]
+    },
+    "recommended_revenue_field": "terminal_audit.selected_candidate_total_revenue",
+    "strict_fixed_x_embedding": true,
+    "finite_accumulated_pool_master_certified": true,
+    "adversarial_oracle_certified": false,
+    "certified_optimality_gap": null,
+    "persistent_master": true,
+    "persistent_master_final_scenario_count": 8,
+    "persistent_master_optimize_calls": 4,
+    "persistent_master_warm_start_reuses": 3,
+    "selective_exact_recourse_reranking": true
+  }
+}

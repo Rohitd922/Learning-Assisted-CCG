@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "checks": {
+    "selected_after_epoch_zero": true,
+    "all_mse_caps_pass": true,
+    "at_least_one_percent_regret_gain_vs_warm": true,
+    "regret_no_worse_than_mse_control": true,
+    "recall_drop_vs_warm_at_most_0p01": true,
+    "recall_drop_vs_control_at_most_0p01": true
+  },
+  "promoted_candidate": "scaleaware_rank",
+  "fallback": null,
+  "external_evaluation_authorized": false,
+  "solver_or_504_authorized": false
+}

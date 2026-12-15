@@ -1,0 +1,106 @@
+{
+  "status": "materialized_pth_onnx_parity_pass",
+  "created_utc": "2026-09-01T06:19:05.787097+00:00",
+  "instance_size": 70,
+  "source_checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "checkpoint_state_fingerprint": "f7aeed58a94a2735e438fea3bc7a3ffae272deeb723cfeebedf817b9d06be53a",
+  "pth_onnx_parity": {
+    "size": 70,
+    "status": "pass",
+    "case_count": 12,
+    "absolute_tolerance": 1e-05,
+    "max_absolute_error": 1.3113021850585938e-06,
+    "max_relative_error": 1.417063437563567e-05,
+    "onnx_checker": "pass",
+    "onnxruntime_provider": "CPUExecutionProvider",
+    "cases": [
+      {
+        "case_index": 0,
+        "batch_size": 1,
+        "input_bundle_sha256": "64530aa39c4783d0dadeaddabd919466712968a47989cb63e2271405437fcf3e",
+        "max_absolute_error": 1.3113021850585938e-06,
+        "max_relative_error": 9.08189624709627e-07
+      },
+      {
+        "case_index": 1,
+        "batch_size": 2,
+        "input_bundle_sha256": "008a16f0d7667da93cc37a92188ea9d903ebc66e02bd94a0ac33d431176a2992",
+        "max_absolute_error": 1.2814998626708984e-06,
+        "max_relative_error": 1.417063437563567e-05
+      },
+      {
+        "case_index": 2,
+        "batch_size": 3,
+        "input_bundle_sha256": "1b2c9d266296524aff40a44624300a71d55bdb9535851340f177847af0ff9e0d",
+        "max_absolute_error": 4.172325134277344e-07,
+        "max_relative_error": 5.013188984047173e-07
+      },
+      {
+        "case_index": 3,
+        "batch_size": 1,
+        "input_bundle_sha256": "269f45f2b84ddc0b1c652c3f9eaad754ca91cb3843a4ea732d089aacc566293d",
+        "max_absolute_error": 2.980232238769531e-07,
+        "max_relative_error": 3.983304536697069e-07
+      },
+      {
+        "case_index": 4,
+        "batch_size": 2,
+        "input_bundle_sha256": "a9455dc780c1b0b2d4bb87da7898aa136e0a5f76f74c803cf870533330736a16",
+        "max_absolute_error": 2.384185791015625e-07,
+        "max_relative_error": 1.9115727474337375e-07
+      },
+      {
+        "case_index": 5,
+        "batch_size": 3,
+        "input_bundle_sha256": "a6ebe4966c9849f8f5e6c1d5d7c4cce2836b319238405a830899e49f4f045d24",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "max_relative_error": 2.0227862829198354e-07
+      },
+      {
+        "case_index": 6,
+        "batch_size": 1,
+        "input_bundle_sha256": "fc046486e3eccad25f1de5af51702c11a4cdec44f9ee8815a69c5f7217befdba",
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0
+      },
+      {
+        "case_index": 7,
+        "batch_size": 2,
+        "input_bundle_sha256": "995c9d03bdc302b9577d1948a2718ae7150722544ba9c274da9ea2e5aace28de",
+        "max_absolute_error": 2.384185791015625e-07,
+        "max_relative_error": 2.048959266997116e-07
+      },
+      {
+        "case_index": 8,
+        "batch_size": 3,
+        "input_bundle_sha256": "8c502fa8f6eb750e958d77cc066cdac9359a003f5e02fb953b93662fa9ef4afa",
+        "max_absolute_error": 4.172325134277344e-07,
+        "max_relative_error": 7.573183185239736e-07
+      },
+      {
+        "case_index": 9,
+        "batch_size": 1,
+        "input_bundle_sha256": "3677b4f5b75b4faf51527263d1e9b785673ac9e5b118a327e37d8a020182cd49",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 1.201789753372312e-07
+      },
+      {
+        "case_index": 10,
+        "batch_size": 2,
+        "input_bundle_sha256": "64dc691a1ef9776783f4236ecd1f986b10679b0884cb4fa1fd628a59590b4570",
+        "max_absolute_error": 4.172325134277344e-07,
+        "max_relative_error": 6.30055293652571e-07
+      },
+      {
+        "case_index": 11,
+        "batch_size": 3,
+        "input_bundle_sha256": "8b9752040468377185ad440924850a983c966c143f187384ec0e8fab6376a36b",
+        "max_absolute_error": 2.980232238769531e-07,
+        "max_relative_error": 3.796678981616797e-07
+      }
+    ]
+  },
+  "static_julia_jump_embedding_schema_compatible": true,
+  "julia_jump_gurobi_fixed_input_parity": "pending_separate_prebenchmark_gate",
+  "benchmark_solver_launched": false
+}

@@ -1,0 +1,106 @@
+{
+  "status": "materialized_pth_onnx_parity_pass",
+  "created_utc": "2026-09-01T06:19:05.787097+00:00",
+  "instance_size": 60,
+  "source_checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "checkpoint_state_fingerprint": "f7aeed58a94a2735e438fea3bc7a3ffae272deeb723cfeebedf817b9d06be53a",
+  "pth_onnx_parity": {
+    "size": 60,
+    "status": "pass",
+    "case_count": 12,
+    "absolute_tolerance": 1e-05,
+    "max_absolute_error": 8.642673492431641e-07,
+    "max_relative_error": 1.0030762446036012e-05,
+    "onnx_checker": "pass",
+    "onnxruntime_provider": "CPUExecutionProvider",
+    "cases": [
+      {
+        "case_index": 0,
+        "batch_size": 1,
+        "input_bundle_sha256": "c40dc9af20c3d1a92aae78dfac3162d28e2e7f19e70f5336537f57f94b4a92be",
+        "max_absolute_error": 7.152557373046875e-07,
+        "max_relative_error": 5.587815358836929e-07
+      },
+      {
+        "case_index": 1,
+        "batch_size": 2,
+        "input_bundle_sha256": "3579c8e26248b7c186f0e5e952117956d9f395e0cd599386acf883d1985e285a",
+        "max_absolute_error": 8.642673492431641e-07,
+        "max_relative_error": 1.0030762446036012e-05
+      },
+      {
+        "case_index": 2,
+        "batch_size": 3,
+        "input_bundle_sha256": "05791a2406ea3c0f400a089fcb4f30bb954eac6b8d56bdc4c697c18ebe1d80d2",
+        "max_absolute_error": 2.980232238769531e-07,
+        "max_relative_error": 3.7774079275704693e-07
+      },
+      {
+        "case_index": 3,
+        "batch_size": 1,
+        "input_bundle_sha256": "fa3514f2c8643e5ac954586ca327731a535efde8d0399def2b7294d948de6c2e",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 8.793984211280747e-08
+      },
+      {
+        "case_index": 4,
+        "batch_size": 2,
+        "input_bundle_sha256": "1d4eca7485ac55c2fbd0eb8052670e7dbc9773dee59e368509eb7a9aa9eaa393",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 1.1681844497827877e-07
+      },
+      {
+        "case_index": 5,
+        "batch_size": 3,
+        "input_bundle_sha256": "574b05a8408b13e0897ef2314db70589e8113fb0dcc83ff853e06d622432744d",
+        "max_absolute_error": 4.172325134277344e-07,
+        "max_relative_error": 4.845624293966582e-07
+      },
+      {
+        "case_index": 6,
+        "batch_size": 1,
+        "input_bundle_sha256": "3426a0180b4ec109a94ad5aeca3f7a58281c6cc65b597d5aaa96284fc7a2701d",
+        "max_absolute_error": 2.384185791015625e-07,
+        "max_relative_error": 2.3103686921014385e-07
+      },
+      {
+        "case_index": 7,
+        "batch_size": 2,
+        "input_bundle_sha256": "6d239884b895b2d44ea9f99382c5d2fa80f405d35c4feb0cf7899a3d15e22fe8",
+        "max_absolute_error": 2.384185791015625e-07,
+        "max_relative_error": 2.4285116004535004e-07
+      },
+      {
+        "case_index": 8,
+        "batch_size": 3,
+        "input_bundle_sha256": "a545e55a2e6b21d53740cc5a8437cefd3ea54a3b71dacec2599ae7e6ee48f1cb",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 1.9155132244159745e-07
+      },
+      {
+        "case_index": 9,
+        "batch_size": 1,
+        "input_bundle_sha256": "71604d6f8427f5205bce5c8773f81820e4bfcbc4de3c74b87537d8b34225cf1f",
+        "max_absolute_error": 8.940696716308594e-08,
+        "max_relative_error": 2.5289544206544767e-07
+      },
+      {
+        "case_index": 10,
+        "batch_size": 2,
+        "input_bundle_sha256": "602d4ca8193ba2aa5e5a6193a91921b5daf589e69d5007592d031ccce89aa911",
+        "max_absolute_error": 2.980232238769531e-07,
+        "max_relative_error": 5.539092756428698e-07
+      },
+      {
+        "case_index": 11,
+        "batch_size": 3,
+        "input_bundle_sha256": "8f890ab4c6137c28439590d21a231a8c22d0823d744b094b9c4f75b7688bf516",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 1.6817427900533322e-07
+      }
+    ]
+  },
+  "static_julia_jump_embedding_schema_compatible": true,
+  "julia_jump_gurobi_fixed_input_parity": "pending_separate_prebenchmark_gate",
+  "benchmark_solver_launched": false
+}

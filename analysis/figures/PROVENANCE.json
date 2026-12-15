@@ -1,0 +1,27 @@
+{
+  "input": {
+    "path": "plot_data.json",
+    "original_path": "results/incumbents_at_stop_20261213/plot_data.json",
+    "sha256": "44772227b3609f8ef4ccbbdd423df7cbfae78e0b9dfd968e0b3aa07e08bb5ea4",
+    "bytes": 112719,
+    "copied_without_content_changes": true
+  },
+  "report": {
+    "path": "results/incumbents_at_stop_20261213/report.json",
+    "sha256": "0f401678576e2a72e29705d8ece9cc56ecfe327e89966f77ae325bcaff7ad9f4"
+  },
+  "policy_provenance": {
+    "path": "results/incumbents_at_stop_20261213/policy_provenance.json",
+    "sha256": "5de144de3f1f1ad0e6e8da69c8a248500e06a6b495ec984c7f25632a8cd2d5cd"
+  },
+  "policy_date": "2026-12-13",
+  "reporting_policy": "Published primary incumbent values with original algorithm times; fixed-decision value evaluation is separate.",
+  "coverage": {
+    "primary_reported": 504,
+    "primary_native_accepted": 501
+  },
+  "unchanged_CB_series_sha256": {
+    "primary": "d0fe04a9c258985106dd2f0e52d9661be9cf1a5d82398200f5791dd2ca372be0"
+  },
+  "new_global_optimality_certificates": 0
+}

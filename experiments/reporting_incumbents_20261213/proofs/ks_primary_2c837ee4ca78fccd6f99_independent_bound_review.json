@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "original_fixed_decision_bound_review": {
+    "original_recourse_endpoints": 74,
+    "pattern_master_solves": 73,
+    "lower": -21959.82037324876,
+    "upper": -21959.82025014029,
+    "numerical_scope": "Conditional valid solver bounds, frozen tolerance/padding contract; exact integer primal checks"
+  },
+  "application_master_launched": false,
+  "neural_ranking_used": false
+}

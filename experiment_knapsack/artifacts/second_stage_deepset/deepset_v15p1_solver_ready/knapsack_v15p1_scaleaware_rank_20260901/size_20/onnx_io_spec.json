@@ -1,0 +1,52 @@
+{
+  "format": "ONNX",
+  "used_exporter": "legacy",
+  "opset_version": 18,
+  "device_used_for_export": "cpu",
+  "input_order": [
+    "x_vars",
+    "xi_vars",
+    "x_mask",
+    "xi_mask"
+  ],
+  "output_order": [
+    "output"
+  ],
+  "input_descriptions": {
+    "x_vars": "[batch_size, num_x_items, x_in_dim] float32",
+    "xi_vars": "[batch_size, num_xi_items, xi_in_dim] float32",
+    "x_mask": "[batch_size, num_x_items] float32",
+    "xi_mask": "[batch_size, num_xi_items] float32"
+  },
+  "output_descriptions": {
+    "output": "[batch_size, 1] float32"
+  },
+  "feature_order": {
+    "x_vars": [
+      "x",
+      "f",
+      "p_bar",
+      "t",
+      "p_hat",
+      "w",
+      "original_capacity",
+      "gamma"
+    ],
+    "xi_vars": [
+      "uncertainty",
+      "f",
+      "p_bar",
+      "t",
+      "p_hat",
+      "w",
+      "original_capacity",
+      "gamma"
+    ]
+  },
+  "export_timestamp": "2026-09-01T06:19:05.787097+00:00",
+  "torch_version": "2.9.1+cu128",
+  "onnx_sha256": "27101c5fd9a10f7d99b8102c155cb6fa21b60da31af5e3738d10f30515df47cc",
+  "v15p1_source_checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "pth_onnx_parity_status": "pass",
+  "pth_onnx_parity_max_absolute_error": 1.7881393432617188e-07
+}

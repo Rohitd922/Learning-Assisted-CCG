@@ -1,0 +1,23 @@
+{
+  "x_item_dims": [
+    32,
+    16
+  ],
+  "x_post_dims": [
+    32,
+    8
+  ],
+  "xi_item_dims": [
+    32,
+    16
+  ],
+  "xi_post_dims": [
+    32,
+    8
+  ],
+  "value_dims": [
+    16,
+    8
+  ],
+  "aggregation": "sum"
+}

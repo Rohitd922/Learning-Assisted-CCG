@@ -1,0 +1,106 @@
+{
+  "status": "materialized_pth_onnx_parity_pass",
+  "created_utc": "2026-09-01T06:19:05.787097+00:00",
+  "instance_size": 30,
+  "source_checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+  "checkpoint_state_fingerprint": "f7aeed58a94a2735e438fea3bc7a3ffae272deeb723cfeebedf817b9d06be53a",
+  "pth_onnx_parity": {
+    "size": 30,
+    "status": "pass",
+    "case_count": 12,
+    "absolute_tolerance": 1e-05,
+    "max_absolute_error": 6.034970283508301e-07,
+    "max_relative_error": 8.476646211786808e-06,
+    "onnx_checker": "pass",
+    "onnxruntime_provider": "CPUExecutionProvider",
+    "cases": [
+      {
+        "case_index": 0,
+        "batch_size": 1,
+        "input_bundle_sha256": "c40143fd6b8bed17da61e6013bac9394f6abd75f694911bec0f74a47bfc527f4",
+        "max_absolute_error": 1.1920928955078125e-07,
+        "max_relative_error": 1.3505902754798986e-07
+      },
+      {
+        "case_index": 1,
+        "batch_size": 2,
+        "input_bundle_sha256": "572ac1ace1d1dfe3b493b496eebf5e872403d76d4c7ef7c19b68a69915eceeb2",
+        "max_absolute_error": 6.034970283508301e-07,
+        "max_relative_error": 8.476646211786808e-06
+      },
+      {
+        "case_index": 2,
+        "batch_size": 3,
+        "input_bundle_sha256": "49cd307b74daec91bb00ba00c4bb30340e597f8c029b1ff028b6b67847c8ed59",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "max_relative_error": 2.278794563251931e-07
+      },
+      {
+        "case_index": 3,
+        "batch_size": 1,
+        "input_bundle_sha256": "48b7be0d1aef22f360bc2dcfaf2dcb734bd38db83d63fab8af4d83a1ba3caa05",
+        "max_absolute_error": 2.9802322387695312e-08,
+        "max_relative_error": 7.629076730659871e-08
+      },
+      {
+        "case_index": 4,
+        "batch_size": 2,
+        "input_bundle_sha256": "32c6dc3e753c684f3b838ea8f1439c72690440a70f2e4713c83d1d140f330da9",
+        "max_absolute_error": 4.172325134277344e-07,
+        "max_relative_error": 8.704828468867927e-07
+      },
+      {
+        "case_index": 5,
+        "batch_size": 3,
+        "input_bundle_sha256": "3589eafe4b69eba63a56873ab447f975ac36615527d9f81ff6dabf8dc3083e01",
+        "max_absolute_error": 2.682209014892578e-07,
+        "max_relative_error": 6.142188385285555e-07
+      },
+      {
+        "case_index": 6,
+        "batch_size": 1,
+        "input_bundle_sha256": "08717180bb447c92226e4ac50132fc28cbad8ac6c3e9003c873b9ddbe72fbefd",
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0
+      },
+      {
+        "case_index": 7,
+        "batch_size": 2,
+        "input_bundle_sha256": "df88d4b5d8dc693465e00c46a132dce81ccf8460a67d216cbe5099c5bcc6cb0c",
+        "max_absolute_error": 1.4901161193847656e-07,
+        "max_relative_error": 3.772395106479247e-07
+      },
+      {
+        "case_index": 8,
+        "batch_size": 3,
+        "input_bundle_sha256": "92481ab7fa4e7d13f2437f2e6ba4b842648e290ef866990a748899860e4a8497",
+        "max_absolute_error": 1.7881393432617188e-07,
+        "max_relative_error": 2.981223953418972e-07
+      },
+      {
+        "case_index": 9,
+        "batch_size": 1,
+        "input_bundle_sha256": "9888d8b727afd59cfce31528cefcaa2289c30901ea72aff967124cdc591d8c83",
+        "max_absolute_error": 5.960464477539063e-08,
+        "max_relative_error": 1.121751547736698e-07
+      },
+      {
+        "case_index": 10,
+        "batch_size": 2,
+        "input_bundle_sha256": "d950b809847d2b023c5dbf27b1165611c1d55a639ffef415e3f6fdcba4571994",
+        "max_absolute_error": 2.682209014892578e-07,
+        "max_relative_error": 7.206598361459753e-07
+      },
+      {
+        "case_index": 11,
+        "batch_size": 3,
+        "input_bundle_sha256": "9e6f4cce42d807bbf948063c0895a0aef6a2fc866c38798ef4b194577c022675",
+        "max_absolute_error": 2.086162567138672e-07,
+        "max_relative_error": 4.809850794305632e-07
+      }
+    ]
+  },
+  "static_julia_jump_embedding_schema_compatible": true,
+  "julia_jump_gurobi_fixed_input_parity": "pending_separate_prebenchmark_gate",
+  "benchmark_solver_launched": false
+}

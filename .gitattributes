@@ -1,0 +1,22 @@
+# Frozen protocols bind exact bytes, including line endings.
+* -text -whitespace
+
+# Check whitespace and normalize only new maintenance files.
+/.gitignore text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/.gitattributes text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/README.md text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/requirements.txt text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/docs/** text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/scripts/*.py text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/reproduce/*.py text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+/reproduce/*.md text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab
+
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pkl binary
+*.pth binary
+*.pt binary
+*.onnx binary
+*.zip binary

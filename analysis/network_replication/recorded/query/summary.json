@@ -1,0 +1,399 @@
+{
+  "schema": "cnas_model_scaling_microbenchmark_v1",
+  "claim_scope": "Computational mechanism with predictive function held fixed by exact neuron replication. It is not an end-to-end solver rerun.",
+  "method": "CPU, one thread, cached fixed-x embedding, batched forward/backward through 100 uncertainty starts.",
+  "environment": {
+    "python": "3.11.14",
+    "pytorch": "2.9.1+cu128",
+    "numpy": "2.0.1",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpu_count": 24,
+    "torch_threads": 1,
+    "cuda_used": false,
+    "checkpoint_sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1"
+  },
+  "settings": {
+    "sizes": [
+      20,
+      50,
+      80
+    ],
+    "width_scales": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "starts": 100,
+    "repetitions": 9,
+    "steps_per_repetition": 80,
+    "warmup_steps": 12
+  },
+  "by_size": {
+    "20": [
+      {
+        "size": 20,
+        "width_scale": 1.0,
+        "starts": 100,
+        "parameter_count": 9041,
+        "dims": {
+          "phi_x": [
+            48,
+            24
+          ],
+          "rho_x": [
+            64,
+            16
+          ],
+          "phi_xi": [
+            48,
+            24
+          ],
+          "rho_xi": [
+            64,
+            16
+          ],
+          "value": [
+            16
+          ]
+        },
+        "cached_query_median_ms": 0.425585,
+        "cached_query_min_ms": 0.41721,
+        "cached_query_max_ms": 0.44005875000000005,
+        "one_time_x_embedding_median_ms": 0.039058749999999996,
+        "fixedx_mip_relu_upper_bound": 1536,
+        "full_network_relu_count": 3056,
+        "function_parity_max_abs": 0.0,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 1.0,
+        "parameter_count_vs_base": 1.0,
+        "mip_relu_count_vs_base": 1.0
+      },
+      {
+        "size": 20,
+        "width_scale": 2.0,
+        "starts": 100,
+        "parameter_count": 33953,
+        "dims": {
+          "phi_x": [
+            96,
+            48
+          ],
+          "rho_x": [
+            128,
+            32
+          ],
+          "phi_xi": [
+            96,
+            48
+          ],
+          "rho_xi": [
+            128,
+            32
+          ],
+          "value": [
+            32
+          ]
+        },
+        "cached_query_median_ms": 0.7697675,
+        "cached_query_min_ms": 0.72435875,
+        "cached_query_max_ms": 0.77561625,
+        "one_time_x_embedding_median_ms": 0.04367,
+        "fixedx_mip_relu_upper_bound": 3072,
+        "full_network_relu_count": 6112,
+        "function_parity_max_abs": 2.384185791015625e-06,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 1.8087279861837238,
+        "parameter_count_vs_base": 3.7554474062603695,
+        "mip_relu_count_vs_base": 2.0
+      },
+      {
+        "size": 20,
+        "width_scale": 4.0,
+        "starts": 100,
+        "parameter_count": 131393,
+        "dims": {
+          "phi_x": [
+            192,
+            96
+          ],
+          "rho_x": [
+            256,
+            64
+          ],
+          "phi_xi": [
+            192,
+            96
+          ],
+          "rho_xi": [
+            256,
+            64
+          ],
+          "value": [
+            64
+          ]
+        },
+        "cached_query_median_ms": 1.876765,
+        "cached_query_min_ms": 1.8317712499999999,
+        "cached_query_max_ms": 1.955035,
+        "one_time_x_embedding_median_ms": 0.04758,
+        "fixedx_mip_relu_upper_bound": 6144,
+        "full_network_relu_count": 12224,
+        "function_parity_max_abs": 4.291534423828125e-06,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 4.409847621509217,
+        "parameter_count_vs_base": 14.533016259263356,
+        "mip_relu_count_vs_base": 4.0
+      }
+    ],
+    "50": [
+      {
+        "size": 50,
+        "width_scale": 1.0,
+        "starts": 100,
+        "parameter_count": 9041,
+        "dims": {
+          "phi_x": [
+            48,
+            24
+          ],
+          "rho_x": [
+            64,
+            16
+          ],
+          "phi_xi": [
+            48,
+            24
+          ],
+          "rho_xi": [
+            64,
+            16
+          ],
+          "value": [
+            16
+          ]
+        },
+        "cached_query_median_ms": 0.735665,
+        "cached_query_min_ms": 0.73253,
+        "cached_query_max_ms": 0.75081125,
+        "one_time_x_embedding_median_ms": 0.0406925,
+        "fixedx_mip_relu_upper_bound": 3696,
+        "full_network_relu_count": 7376,
+        "function_parity_max_abs": 0.0,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 1.0,
+        "parameter_count_vs_base": 1.0,
+        "mip_relu_count_vs_base": 1.0
+      },
+      {
+        "size": 50,
+        "width_scale": 2.0,
+        "starts": 100,
+        "parameter_count": 33953,
+        "dims": {
+          "phi_x": [
+            96,
+            48
+          ],
+          "rho_x": [
+            128,
+            32
+          ],
+          "phi_xi": [
+            96,
+            48
+          ],
+          "rho_xi": [
+            128,
+            32
+          ],
+          "value": [
+            32
+          ]
+        },
+        "cached_query_median_ms": 1.48487,
+        "cached_query_min_ms": 1.4605774999999999,
+        "cached_query_max_ms": 1.51918875,
+        "one_time_x_embedding_median_ms": 0.04498375,
+        "fixedx_mip_relu_upper_bound": 7392,
+        "full_network_relu_count": 14752,
+        "function_parity_max_abs": 6.198883056640625e-06,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 2.018405116459258,
+        "parameter_count_vs_base": 3.7554474062603695,
+        "mip_relu_count_vs_base": 2.0
+      },
+      {
+        "size": 50,
+        "width_scale": 4.0,
+        "starts": 100,
+        "parameter_count": 131393,
+        "dims": {
+          "phi_x": [
+            192,
+            96
+          ],
+          "rho_x": [
+            256,
+            64
+          ],
+          "phi_xi": [
+            192,
+            96
+          ],
+          "rho_xi": [
+            256,
+            64
+          ],
+          "value": [
+            64
+          ]
+        },
+        "cached_query_median_ms": 4.38312125,
+        "cached_query_min_ms": 4.32134375,
+        "cached_query_max_ms": 4.48260125,
+        "one_time_x_embedding_median_ms": 0.05858,
+        "fixedx_mip_relu_upper_bound": 14784,
+        "full_network_relu_count": 29504,
+        "function_parity_max_abs": 9.059906005859375e-06,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 5.958039664793079,
+        "parameter_count_vs_base": 14.533016259263356,
+        "mip_relu_count_vs_base": 4.0
+      }
+    ],
+    "80": [
+      {
+        "size": 80,
+        "width_scale": 1.0,
+        "starts": 100,
+        "parameter_count": 9041,
+        "dims": {
+          "phi_x": [
+            48,
+            24
+          ],
+          "rho_x": [
+            64,
+            16
+          ],
+          "phi_xi": [
+            48,
+            24
+          ],
+          "rho_xi": [
+            64,
+            16
+          ],
+          "value": [
+            16
+          ]
+        },
+        "cached_query_median_ms": 1.107675,
+        "cached_query_min_ms": 1.08552625,
+        "cached_query_max_ms": 1.1382075,
+        "one_time_x_embedding_median_ms": 0.04550125,
+        "fixedx_mip_relu_upper_bound": 5856,
+        "full_network_relu_count": 11696,
+        "function_parity_max_abs": 0.0,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 1.0,
+        "parameter_count_vs_base": 1.0,
+        "mip_relu_count_vs_base": 1.0
+      },
+      {
+        "size": 80,
+        "width_scale": 2.0,
+        "starts": 100,
+        "parameter_count": 33953,
+        "dims": {
+          "phi_x": [
+            96,
+            48
+          ],
+          "rho_x": [
+            128,
+            32
+          ],
+          "phi_xi": [
+            96,
+            48
+          ],
+          "rho_xi": [
+            128,
+            32
+          ],
+          "value": [
+            32
+          ]
+        },
+        "cached_query_median_ms": 2.323905,
+        "cached_query_min_ms": 2.3027437500000003,
+        "cached_query_max_ms": 2.38049125,
+        "one_time_x_embedding_median_ms": 0.04776875,
+        "fixedx_mip_relu_upper_bound": 11712,
+        "full_network_relu_count": 23392,
+        "function_parity_max_abs": 9.059906005859375e-06,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 2.098002572956869,
+        "parameter_count_vs_base": 3.7554474062603695,
+        "mip_relu_count_vs_base": 2.0
+      },
+      {
+        "size": 80,
+        "width_scale": 4.0,
+        "starts": 100,
+        "parameter_count": 131393,
+        "dims": {
+          "phi_x": [
+            192,
+            96
+          ],
+          "rho_x": [
+            256,
+            64
+          ],
+          "phi_xi": [
+            192,
+            96
+          ],
+          "rho_xi": [
+            256,
+            64
+          ],
+          "value": [
+            64
+          ]
+        },
+        "cached_query_median_ms": 7.227011249999999,
+        "cached_query_min_ms": 7.126295000000001,
+        "cached_query_max_ms": 7.6366862499999995,
+        "one_time_x_embedding_median_ms": 0.0685675,
+        "fixedx_mip_relu_upper_bound": 23424,
+        "full_network_relu_count": 46784,
+        "function_parity_max_abs": 1.52587890625e-05,
+        "relu_mip_interpretation": "Each variable-input ReLU needs an exact piecewise-linear representation; this is an activation count and upper bound on binary activation indicators, not a solver-time measurement.",
+        "query_time_vs_base": 6.524487101360958,
+        "parameter_count_vs_base": 14.533016259263356,
+        "mip_relu_count_vs_base": 4.0
+      }
+    ]
+  },
+  "scale_summary": {
+    "1.0": {
+      "query_time_vs_base_geomean": 1.0,
+      "parameter_count_vs_base_geomean": 1.0,
+      "mip_relu_count_vs_base_geomean": 1.0
+    },
+    "2.0": {
+      "query_time_vs_base_geomean": 1.971193255020178,
+      "parameter_count_vs_base_geomean": 3.75544740626037,
+      "mip_relu_count_vs_base_geomean": 2.0
+    },
+    "4.0": {
+      "query_time_vs_base_geomean": 5.555090219996166,
+      "parameter_count_vs_base_geomean": 14.53301625926335,
+      "mip_relu_count_vs_base_geomean": 4.0
+    }
+  }
+}

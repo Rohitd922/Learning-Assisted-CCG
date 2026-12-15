@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\rohit\\miniconda3\\envs\\gpu-env\\python.exe",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\cnas_repaired_20261205_v3\\julia_owned_entry.py",
+    "--spec",
+    "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\evaluations\\0b01299834ffd61ab7aaf8744898cc432dcad0c7383f36fd64a55bb80cc54208\\native_command.json"
+  ],
+  "cwd": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro",
+  "started_utc": "2026-12-14T01:39:04.407154Z",
+  "timeout_seconds": 180,
+  "bootstrap_sha256": "14945a87babf76f1cbd0c25ec25a9999cdbb66ac6e4f681b2887e4904f2dd7b5",
+  "ownership_source_sha256": "9bb353d08fa72c32fe690cfeb26b8d6f234375307d4b9bed964607cb934d940c",
+  "log_path": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiments\\reporting_incumbents_20261213\\evaluations\\0b01299834ffd61ab7aaf8744898cc432dcad0c7383f36fd64a55bb80cc54208\\process\\process.log",
+  "environment_persisted": false,
+  "observation_clock": "time.perf_counter_ns / Windows QueryPerformanceCounter",
+  "process_observer_started_ns": 223772842114000,
+  "heartbeat_persistence_errors": 0,
+  "application_gate_released": false,
+  "pid": 34352,
+  "creation_filetime": 134416859444124847,
+  "job_kill_on_close": true
+}
