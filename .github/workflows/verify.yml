@@ -51,11 +51,16 @@ jobs:
       - name: Check final computational comparisons
         run: python -B analysis/reproduce_claims.py --check
 
-      - name: Run 15 reproduction tests
-        run: python -B -m unittest reproduce.test_incumbents reproduce.test_reproduce -q
+      - name: Check capital-budgeting master evidence
+        run: python -B analysis/check_cb_master_evidence.py --check
 
-      - name: Run 14 public knapsack numerical-contract tests
-        run: python -B -m unittest reproduce.test_knapsack_contracts -q
+      - name: Check released training assets and historical optimizer provenance
+        run: |
+          python -B -m training.assets verify
+          python -B -m training.verify_capital_optimizer --check
 
-      - name: Run five fresh native-protocol tests
-        run: python -B -m unittest reproduce.test_native -q
+      - name: Run solver-free reproduction and evidence tests
+        run: python -B -m unittest discover -s reproduce -t . -q
+
+      - name: Run training-asset and provenance regression tests
+        run: python -B -m unittest discover -s training -t . -q

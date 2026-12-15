@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "tag": "paper_distribution_exact_total_objective_v002",
+  "generator": "paper-consistent independent synthetic instances",
+  "evaluation_seed_overlap": false,
+  "sizes": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "seed": 73001,
+  "instances_per_size": 100,
+  "total_synthetic_instances": 500,
+  "first_stage_samples_per_instance": 10,
+  "uncertainty_samples_per_first_stage": 50,
+  "uncertainty_set": {
+    "type": "box",
+    "dimension": 4,
+    "lower": -1.0,
+    "upper": 1.0
+  },
+  "prediction_target": "negative_total_revenue",
+  "scenario_sampling": "shared_pool_per_instance_with_box_corners",
+  "first_stage_sampling": "robustly_feasible",
+  "feasibility_target": "first_stage_uncertain_cost",
+  "exact_binary_recourse_required": true,
+  "created_utc": "2026-08-22T08:11:36.881407+00:00",
+  "status": "completed",
+  "files": [
+    {
+      "size": 10,
+      "file": "size_10.npz",
+      "sha256": "1e88a3cfaad9309665a4cfd51dd9980be9b94a59d70962fbb866f95212d06df9",
+      "synthetic_instance_count": 100,
+      "sample_count": 50000,
+      "feasible_objective_labels": 50000,
+      "infeasible_pairs": 0,
+      "status_counts": {
+        "optimal": 50000
+      }
+    },
+    {
+      "size": 20,
+      "file": "size_20.npz",
+      "sha256": "6eed4433dfe1d645d3b5bcf7600795403eb0f49998fc06975590a53030176377",
+      "synthetic_instance_count": 100,
+      "sample_count": 50000,
+      "feasible_objective_labels": 50000,
+      "infeasible_pairs": 0,
+      "status_counts": {
+        "optimal": 50000
+      }
+    },
+    {
+      "size": 30,
+      "file": "size_30.npz",
+      "sha256": "e2b1d59db7137ce929fc73ba2704f0b489da4fc9af16e9faf9cc9ca1ab6bc610",
+      "synthetic_instance_count": 100,
+      "sample_count": 50000,
+      "feasible_objective_labels": 50000,
+      "infeasible_pairs": 0,
+      "status_counts": {
+        "optimal": 50000
+      }
+    },
+    {
+      "size": 40,
+      "file": "size_40.npz",
+      "sha256": "ba823554689c309fc316e2d143e5a3e0d28cb9ab2e2511a00ccffcc37e9411b6",
+      "synthetic_instance_count": 100,
+      "sample_count": 50000,
+      "feasible_objective_labels": 50000,
+      "infeasible_pairs": 0,
+      "status_counts": {
+        "optimal": 50000
+      }
+    },
+    {
+      "size": 50,
+      "file": "size_50.npz",
+      "sha256": "838a5447ae5966c14c9023e153aa83c8a23573eae86c12c1ed2168a889975fe4",
+      "synthetic_instance_count": 100,
+      "sample_count": 50000,
+      "feasible_objective_labels": 50000,
+      "infeasible_pairs": 0,
+      "status_counts": {
+        "optimal": 50000
+      }
+    }
+  ],
+  "last_checkpoint_utc": "2026-08-22T09:24:05.517150+00:00",
+  "finished_utc": "2026-08-22T09:24:05.518148+00:00"
+}

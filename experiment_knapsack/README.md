@@ -27,4 +27,4 @@ Fresh native cases use `python -m reproduce.native prepare ks`, then `validate` 
 
 Native execution requires Windows, Julia 1.12.4 with the root Julia environment, the configured Python bridge, and licensed Gurobi 13.0.3. Fresh protocols bind the installed executables and current inputs/models/sources; package configuration and licensing must be checked separately. Use a new `runs/` destination for each case.
 
-Versioned helper paths remain where the numerical implementation imports them. They do not change the public method name, LG-CCG. Full retraining needs the external corpora and warm assets described in [Training](../training/README.md).
+Versioned helper paths remain where the numerical implementation imports them. They do not change the public method name, LG-CCG. [Training](../training/README.md) provides the original 500-instance/250,000-label corpus through a checksummed public release download, plus the included split inventories, scalers, warm model weights, and concrete inference/retraining commands. Historical optimizer/RNG resume states are not supplied; fresh training does not promise byte-identical checkpoints.

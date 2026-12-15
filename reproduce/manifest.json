@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "description": "Public reproduction code, inputs, models and numerical evidence for the published knapsack and capital-budgeting results.",
-  "client_date": "2026-12-11",
+  "description": "Public code, benchmark inputs, deployed and warm models, CB training data, training inventories, and numerical evidence; original KS training data is a checksummed public release asset.",
+  "client_date": "2026-12-15",
   "studies": [
     {
       "id": "knapsack_primary",
@@ -18481,8 +18481,8 @@
       "inclusion_reason": "2026-12-13 saved-incumbent reporting: exact decision/proof scope or deterministic derived output; frozen native eligibility retained"
     },
     "results/runtime_measurements.json": {
-      "sha256": "964586d7dd4ee204eea7b27bfa035ae1b06037b6929e92fade6a5cbaac893e52",
-      "bytes": 55543,
+      "sha256": "06a385899ae27a77d728e9c68bec2826ce6752f5ce518ecfc0661b319a7d26f1",
+      "bytes": 56411,
       "roles": [
         "evidence"
       ],
@@ -18500,6 +18500,1308 @@
       ],
       "studies": [],
       "included": true
+    },
+    ".gitattributes": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "44258d80a45fbd79b952af6cacefba49792fdcbeb1ef0ed30031352f95ac9132",
+      "bytes": 889
+    },
+    ".github/workflows/verify.yml": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "1d70b33cca9a98494902b3c656f2deb81f3aec3a4cef6f6aaf8479937247d46b",
+      "bytes": 1954
+    },
+    ".gitignore": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "1af81d5f8739a2dcee6e1243510d4891b150c71666e39a62eb94ededaaa92b1d",
+      "bytes": 813
+    },
+    "CITATION.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "976ae8b8606f8ac0aff35c7a699a55d5d22ef3d0fffd00cf5363f5d18261c03f",
+      "bytes": 686
+    },
+    "LICENSE": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "fc290411635ff0a415d98a3389b659dd750c13d3fdb943077f0154ed4e7449db",
+      "bytes": 1091
+    },
+    "README.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "71a8591da0bdc84dcac31de283b314501154059a19abdbdd5405d0ad1d7489c1",
+      "bytes": 6084
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "d786a2e0ee966330eb98a0133896b4008bf163e7b0f2c05763b87d0c7f3593f7",
+      "bytes": 1217
+    },
+    "analysis/check_cb_master_evidence.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "540b412f42cc5b7fc40017d5fbfcf9940e0b37782f1c75c6ebba050e254fe62f",
+      "bytes": 16471
+    },
+    "docs/CONTRIBUTING.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "bc23ec50cf65539e1f1773b78ea0aa1f952f70013bbcfc0df506338d16363a26",
+      "bytes": 2633
+    },
+    "docs/EXTERNAL_DEPENDENCIES.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "61edc51b566193578a4847560aaa5c6bb5938b6a5b8ae0d8acc8971d5b052aa8",
+      "bytes": 1793
+    },
+    "docs/REPOSITORY_TRACKING.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "292de2b958ae4f3d68e0e8ed88b639a36f5ab515118a5bea6a107cfc51651bf7",
+      "bytes": 2518
+    },
+    "docs/REPRODUCIBILITY.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "f38eb643533943a92968af2413f2c51ac89f10b49e6f6b5f5dee567627e37921",
+      "bytes": 7463
+    },
+    "examples/summarize_results.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "30a30af613dcb9b477287fd5d1d4a055bdc230f3d16ae8cab99e1fab6a5ea94b",
+      "bytes": 2936
+    },
+    "experiment_capital_budgeting/.gitignore": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "58386a522ca1ce011f63cd570774c25bc0fe5921b17d57992716d26cb5870a72",
+      "bytes": 251
+    },
+    "experiment_capital_budgeting/README.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "a124770c330e2bd07d665d5318d7f12ccc4bf9ebb0e5fdd4146ec5bfbea88348",
+      "bytes": 3125
+    },
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/acceptance.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "a90a6e3a61fe26c79fb2ee1019155c3a6b92ce8b6380b07eb0136918abe36513",
+      "bytes": 323
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/acceptance.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "3012d878e424bd477e5d170bd0bcb268ab15014ff89d19cb77834d0b63fb0e36",
+      "bytes": 222
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/architecture.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "2a1323ebc42897da89f4535af131a27c2cea1e16327b2a2a3f6ef82fbfd0a317",
+      "bytes": 243
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/best_model_state.pt": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "474fec57c8405632fd2fa32c38f5719d8775b0df9c4238e35c1924686ea84c58",
+      "bytes": 20765
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "b5005c68fa5d15439265e7da76f5c2e2991ae22e5378732af042709eae689836",
+      "bytes": 788
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/metrics.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "695fd07dd4f2b99f6fbbe641e02f6e2df4b88b3b16c4e448e4a3fe2e33b90a33",
+      "bytes": 1785
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/scalers.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "d3df0f6d397d7348c8d741077a940d2c3a292d213f6a5d029f902a9dcbea487a",
+      "bytes": 877
+    },
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/training_history.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "c42f24a09504ec303bf6e90ab807d91bfa5b717dfb031c04adde9b0de413b5dc",
+      "bytes": 115598
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/manifest.json": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "1363bc15d764799ccc3f93cce5096459946875cfd935105714eacd109fb76b6b",
+      "bytes": 2786
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/size_10.npz": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "1e88a3cfaad9309665a4cfd51dd9980be9b94a59d70962fbb866f95212d06df9",
+      "bytes": 1001990
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/size_20.npz": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "6eed4433dfe1d645d3b5bcf7600795403eb0f49998fc06975590a53030176377",
+      "bytes": 1254507
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/size_30.npz": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "e2b1d59db7137ce929fc73ba2704f0b489da4fc9af16e9faf9cc9ca1ab6bc610",
+      "bytes": 1374290
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/size_40.npz": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "ba823554689c309fc316e2d143e5a3e0d28cb9ab2e2511a00ccffcc37e9411b6",
+      "bytes": 1503985
+    },
+    "experiment_capital_budgeting/data/training/run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002/size_50.npz": {
+      "roles": [
+        "input"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "838a5447ae5966c14c9023e153aa83c8a23573eae86c12c1ed2168a889975fe4",
+      "bytes": 1636256
+    },
+    "experiment_knapsack/.gitignore": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "c55306172c84d9ef160e90d625d52ed57454f27936da18a2ca37607003b9f3c5",
+      "bytes": 159
+    },
+    "experiment_knapsack/README.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "9b5ac97bdb421d117281c631c32f211912f0d18523d76a4fd23490b84e0ebafd",
+      "bytes": 2773
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/run_summary.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "347af9ebd40c80c7992ed0fd08c7db4033202c0f37b63b993a2e794ef12974c7",
+      "bytes": 3521
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_20/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_20/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "6590fdb8f68102e573a1d84c7aff699be7d98a470b3cad36a969c697f7b168a3",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_20/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "b5de741e82074c60079f5ea279cf83c8abd9e030e5f24f3f2375c3c7f5ebfaf8",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_20/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_20/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_30/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_30/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "1efbe2587504ce7400e7c50c389b19fc546122f2fa6d3fb198f3055bcc47229b",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_30/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "2052131c44d2f124f9975863aebc33a14fa3132a8d00459b96eefb4eb6b19e2e",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_30/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_30/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_40/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_40/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "dd6aaba2083d5efdcb48b0b74af9fa3a81099f75f74747a4e227b9867b358f71",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_40/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "705217559d2eb949fb6d2db9bfed8c1f425fe384aaa0a9abf3b8b0571ed2e67f",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_40/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_40/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_50/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_50/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "2acd06054cf41d5724dd7fe19fe2203d7d560a91413776789251006046b536bb",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_50/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "b03f7946b38374e42a047ca705a969fd00344e8ecf140fc9d746d7c806d036dd",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_50/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_50/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_60/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_60/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "fb9342e776d85fe21a7780fbe509ffb13d3aa37803111a88aedbde26b4baa6dd",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_60/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "766bb9df1117d7a51b24d158ec7c7b5b00a91d7f8c8aca4b23ba544af2294075",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_60/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_60/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_70/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_70/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "ce87effd39c3617fc7607123c49975bc22a4c0aa756b84fa535f2c02b37830c8",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_70/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "0cc876e8d1dacea6e9f75230efbe4cf84622e869b8083d80fff11d72dc508119",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_70/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_70/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_80/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+      "bytes": 44021
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_80/config.json": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "8a6afbfebb9593c40d7509260ba38783e75cdb2f10bae469f443691be0052aef",
+      "bytes": 2825
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_80/output_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "08c613a88838ab110eed79b0d7959334cf24a2f181479e189dc1d74e389369ea",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_80/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_joint_shared_v9/knapsack_neur2ro_joint_shared_v9_20260830/wider48/size_80/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/best_model.pth": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "1c87f5edba20d8c7d5e057cb6cb2103644cdc6ddf7e89ec91b07f23845629af1",
+      "bytes": 43037
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_20.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "b5de741e82074c60079f5ea279cf83c8abd9e030e5f24f3f2375c3c7f5ebfaf8",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_30.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "2052131c44d2f124f9975863aebc33a14fa3132a8d00459b96eefb4eb6b19e2e",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_40.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "705217559d2eb949fb6d2db9bfed8c1f425fe384aaa0a9abf3b8b0571ed2e67f",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_50.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "b03f7946b38374e42a047ca705a969fd00344e8ecf140fc9d746d7c806d036dd",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_60.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "766bb9df1117d7a51b24d158ec7c7b5b00a91d7f8c8aca4b23ba544af2294075",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_70.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "0cc876e8d1dacea6e9f75230efbe4cf84622e869b8083d80fff11d72dc508119",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/output_scaler_size_80.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "08c613a88838ab110eed79b0d7959334cf24a2f181479e189dc1d74e389369ea",
+      "bytes": 367
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/x_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/artifacts/second_stage_deepset/deepset_v9_exact_id_shared_ranking/knapsack_v9_warmsplit_exact_id_shared_ranking_20260831/shared/scaleaware_rank/xi_set_scaler.pkl": {
+      "roles": [
+        "model"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5e9d35d666bfe41fb14449c1ff6de03b945b42d7a66071286a0557ddcf3ef35c",
+      "bytes": 427
+    },
+    "experiment_knapsack/src/instance_generator.jl": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "26b97f2fa8ba6289c225464f54f361bb0e5a9701cac28f8ce5784e8d41e19632",
+      "bytes": 24271
+    },
+    "experiment_knapsack/src/training_data_generator_neur2ro_joint_v9.jl": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "5826fee05e510464c826e855a939bd91d20f183bcd08ca0665ad1528422fb895",
+      "bytes": 11654
+    },
+    "experiments/.gitignore": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "76539c80aee9c842f254dc46a723201138fba6e131ee2bd62a8d6507470f0bf3",
+      "bytes": 106
+    },
+    "reproduce/README.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "2a21bce472ef36fd12f79b9ed103e45ee28a53523a459ba8388180e640a4a590",
+      "bytes": 2705
+    },
+    "reproduce/__init__.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "c430ed859fd89c68d863c553574f399dc40539c127c5d9afd01317c6707d933b",
+      "bytes": 87
+    },
+    "reproduce/__main__.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "16dca5a6d107de42529d106a2f7217295897f4ffea6e25e24f81fa8175823769",
+      "bytes": 4296
+    },
+    "reproduce/bundle.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "bc7805a3813f53d444722896b7c47d3b7fef19fbd900d06261910801729a28f3",
+      "bytes": 5246
+    },
+    "reproduce/catalog.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "6471f15ca1fbc2f5413d605b2818e76438db07235864f136c225f6af69821a3d",
+      "bytes": 2599
+    },
+    "reproduce/test_cb_runtime.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "84c8f406b02b20751052f69b73c73cbe315c46647479dd91d7bea53cc0e111dc",
+      "bytes": 3889
+    },
+    "reproduce/test_observation_identities.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "e073504637f6d1e048e801297ab43474a60418da358c2eadfb39592923e5fde0",
+      "bytes": 2101
+    },
+    "reproduce/test_reproduce.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "5327698fc754ca7c2055583493c2e8919b88373944211ceb024c8ee0a40e56c6",
+      "bytes": 5983
+    },
+    "reproduce/test_training_assets.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "3a6d62410ee64eedf15aaffa2d5c3f8f0d311fca355b4b926b975967566469c5",
+      "bytes": 2689
+    },
+    "reproduce/verify.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "13be3f5802efa1d7d2acedffb3b41041b0d0b7a44e8369ea2dabcb9cb27771d2",
+      "bytes": 2263
+    },
+    "requirements.txt": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "214082e96417420a9996c7a638abaf9d87b6430fd255307b6f1743a09235fc9d",
+      "bytes": 360
+    },
+    "results/capital_budgeting_250_export_20261214/README.md": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "3d91b3cb94a3a7202552debf9d248a0bdabba04c8e4c95421d9c5e4b9b369159",
+      "bytes": 996
+    },
+    "results/capital_budgeting_master_evidence/README.md": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "acba22b62f46d7d2c9923947f0c3ef58920781b4e8bc6070b66e5d98e3f6d290",
+      "bytes": 5658
+    },
+    "results/capital_budgeting_master_evidence/cases.csv": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "d8bf43ca1d61104b717f75c2b7188172c349a4348c2483a2b2926984d2572319",
+      "bytes": 98013
+    },
+    "results/capital_budgeting_master_evidence/master_solves.csv": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "c5871930340b901edfe5084426f660d524cf7ec12cbebfe37ac2b8ad36c92c23",
+      "bytes": 91789
+    },
+    "results/capital_budgeting_master_evidence/provenance.json": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "0c5a5656b12c8edd45738c056a31b0b03925cf4bc5819eca40149abbab4e19df",
+      "bytes": 5234
+    },
+    "results/incumbents_at_stop_20261213/README.md": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "414ef5a185d80eacfe48d705ae3c5d18f6e99d2927ef3d38a18ce5311a447b85",
+      "bytes": 987
+    },
+    "scripts/check_code_scope.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "a9dd24e3d20bce85310e54c7efb908a0f67c79c9119c34204cb11d76a2c41ea1",
+      "bytes": 1871
+    },
+    "scripts/check_links.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "29947ad226fcc9f07cf47b22e043b0f2a5fc844f76034bbbb50f18de64cf1f1f",
+      "bytes": 5449
+    },
+    "scripts/check_repo_readiness.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "55de5f4cd6252ef2f40f1f0e997f0add1bbe138ff21f36ab2f7bd235ab1ec9bd",
+      "bytes": 10970
+    },
+    "scripts/update_tracking.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "f8ee979e6ecf01171fa27e8f476da909499912ce76d1e409deb0ec598c6a3e22",
+      "bytes": 2736
+    },
+    "training/README.md": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "59ca5b9f50f0e17cbfed0b83b73b7eaa3dc4b87618dd2dcd6be7a77ddba2a539",
+      "bytes": 12819
+    },
+    "training/__init__.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "67a9ed2d6409aac789f03399b8a24623ab48c67f7debd7d77979214fb56afcf4",
+      "bytes": 84
+    },
+    "training/assets.json": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "169317a847e333a9010470e654b9c4664202d9eed4f4fd50997b0118b6622bd1",
+      "bytes": 168052
+    },
+    "training/assets.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "ee778ccae9bb4475faea4f6495d363607ac3fd8cc7bf248adfe53a580548ffed",
+      "bytes": 7617
+    },
+    "training/evidence/README.md": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "1cfccc1c8c5f605893c0a65268062f35f549f24a749853710230747c133220de",
+      "bytes": 2921
+    },
+    "training/evidence/capital_optimizer.json": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "884742c0b3a0198850f4adb955d38da091afeb6a4aba410813fcfbabab1b4004",
+      "bytes": 7940
+    },
+    "training/evidence/capital_pretraining_output.txt": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "44e5abe81b8c408f32de1f9620b3a3faa58bd9585087f1670301ebc65b391d43",
+      "bytes": 168
+    },
+    "training/evidence/capital_split_membership.csv": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "384b8b25209647945289304ca73280da10a624a96cf917aa824b16af33573141",
+      "bytes": 15120
+    },
+    "training/evidence/knapsack_split_membership.csv": {
+      "roles": [
+        "evidence"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "2153db2f8a9687de377c193f501d4c3469e80982c05dee5bb88dfbe528bd939f",
+      "bytes": 85986
+    },
+    "training/inference.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "51a23d8d3d7a473c0ae611276394542e5146ed9c911736f522513e3ee0f29bfa",
+      "bytes": 2857
+    },
+    "training/protocols/knapsack_ranking.json": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary"
+      ],
+      "included": true,
+      "sha256": "9b45b94bbdba1a2abfe2b147701b11b4dcb42f472791c9b8ad6c44864a73d525",
+      "bytes": 728
+    },
+    "training/test_capital_optimizer.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "b92a57d77641f31d6a7a26ee92ff91ef372147fbb4b914da0feaaf1ce8c58a4b",
+      "bytes": 1387
+    },
+    "training/verify_capital_optimizer.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "3b03388f682edd2f3f4858797fbbe1ba6be6a22fa5e6f3671917233e85250054",
+      "bytes": 6336
+    },
+    "training/verify_data.py": {
+      "roles": [
+        "support_source"
+      ],
+      "studies": [
+        "knapsack_primary",
+        "capital_primary"
+      ],
+      "included": true,
+      "sha256": "175c92dc39f8124f90471d76919f7105186ba1253b21d9bbf0e74c1e38e77f4d",
+      "bytes": 4244
     }
   },
   "reporting_revision": {

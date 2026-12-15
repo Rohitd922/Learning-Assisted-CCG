@@ -1,0 +1,9 @@
+{
+  "accepted": true,
+  "source_manifest_sha256": "1363bc15d764799ccc3f93cce5096459946875cfd935105714eacd109fb76b6b",
+  "selected_epoch": 17,
+  "validation_mse_cap_passed": true,
+  "ranking_selection_not_worse_than_warm": true,
+  "ranking_improved_on_validation": true,
+  "test_was_not_used_for_selection": true
+}

@@ -1,0 +1,110 @@
+{
+  "attempt_inventory": {
+    "additional_attempt_directories_in_selected_cohorts": 0,
+    "cases_with_prior_operational_attempts": 0,
+    "selected_attempt_directories": 250
+  },
+  "case_field_provenance": {
+    "algorithm_seconds": "canonical.total_online_seconds, terminal_manifest.records[*].all_attempt_paid_seconds, and completion.online_through_native_write_seconds agree exactly.",
+    "decision_id": "SHA-256 of bytes(result.primary_decision.x), matched to the public comparison CSV.",
+    "final_active_last_solve_index": "Last 1-based optimize-log index whose exact active scenario identities equal the final active identities.",
+    "source_digests": "Original terminal manifest bindings for each native, canonical, and completion record."
+  },
+  "counting": "One master solve per original_optimize_log entry, including each accuracy refinement. Only the terminal manifest-selected native records are counted. No posthoc recourse evaluations, selector calls, unrelated pilots, calibration cases, or other benchmark cohorts are included.",
+  "dimension_provenance": {
+    "logged_variables": "original_optimize_log[*].variables is int(model.NumVars) after model construction/update and before optimize, before presolve.",
+    "logged_variables_after": "original_optimize_log[*].explicit_variables_after is int(model.NumVars) after optimize.",
+    "reconstructed_variables": "n + 1 + n * len(active) computed from each saved active list. Distinct from logged solver counts.",
+    "recorded_expected_variables_before": "original_optimize_log[*].explicit_variables_before is the implementation-computed expected size; it is not an independent solver measurement."
+  },
+  "extraction": "Strict field projection of the SHA-bound saved records; no optimization, model inference, retraining, rounding, imputation, or timing replacement.",
+  "new_training_or_optimization_executions": 0,
+  "original_bindings_checked": [
+    "terminal manifest",
+    "canonical records",
+    "native records",
+    "completion records",
+    "benchmark inputs"
+  ],
+  "original_cohort_case_counts": {
+    "continuation": 226,
+    "preserved_primary": 24
+  },
+  "original_native_record_bytes_read": 2024974256,
+  "original_native_record_count": 250,
+  "original_terminal_manifest_sha256": "28db9100de202b0af75655c2b479d1341f05a2737a505be7ff5e5d012cf084f3",
+  "pool_active_distinction": "Final P is result.final_pool_ids; final A is result.final_active_ids; peak active is the maximum length of original_optimize_log[*].active. The final pool need not be installed in a master.",
+  "public_files_sha256": {
+    "experiment_capital_budgeting/src/capital_budgeting/runtime_solver_20261205_v5.py": "a6b96b86ab8cf9e5c8489ff3f89d02f4968792b01e295687f6d2ec9aeb80398b",
+    "results/capital_budgeting_250_export_20261214/capital_budgeting_250_comparisons.csv": "5861947fb35312448896baf2f2c8ddda826b5a12ec94adb9ea90ea2b6196f822",
+    "results/capital_budgeting_master_evidence/cases.csv": "d8bf43ca1d61104b717f75c2b7188172c349a4348c2483a2b2926984d2572319",
+    "results/capital_budgeting_master_evidence/master_solves.csv": "c5871930340b901edfe5084426f660d524cf7ec12cbebfe37ac2b8ad36c92c23"
+  },
+  "raw_archive_access": "Full native records and the original terminal manifest are not distributed. Public checks verify the compact released extracts and their aggregates. An independent original-record extraction additionally requires those original archives.",
+  "reviewed_commit": "f2847494e5cf18fe533eb1c8159ff7d6465d2fba",
+  "schema_version": 1,
+  "verified_summary": {
+    "accuracy_refinement_solves": 18,
+    "cases_per_size": {
+      "10": 50,
+      "20": 50,
+      "30": 50,
+      "40": 50,
+      "50": 50
+    },
+    "decision_comparisons_unchanged": 250,
+    "duplicate_cases": [],
+    "final_active_scenarios_maximum": 10,
+    "final_active_scenarios_mean": 5.472,
+    "final_pool_maximum_cases": [
+      {
+        "final_active_last_solve_index": 7,
+        "final_active_model_version": 7,
+        "final_active_scenarios": 9,
+        "final_pool_scenarios": 11,
+        "instance_id": "n10_seed38"
+      }
+    ],
+    "final_pool_scenarios_maximum": 11,
+    "final_pool_scenarios_mean": 5.484,
+    "initial_accuracy_solves": 834,
+    "master_solves_total": 852,
+    "maximum_active_scenarios": 10,
+    "maximum_active_solves": [
+      {
+        "active_scenarios": 10,
+        "instance_id": "n10_seed4",
+        "logged_variables": 111,
+        "model_version": 8,
+        "solve_index": 8
+      },
+      {
+        "active_scenarios": 10,
+        "instance_id": "n10_seed42",
+        "logged_variables": 111,
+        "model_version": 6,
+        "solve_index": 6
+      }
+    ],
+    "maximum_logged_master_variables": 401,
+    "maximum_variable_solves": [
+      {
+        "active_scenarios": 7,
+        "instance_id": "n50_seed26",
+        "logged_variables": 401,
+        "model_version": 4,
+        "solve_index": 4
+      }
+    ],
+    "missing_cases": [],
+    "observed_dimension_mismatches": 0,
+    "observed_dimensions_checked": 852,
+    "selected_attempts": 250,
+    "selected_cases_with_prior_operational_attempts": 0,
+    "solver_status_counts": {
+      "2": 852
+    },
+    "terminal_cases": 250,
+    "time_comparisons_unchanged": 250
+  }
+}

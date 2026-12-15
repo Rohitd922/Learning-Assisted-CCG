@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-08-22T10:12:53.651160+00:00",
+  "data_run": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_capital_budgeting\\data\\training\\run_2026-08-22_03-11-36_tag_paper_distribution_exact_total_objective_v002",
+  "source_manifest_sha256": "1363bc15d764799ccc3f93cce5096459946875cfd935105714eacd109fb76b6b",
+  "prediction_target": "negative_total_revenue",
+  "exact_feasibility_oracle": true,
+  "milp_safe_modules": [
+    "Linear",
+    "ReLU"
+  ],
+  "aggregation": "sum",
+  "device": "cuda",
+  "epochs": 500,
+  "batch_size": 1024,
+  "learning_rate": 0.001,
+  "patience": 50,
+  "restarts": 3,
+  "seed": 74001,
+  "split_counts": {
+    "train": 200000,
+    "validation": 25000,
+    "test": 25000
+  }
+}

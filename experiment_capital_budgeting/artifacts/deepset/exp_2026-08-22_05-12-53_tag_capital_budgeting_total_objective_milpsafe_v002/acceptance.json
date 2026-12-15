@@ -1,0 +1,9 @@
+{
+  "accepted": true,
+  "test_scaled_mse": 0.0005478075379133225,
+  "test_top5_exact_worst_hit_rate": 0.9479392624728851,
+  "thresholds": {
+    "max_test_scaled_mse": 0.01,
+    "min_test_top5_hit_rate": 0.6
+  }
+}

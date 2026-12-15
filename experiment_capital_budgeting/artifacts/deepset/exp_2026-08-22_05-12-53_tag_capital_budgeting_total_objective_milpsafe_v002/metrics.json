@@ -1,0 +1,46 @@
+{
+  "train": {
+    "count": 200000,
+    "original_mse": 0.10049514472484589,
+    "original_mae": 0.2093343287706375,
+    "original_rmse": 0.31700968742370605,
+    "adversarial_ranking": {
+      "decision_groups": 3752,
+      "top1_exact_worst_hit_rate": 0.8304904051172708,
+      "top5_exact_worst_hit_rate": 0.9400319829424307,
+      "mean_exact_loss_regret_at_predicted_worst": 0.02946655258441022,
+      "p95_exact_loss_regret_at_predicted_worst": 0.21094222068786597,
+      "max_exact_loss_regret_at_predicted_worst": 1.4616279602050781
+    }
+  },
+  "validation": {
+    "count": 25000,
+    "original_mse": 0.10035210102796555,
+    "original_mae": 0.2078712433576584,
+    "original_rmse": 0.31678399443626404,
+    "adversarial_ranking": {
+      "decision_groups": 460,
+      "top1_exact_worst_hit_rate": 0.8304347826086956,
+      "top5_exact_worst_hit_rate": 0.95,
+      "mean_exact_loss_regret_at_predicted_worst": 0.028738989000735075,
+      "p95_exact_loss_regret_at_predicted_worst": 0.17191495895385717,
+      "max_exact_loss_regret_at_predicted_worst": 1.3250679969787598
+    }
+  },
+  "test": {
+    "count": 25000,
+    "original_mse": 0.10084281861782074,
+    "original_mae": 0.21005289256572723,
+    "original_rmse": 0.31755757331848145,
+    "adversarial_ranking": {
+      "decision_groups": 461,
+      "top1_exact_worst_hit_rate": 0.8308026030368764,
+      "top5_exact_worst_hit_rate": 0.9479392624728851,
+      "mean_exact_loss_regret_at_predicted_worst": 0.03556934975233099,
+      "p95_exact_loss_regret_at_predicted_worst": 0.30072879791259766,
+      "max_exact_loss_regret_at_predicted_worst": 1.031825065612793
+    }
+  },
+  "best_validation_scaled_mse": 0.0005123096331954003,
+  "test_scaled_mse": 0.0005478075379133225
+}

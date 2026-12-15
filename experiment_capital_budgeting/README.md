@@ -33,6 +33,6 @@ python -m reproduce.native validate --protocol runs/cb_seed1/protocol.json
 
 Preparation and validation do not start optimization. On the documented Windows environment, `python -m reproduce.native run --protocol runs/cb_seed1/protocol.json` explicitly starts a fresh run. Original observations are preserved. Internal campaign planning and historical operator-authority records are not distributed.
 
-V1/V5/V21/V22 source dependencies remain because current package imports, original builders, or hash checks use them. Benchmark inputs and frozen model assets are included; installed runtimes and training corpora are external.
+V1/V5/V21/V22 source dependencies remain because current package imports, original builders, or hash checks use them. Benchmark inputs, pretrained and warm model weights, scalers, the original 500-instance/250,000-label training corpus, and its split inventory are included. [Training](../training/README.md) gives inference and fresh retraining commands and explains the unresolved historical MSE optimizer. Installed runtimes, licenses, and optimizer/RNG resume states are not supplied.
 
 See [Reproducibility](../docs/REPRODUCIBILITY.md) for setup, solver-free tests, and execution requirements.

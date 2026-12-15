@@ -1,0 +1,127 @@
+{
+  "schema": "capital_optimizer_provenance_v1",
+  "verified_on": "2026-12-15",
+  "analysis_only": true,
+  "source_sha256": {
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/acceptance.json": "3012d878e424bd477e5d170bd0bcb268ab15014ff89d19cb77834d0b63fb0e36",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/architecture.json": "2a1323ebc42897da89f4535af131a27c2cea1e16327b2a2a3f6ef82fbfd0a317",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/best_model_state.pt": "474fec57c8405632fd2fa32c38f5719d8775b0df9c4238e35c1924686ea84c58",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/config.json": "b5005c68fa5d15439265e7da76f5c2e2991ae22e5378732af042709eae689836",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/metrics.json": "695fd07dd4f2b99f6fbbe641e02f6e2df4b88b3b16c4e448e4a3fe2e33b90a33",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/scalers.json": "d3df0f6d397d7348c8d741077a940d2c3a292d213f6a5d029f902a9dcbea487a",
+    "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002/training_history.json": "c42f24a09504ec303bf6e90ab807d91bfa5b717dfb031c04adde9b0de413b5dc",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/acceptance.json": "a90a6e3a61fe26c79fb2ee1019155c3a6b92ce8b6380b07eb0136918abe36513",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/architecture.json": "2a1323ebc42897da89f4535af131a27c2cea1e16327b2a2a3f6ef82fbfd0a317",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/best_model_state.pt": "a39b8e9d0762d61b22f9bd19ee4ca3ff906407180146efb8a0389b8d3886a7e7",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/config.json": "42acb4831853465edbd50cabc7d47338b01611974c15177cb3e242b5dcaaa5ea",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/metrics.json": "b61c58a7d65c679cff8233e55f57c8d3734f03fc2febf716e3bdbd4b0ebf9729",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/scalers.json": "d3df0f6d397d7348c8d741077a940d2c3a292d213f6a5d029f902a9dcbea487a",
+    "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918/training_history.json": "7331b53200711cbf5e28a23d9f8bbda56e7d81c4bed58e6a7463631f709fe578",
+    "experiment_capital_budgeting/scripts/03_train_deepset.py": "fc286f5d60eae51ffc3e80e18a334520be4c6838f0b1ef0e08155d8791dd9660",
+    "experiment_capital_budgeting/scripts/03c_train_v18_scaleaware_ranking.py": "07b567b9061dc1ebd316c472db353f94fb5875d06b0568fcf6cc6a446ba3d1fd"
+  },
+  "dataset_manifest_sha256": "1363bc15d764799ccc3f93cce5096459946875cfd935105714eacd109fb76b6b",
+  "mse_pretraining": {
+    "artifact_dir": "experiment_capital_budgeting/artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002",
+    "historical_optimizer_class": null,
+    "historical_weight_decay": null,
+    "historical_decoupled_weight_decay": null,
+    "historical_source_sha256": null,
+    "historical_status": "unresolved: no source revision bound to the August 22 launch and no serialized optimizer state recovered",
+    "recorded_configuration": {
+      "epochs": 500,
+      "batch_size": 1024,
+      "learning_rate": 0.001,
+      "patience": 50,
+      "restarts": 3,
+      "seed": 74001
+    },
+    "configuration_is_not_a_complete_launch_record": true,
+    "current_released_implementation": {
+      "optimizer_class": "torch.optim.Adam",
+      "weight_decay_default": 0.0,
+      "decoupled_weight_decay_default": false
+    },
+    "selected_restart_zero_based": 2,
+    "selected_epoch_within_restart": 317,
+    "best_validation_scaled_mse": 0.0005123096331954003,
+    "training_history_epochs_by_restart": [
+      314,
+      500,
+      367
+    ],
+    "original_pipeline_log_sha256": "5ebd2908644e4f3cec079e1cf702a0e98223a15625730c47069252ac73f14db0",
+    "public_log_excerpt": "training/evidence/capital_pretraining_output.txt",
+    "optimizer_state_saved": false
+  },
+  "ranking_fine_tuning": {
+    "artifact_dir": "experiment_capital_budgeting/artifacts/deepset/capital_v18_scaleaware_rank_20260918",
+    "historical_optimizer_class": "torch.optim.Adam",
+    "historical_weight_decay": 0.0,
+    "historical_decoupled_weight_decay": false,
+    "historical_status": "verified from recovered source creation, matching launch and successful training output; constructor defaults supply weight-decay semantics",
+    "historical_source_sha256": "07b567b9061dc1ebd316c472db353f94fb5875d06b0568fcf6cc6a446ba3d1fd",
+    "source_creation_utc": "2026-09-18T17:26:57.838Z",
+    "launch_recorded_utc": "2026-09-18T17:28:47.880Z",
+    "completion_output_recorded_utc": "2026-09-18T17:32:07.945Z",
+    "launch_arguments": [
+      "--warm-artifact-dir",
+      "artifacts/deepset/exp_2026-08-22_05-12-53_tag_capital_budgeting_total_objective_milpsafe_v002",
+      "--output-dir",
+      "artifacts/deepset/capital_v18_scaleaware_rank_20260918",
+      "--epochs",
+      "22",
+      "--group-batch-size",
+      "32",
+      "--learning-rate",
+      "0.0007",
+      "--seed",
+      "74001"
+    ],
+    "working_directory": "experiment_capital_budgeting",
+    "seed": 74001,
+    "learning_rate": 0.0007,
+    "epochs": 22,
+    "group_batch_size": 32,
+    "selected_epoch": 17,
+    "warm_model_sha256": "474fec57c8405632fd2fa32c38f5719d8775b0df9c4238e35c1924686ea84c58",
+    "optimizer_constructor_keywords": [
+      "lr"
+    ],
+    "weight_decay_basis": "Adam constructor default; no weight_decay, parameter-group override, optimizer state loading or decoupled_weight_decay argument in recovered historical source",
+    "optimizer_state_saved": false,
+    "historical_torch_build": null,
+    "restricted_execution_journal": {
+      "sha256": "4346c04bd1157bae6d465b0a66652ad158f41ef2a94fefe2a9b06eab8ee79876",
+      "source_creation_record": 74937,
+      "launch_record": 74981,
+      "completion_record": 75022,
+      "release": "digest and factual extraction only; source creation payload hashes identically to the released script"
+    },
+    "recorded_completion": {
+      "exit_code": 0,
+      "accepted": true,
+      "selected_epoch": 17
+    },
+    "recorded_epoch_17_stdout": {
+      "normalized_regret_rounded": 0.011349,
+      "recall_at_5_rounded": 0.95,
+      "maximum_mse_ratio_rounded": 1.045744,
+      "eligible": true
+    }
+  },
+  "checkpoint_inspection": {
+    "method": "torch.load(map_location=cpu, weights_only=True), inspection only",
+    "warm_and_selected_checkpoint_root": "model parameter dictionaries",
+    "tensor_key_count_each": 22,
+    "optimizer_metadata_present": false,
+    "optimizer_resume_state_available": false
+  },
+  "default_reference": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.Adam.html",
+  "limits": [
+    "The historical PyTorch build was not recovered; defaults are constructor semantics, not recovered optimizer state.",
+    "The private execution journal is not distributed; the public checker verifies its extracted source hash, run configuration, model lineage and saved selection history.",
+    "Warm pretraining optimizer settings remain unknown even though the current released source uses Adam defaults.",
+    "No models were retrained and no benchmark measurements were changed."
+  ]
+}

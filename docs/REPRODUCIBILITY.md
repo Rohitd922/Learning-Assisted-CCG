@@ -11,14 +11,19 @@ python -m reproduce list
 python -m reproduce verify --assets
 python -m reproduce report-incumbents --check
 python analysis/reproduce_claims.py --check
+python analysis/check_cb_master_evidence.py --check
 python examples/summarize_results.py
-python -m unittest reproduce.test_reproduce reproduce.test_incumbents reproduce.test_knapsack_contracts reproduce.test_native -q
+python -m unittest discover -s reproduce -t . -q
+python -m training.assets verify
+python -m training.verify_capital_optimizer --check
+python -m unittest discover -s training -t . -q
 ```
 
-The 34 tests comprise 15 reporting/export tests, 14 public KS numerical-contract tests, and five native-protocol tests. They use synthetic adapter responses or temporary file fixtures and launch no numerical work. KS checks cover budget B, accuracy, handoff, original-model audit requirements, master-call caps, and the shared deadline. Protocol tests reject changed sources, inputs, models, settings, runtimes, and unsafe or reused output locations.
+The tests cover reporting/export, public KS numerical contracts, fresh native protocols, released evidence, and the unchanged benchmark observations. They launch no training, inference, or optimization. KS checks cover budget B, accuracy, handoff, original-model audit requirements, master-call caps, and the shared deadline. Protocol tests reject changed sources, inputs, models, settings, runtimes, and unsafe or reused output locations.
 
 - [KS 504-case CSV](../results/incumbents_at_stop_20261213/all504_incumbents.csv): use `reported_*` fields for complete incumbent/objective/time reporting. Original acceptance flags, stopping statuses, and algorithm times are preserved.
 - [CB 250-case CSV](../results/capital_budgeting_250_export_20261214/capital_budgeting_250_comparisons.csv): all three methods on every project-count/seed pair. Its [column definitions](../results/capital_budgeting_250_export_20261214/README.md) explain intervals and timing.
+- [CB master evidence](../results/capital_budgeting_master_evidence/README.md): 250 case records and 852 logged master solves, with final pool and active sets, accuracy-refinement calls, logged dimensions, and separately reconstructed dimensions.
 
 KS objectives are full-domain numerical intervals for saved feasible decisions; added fixed-decision evaluation cost is separate from algorithm time. CB objectives use a common finite scenario union, adaptive recourse, and original fractional budgets. They are not full-box optimality certificates. Reference runtimes retain their original environments and measurement boundaries.
 
@@ -75,7 +80,9 @@ python analysis/figures/generate.py
 
 The generator reads committed numerical data and writes to a fresh ignored `outputs/figures/` directory. Use `--output-dir` with another new destination for a repeat. Plotting launches no optimization.
 
-Pretrained inference models are included. Exact retraining additionally requires the external corpora, split records, warm checkpoints, and generation setup described in [Training](../training/README.md). Complete raw execution archives and installed licensed runtimes are not distributed. Artifact checks do not recreate these external assets or promise every historical runtime on a new machine.
+Pretrained inference models, original warm-start model weights, scalers, and split inventories are included. The original CB training corpus is included; the original KS training corpus is a lossless, checksummed [public release download](https://github.com/Rohitd922/Learning-Assisted-CCG/releases/download/training-data-v1/knapsack_v9_training_data.zip). [Training](../training/README.md) gives the download/extraction, inference, and retraining commands. These corpora each contain 500 generated training instances and 250,000 recourse labels; they are separate from the 504 KS and 250 CB benchmark cases.
+
+Original corpus bytes can be restored from the released files. Fresh label generation and retraining are numerical work and do not guarantee byte-identical historical labels or checkpoints. Optimizer/RNG resume states and complete raw execution archives are not distributed; the historical CB MSE optimizer remains unresolved. Installed numerical runtimes and solver licenses require separate setup. Saved-result checks do not promise the historical host's runtime on another machine.
 
 ```sh
 python -m reproduce export --output dist/code_companion

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "purpose": "Fresh public training contract for the preserved warm-split exact-ID ranking implementation.",
+  "historical_protocol_replay": false,
+  "training_corpus_manifest": "training/assets.json",
+  "membership": "training/evidence/knapsack_split_membership.csv",
+  "initial_checkpoint_sha256": "8bdc0027dd8ef5766868d56a4dc30aff61c3e798aefa86df1283987867925655",
+  "data_instances": 500,
+  "labeled_rows": 250000,
+  "split_seed": 20260830,
+  "train_instances": 399,
+  "validation_instances": 101,
+  "note": "The historical trainer records the bytes of this document in a new run contract. It does not require private experiment planning documents. Training requires an explicit separate launch."
+}

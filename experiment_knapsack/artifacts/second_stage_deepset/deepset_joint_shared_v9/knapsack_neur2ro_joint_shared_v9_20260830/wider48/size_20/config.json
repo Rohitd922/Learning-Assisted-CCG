@@ -1,0 +1,101 @@
+{
+    "schema_version": 2,
+    "seed": 20260830,
+    "strict_determinism": true,
+    "data_root": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_knapsack\\data\\training_neur2ro_joint_v9_20260830",
+    "categories": null,
+    "instance_sizes": [
+        20
+    ],
+    "instance_size": 20,
+    "split_ratio": {
+        "train": 80,
+        "val": 20
+    },
+    "split_strategy": "group",
+    "target_column": "second_stage_obj",
+    "aggregation": "sum",
+    "nn_params": {
+        "phi_x_dims": [
+            48,
+            24
+        ],
+        "rho_x_dims": [
+            64,
+            16
+        ],
+        "phi_xi_dims": [
+            48,
+            24
+        ],
+        "rho_xi_dims": [
+            64,
+            16
+        ],
+        "value_dims": [
+            16
+        ],
+        "x_in_dim": 8,
+        "xi_in_dim": 8,
+        "max_items": 20
+    },
+    "selected_architecture": {
+        "name": "wider48",
+        "requires_new_milp_hardcode": false
+    },
+    "training_params": {
+        "epochs": 180,
+        "batch_size": 512,
+        "learning_rate": 0.0007,
+        "optimizer": "adamw",
+        "weight_decay": 1e-05,
+        "grad_clip_norm": 1.0,
+        "loss": "mse"
+    },
+    "lr_reduce_factor": 0.5,
+    "patience": 6,
+    "min_lr": 1e-07,
+    "early_stop_lr_threshold": 1e-07,
+    "early_stop_monitor": "val",
+    "early_stop_patience_epochs": 18,
+    "early_stop_min_delta": 1e-08,
+    "device": "cuda",
+    "export_onnx": true,
+    "onnx_exporter": "legacy",
+    "onnx_opset_version": 18,
+    "onnx_dynamic_shapes": true,
+    "onnx_verify": false,
+    "onnx_verify_runtime": false,
+    "onnx_export_device": "cpu",
+    "experiment_group": "deepset_joint_shared_v9",
+    "run_tag": "knapsack_neur2ro_joint_shared_v9_20260830",
+    "joint_shared_training": {
+        "enabled": true,
+        "sizes": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+        ],
+        "train_instances_are_disjoint_from_validation": true,
+        "feature_scaler": "one common x-fitted minmax scaler for x and xi",
+        "uncertainty_scaler_bounds": [
+            0.0,
+            1.0
+        ],
+        "label_scaler": "per-size train-only minmax, matching Neur2RO",
+        "gamma_feature_retained": true,
+        "train_samples_all_sizes": 199500,
+        "validation_samples_all_sizes": 50500
+    },
+    "materialized_max_items_correction": {
+        "corrected_utc": "2026-08-31T02:45:39.867377+00:00",
+        "reason": "shared model has dynamic set length; size artifact metadata must equal its solver size",
+        "old_value": 80,
+        "new_value": 20,
+        "model_weights_changed": false
+    }
+}

@@ -59,7 +59,7 @@ def main(argv: list[str] | None = None) -> int:
             print("Asset contents were not hash-verified; use verify --assets before reproducing results.")
         if not args.full_evidence:
             print("Large audit traces were not hash-verified; use --full-evidence for the complete registered evidence set.")
-        print("Installed Python/Julia/Gurobi environments and unregistered training corpora are outside this verification.")
+        print("Installed runtimes/licenses and the separate KS training download require additional setup; see training/README.md.")
         return 0 if result.ok else 1
     except (OSError, ValueError, KeyError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

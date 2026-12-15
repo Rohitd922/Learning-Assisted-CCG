@@ -1,0 +1,113 @@
+{
+  "schema_version": 2,
+  "created_utc": "2026-08-31T02:45:38.390319+00:00",
+  "status": "completed",
+  "architecture": "wider48",
+  "runtime_sec": 698.4241539000068,
+  "epochs_completed": 94,
+  "train_samples": 199500,
+  "validation_samples": 50500,
+  "train_by_size": {
+    "20": {
+      "scaled_mse": 2.7862389557181843e-05,
+      "scaled_mae": 0.004040785233179728,
+      "original_mse": 6881.116936507937,
+      "original_mae": 63.50180521453373,
+      "samples": 31500
+    },
+    "30": {
+      "scaled_mse": 2.96656105727438e-05,
+      "scaled_mae": 0.00423945669204958,
+      "original_mse": 14264.00156451613,
+      "original_mae": 92.96174143145161,
+      "samples": 31000
+    },
+    "40": {
+      "scaled_mse": 2.6320686763418573e-05,
+      "scaled_mae": 0.004020725263016564,
+      "original_mse": 23162.20557142857,
+      "original_mae": 119.27399860491072,
+      "samples": 28000
+    },
+    "50": {
+      "scaled_mse": 2.669610855199637e-05,
+      "scaled_mae": 0.004008463713430589,
+      "original_mse": 32353.81577419355,
+      "original_mae": 139.5457820060484,
+      "samples": 31000
+    },
+    "60": {
+      "scaled_mse": 2.9462424089962787e-05,
+      "scaled_mae": 0.0041720153418454255,
+      "original_mse": 52760.47738181818,
+      "original_mae": 176.54931193181818,
+      "samples": 27500
+    },
+    "70": {
+      "scaled_mse": 2.697429384047888e-05,
+      "scaled_mae": 0.003982964447566441,
+      "original_mse": 67518.67159183674,
+      "original_mae": 199.2706530612245,
+      "samples": 24500
+    },
+    "80": {
+      "scaled_mse": 3.0708146174080095e-05,
+      "scaled_mae": 0.004122944185366998,
+      "original_mse": 92150.26646153846,
+      "original_mae": 225.8546141826923,
+      "samples": 26000
+    }
+  },
+  "validation_by_size": {
+    "20": {
+      "scaled_mse": 0.0002529048100113869,
+      "scaled_mae": 0.012656226933002472,
+      "original_mse": 62459.378,
+      "original_mae": 198.89529736328126,
+      "samples": 8000
+    },
+    "30": {
+      "scaled_mse": 0.0002871260670945048,
+      "scaled_mae": 0.012438807129859925,
+      "original_mse": 138057.7,
+      "original_mae": 272.755005859375,
+      "samples": 8000
+    },
+    "40": {
+      "scaled_mse": 0.00028480377580438344,
+      "scaled_mae": 0.01133755316053118,
+      "original_mse": 250627.296,
+      "original_mae": 336.3261428571429,
+      "samples": 7000
+    },
+    "50": {
+      "scaled_mse": 0.00020340231992304326,
+      "scaled_mae": 0.010514060914516449,
+      "original_mse": 246509.405,
+      "original_mae": 366.023767578125,
+      "samples": 8000
+    },
+    "60": {
+      "scaled_mse": 0.00019463005821619716,
+      "scaled_mae": 0.010977296045848302,
+      "original_mse": 348538.0822857143,
+      "original_mae": 464.5319375,
+      "samples": 7000
+    },
+    "70": {
+      "scaled_mse": 0.00034277415523926416,
+      "scaled_mae": 0.011440963427225748,
+      "original_mse": 857989.2373333334,
+      "original_mae": 572.3998072916667,
+      "samples": 6000
+    },
+    "80": {
+      "scaled_mse": 0.0004285585307157957,
+      "scaled_mae": 0.01446811213860145,
+      "original_mse": 1286035.9384615384,
+      "original_mae": 792.5621394230769,
+      "samples": 6500
+    }
+  },
+  "artifact_root": "C:\\Users\\rohit\\OneDrive\\Desktop\\Knapsack\\Knapsack_aro\\experiment_knapsack\\artifacts\\second_stage_deepset\\deepset_joint_shared_v9\\knapsack_neur2ro_joint_shared_v9_20260830\\wider48"
+}

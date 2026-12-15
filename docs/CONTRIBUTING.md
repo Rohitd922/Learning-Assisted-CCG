@@ -12,13 +12,17 @@ From the repository root, using only the Python standard library:
 python -B -m reproduce verify --assets
 python -B -m reproduce report-incumbents --check
 python -B analysis/reproduce_claims.py --check
+python -B analysis/check_cb_master_evidence.py --check
 python -B examples/summarize_results.py
-python -B -m unittest reproduce.test_incumbents reproduce.test_reproduce reproduce.test_knapsack_contracts reproduce.test_native -q
+python -B -m unittest discover -s reproduce -t . -q
+python -B -m training.assets verify
+python -B -m training.verify_capital_optimizer --check
+python -B -m unittest discover -s training -t . -q
 python -B scripts/update_tracking.py --check
 python -B scripts/check_links.py
 ```
 
-The 34 tests cover reporting/export, public KS numerical contracts, and fresh native-protocol bindings. They do not launch optimizers or load neural models. The [verification workflow](../.github/workflows/verify.yml) runs these checks without installing numerical packages.
+The tests cover reporting/export, public KS numerical contracts, fresh native-protocol bindings, and the released evidence. Observation-identity checks preserve the reviewed 504 KS and 250 CB objective/time CSVs byte for byte. The [verification workflow](../.github/workflows/verify.yml) runs these checks without installing numerical packages or launching training, model inference, or optimization.
 
 ## Changes for review
 
@@ -33,4 +37,4 @@ git diff --check
 
 After staging selected changes, run `python scripts/check_repo_readiness.py --staged` and `git diff --cached --check`. Update analysis and tests when reporting changes, and preserve the original observations.
 
-New numerical cases use `python -m reproduce.native prepare`, `validate`, and `run` as described in [Reproducibility](REPRODUCIBILITY.md). Preparation and validation do not optimize; `run` does. Use fresh `runs/` destinations and a configured Windows Python/Julia/Gurobi environment. Solver licenses, installed runtimes, and full training corpora remain external dependencies.
+New numerical cases use `python -m reproduce.native prepare`, `validate`, and `run` as described in [Reproducibility](REPRODUCIBILITY.md). Preparation and validation do not optimize; `run` does. Use fresh `runs/` destinations and a configured Windows Python/Julia/Gurobi environment. Solver licenses and installed runtimes require separate setup. Original training data access and historical retraining limits are documented in [Training](../training/README.md).
